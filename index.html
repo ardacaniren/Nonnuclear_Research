@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İş Radarı</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">◎</span>
+      <div>
+        <h1>İş Radarı</h1>
+        <p class="sub" id="updated">Yükleniyor…</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="fit" role="tab">Bana uygun <span class="count" id="c-fit">0</span></button>
+      <button class="tab" data-tab="all" role="tab">Tüm ilanlar <span class="count" id="c-all">0</span></button>
+      <button class="tab" data-tab="sources" role="tab">Kaynaklar <span class="count" id="c-src">0</span></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="jobs-view">
+    <div class="controls">
+      <input id="q" type="search" placeholder="Ara: pozisyon, şirket, şart…" autocomplete="off">
+      <select id="company"><option value="">Tüm şirketler</option></select>
+      <select id="sort">
+        <option value="seen">Yeni eklenen önce</option>
+        <option value="posted">İlan tarihi</option>
+        <option value="company">Şirket adı</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="onlyNew"> Son 3 gün</label>
+      <label class="chk"><input type="checkbox" id="hideDone"> Gördüklerimi gizle</label>
+    </div>
+    <p class="hint" id="hint"></p>
+    <div id="list" class="list"></div>
+  </section>
+
+  <section id="sources-view" hidden>
+    <div class="panel">
+      <h2>Kaynak ekle</h2>
+      <p>Yeni bir şirket eklemek için <code>config/sources.txt</code> dosyasına bir satır yaz:
+        <code>Şirket adı | kariyer sayfası linki</code>. Workday kullanan şirketlerde linkte
+        <code>myworkdayjobs.com</code> geçer; bir ilan sayfasının linkinden <code>/job/…</code> kısmını silip yapıştırman yeterli.
+        Bir sonraki çalışmada (günde 2 kez) site güncellenir.</p>
+      <p class="links">
+        <a id="edit-sources" class="btn" target="_blank" rel="noopener">Kaynak listesini düzenle</a>
+        <a id="edit-filters" class="btn ghost" target="_blank" rel="noopener">Filtre kurallarını düzenle</a>
+        <a id="run-now" class="btn ghost" target="_blank" rel="noopener">Şimdi güncelle</a>
+      </p>
+    </div>
+    <div id="sources" class="sources"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">Veriler şirketlerin kendi kariyer sitelerinden günde 2 kez otomatik toplanır. "Bana uygun" bir ön elemedir; ilanı açıp kontrol et.</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

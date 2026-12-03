@@ -1,0 +1,56 @@
+# Kaynak listesi — her satır: Şirket adı | kariyer sayfası linki
+# Yeni şirket eklemek için bu dosyaya bir satır yazman yeterli.
+#
+# Desteklenen türler (link tipinden otomatik anlaşılır):
+#   Workday         -> https://<şirket>.wdN.myworkdayjobs.com/<site>   (en yaygın tür)
+#   SuccessFactors  -> https://<site>/search/   (örn. careers.getinge.com, *.jobs.hr.cloud.sap)
+#   Phenom          -> başına "phenom:" yaz, örn. phenom:https://www.jobs.abbott/us/en
+#
+# Workday linkini bulmak için: şirketin kariyer sayfasında bir ilana tıkla,
+# adres çubuğunda "myworkdayjobs.com" görürsen linkin ilan kısmından öncesini kopyala.
+# Örn. https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/... -> https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
+#
+# "#" ile başlayan satırlar yok sayılır. Çalışmayan kaynaklar sitede "Kaynaklar" sekmesinde görünür.
+
+# --- Medikal cihaz / sağlık (doğrulandı) ---
+Medtronic | https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
+Danaher (Radiometer, Beckman, Leica, Masimo...) | https://danaher.wd1.myworkdayjobs.com/DanaherJobs
+Baxter | https://baxter.wd1.myworkdayjobs.com/baxter
+Roche | https://roche.wd3.myworkdayjobs.com/roche-ext
+Edwards Lifesciences | https://edwards.wd5.myworkdayjobs.com/EdwardsCareers
+Getinge | https://careers.getinge.com/search/
+Mindray | https://mindray.jobs.hr.cloud.sap/search/
+
+# --- Medikal cihaz / sağlık (deneme — çalışmazsa Kaynaklar sekmesinde görünür) ---
+Johnson & Johnson | https://jj.wd5.myworkdayjobs.com/JJ
+Thermo Fisher | https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers
+Stryker | https://stryker.wd1.myworkdayjobs.com/StrykerCareers
+Alcon | https://alcon.wd5.myworkdayjobs.com/careers_alcon
+Philips (Workday) | https://philips.wd3.myworkdayjobs.com/jobs-and-careers
+Abbott (Workday) | https://abbott.wd5.myworkdayjobs.com/abbottcareers
+Abbott | phenom:https://www.jobs.abbott/us/en
+GE HealthCare | phenom:https://careers.gehealthcare.com/global/en
+Philips | phenom:https://www.careers.philips.com/global/en
+Siemens Healthineers | phenom:https://careers.siemens-healthineers.com/global/en
+
+# --- İlaç / sağlık ---
+Novartis | https://novartis.wd3.myworkdayjobs.com/Novartis_Careers
+AstraZeneca | https://astrazeneca.wd3.myworkdayjobs.com/Careers
+GSK | https://gsk.wd5.myworkdayjobs.com/GSKCareers
+Pfizer | https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
+Takeda | https://takeda.wd3.myworkdayjobs.com/External
+Sanofi | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
+
+# --- Diğer global şirketler (Workday, İstanbul ofisi olabilecekler) ---
+Coca-Cola | https://coke.wd1.myworkdayjobs.com/coca-cola-careers
+Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
+3M | https://3m.wd1.myworkdayjobs.com/Search
+Mastercard | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
+Citi | https://citi.wd5.myworkdayjobs.com/2
+Dell | https://dell.wd1.myworkdayjobs.com/External
+HP | https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
+Salesforce | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
+Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
+Intel | https://intel.wd1.myworkdayjobs.com/External
+Shell | https://shell.wd3.myworkdayjobs.com/ShellCareers
+Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI

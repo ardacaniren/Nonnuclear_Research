@@ -1,0 +1,35 @@
+name: İlanları güncelle
+
+on:
+  schedule:
+    - cron: "17 5,14 * * *"   # her gün 08:17 ve 17:17 (Türkiye saati)
+  workflow_dispatch: {}        # "Run workflow" ile elle çalıştırma
+  push:
+    paths:
+      - "config/**"            # kaynak/filtre değişince hemen çalış
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python scraper/run.py
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "İlanlar güncellendi"
+          git push
