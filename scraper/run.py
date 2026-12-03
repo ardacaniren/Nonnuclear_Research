@@ -25,7 +25,8 @@ DATA = ROOT / "data"
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
-DELAY = 1.0          # istekler arası bekleme (saniye)
+DELAY = 3.0          # istekler arası bekleme (saniye)
+SOURCE_GAP = 15      # kaynaklar arası bekleme (saniye)
 TIMEOUT = 25
 MAX_PER_SOURCE = 150  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
 
@@ -132,7 +133,7 @@ def fetch_workday(http: Http, src: dict) -> list[dict]:
         pass
     hdr = {"Origin": f"https://{host}", "Referer": page}
     found: dict[str, dict] = {}
-    for q in ("Istanbul", "Türkiye", "Turkey"):
+    for q in ("Istanbul",):
         offset = 0
         while offset < 200:
             data = http.post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20,
@@ -406,7 +407,9 @@ def main() -> int:
     http = Http()
     jobs, status, carried = [], [], []
     stamp = now_iso()
-    for src in sources:
+    for n, src in enumerate(sources):
+        if n:
+            time.sleep(SOURCE_GAP)
         st = {"name": src["name"], "url": src["url"], "kind": src["kind"], "checked": stamp}
         fn = FETCHERS.get(src["kind"])
         if not fn:
