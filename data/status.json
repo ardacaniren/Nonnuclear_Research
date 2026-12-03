@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-03T14:12:00+00:00",
+ "updated": "2026-12-03T14:19:18+00:00",
  "sources": [
   {
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 4,
    "error": ""
@@ -14,7 +15,8 @@
    "name": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 6,
    "error": ""
@@ -23,25 +25,18 @@
    "name": "Baxter",
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 5,
-   "error": ""
-  },
-  {
-   "name": "Roche",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
-   "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
-   "ok": true,
-   "count": 3,
    "error": ""
   },
   {
    "name": "Edwards Lifesciences",
    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -50,45 +45,40 @@
    "name": "Getinge",
    "url": "https://careers.getinge.com",
    "kind": "successfactors",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 2,
    "error": "",
-   "debug": "http 200, 82408 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
+   "debug": "http 200, 82409 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
   },
   {
    "name": "Mindray",
    "url": "https://mindray.jobs.hr.cloud.sap",
    "kind": "successfactors",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 38579 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
+   "debug": "http 200, 38583 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
   },
   {
    "name": "Johnson & Johnson",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 1,
-   "error": ""
-  },
-  {
-   "name": "Thermo Fisher",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
-   "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
-   "ok": true,
-   "count": 3,
    "error": ""
   },
   {
    "name": "Stryker",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -97,25 +87,28 @@
    "name": "Alcon",
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 3,
    "error": ""
   },
   {
-   "name": "Philips (Workday)",
+   "name": "Philips",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 1,
    "error": ""
   },
   {
-   "name": "Abbott (Workday)",
+   "name": "Abbott",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -124,7 +117,8 @@
    "name": "GE HealthCare",
    "url": "https://careers.gehealthcare.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 4,
    "error": "",
@@ -134,17 +128,39 @@
    "name": "Siemens Healthineers",
    "url": "https://careers.siemens-healthineers.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 4,
    "error": "",
    "debug": "ülke=['Türkiye', 'Turkey'], csrf=var, toplam=4"
   },
   {
+   "name": "Roche",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
+   "kind": "workday",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "name": "Thermo Fisher",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
+   "kind": "workday",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
    "name": "Novartis",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 15,
    "error": ""
@@ -153,7 +169,8 @@
    "name": "AstraZeneca",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 10,
    "error": ""
@@ -162,7 +179,8 @@
    "name": "GSK",
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -171,7 +189,8 @@
    "name": "Pfizer",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -180,52 +199,18 @@
    "name": "Sanofi",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 1,
-   "error": ""
-  },
-  {
-   "name": "Coca-Cola",
-   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
-   "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
-   "ok": true,
-   "count": 2,
-   "error": ""
-  },
-  {
-   "name": "3M",
-   "url": "https://3m.wd1.myworkdayjobs.com/Search",
-   "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
-   "ok": true,
-   "count": 1,
-   "error": ""
-  },
-  {
-   "name": "Mastercard",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-   "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
-   "ok": true,
-   "count": 5,
-   "error": ""
-  },
-  {
-   "name": "Citi",
-   "url": "https://citi.wd5.myworkdayjobs.com/2",
-   "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
-   "ok": true,
-   "count": 2,
    "error": ""
   },
   {
    "name": "HP",
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -234,7 +219,8 @@
    "name": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -243,19 +229,298 @@
    "name": "Intel",
    "url": "https://intel.wd1.myworkdayjobs.com/External",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Analog Devices",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 19,
+   "error": ""
+  },
+  {
+   "name": "HPE",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 3,
+   "error": ""
+  },
+  {
+   "name": "Kyndryl",
+   "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Red Hat",
+   "url": "https://redhat.wd5.myworkdayjobs.com/jobs",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Motorola Solutions",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Zebra Technologies",
+   "url": "https://zebra.wd1.myworkdayjobs.com/Zebra_Careers",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://zebra.wd1.myworkdayjobs.com/wday/cxs/zebra/Zebra_Careers/jobs",
+   "kept": false
+  },
+  {
+   "name": "NXP",
+   "url": "https://nxp.wd3.myworkdayjobs.com/careers",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "kept": false
+  },
+  {
+   "name": "Equinix",
+   "url": "https://equinix.wd1.myworkdayjobs.com/External",
+   "kind": "workday",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Bosch",
+   "url": "BoschGroup",
+   "kind": "smartrecruiters",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 34,
+   "error": ""
+  },
+  {
+   "name": "ServiceNow",
+   "url": "ServiceNow",
+   "kind": "smartrecruiters",
+   "sector": "Teknoloji & IT",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "3M",
+   "url": "https://3m.wd1.myworkdayjobs.com/Search",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 1,
    "error": ""
   },
   {
    "name": "Shell",
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:12:00+00:00",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
    "ok": true,
    "count": 0,
    "error": ""
+  },
+  {
+   "name": "GE Vernova",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "name": "Baker Hughes",
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Emerson",
+   "url": "https://emerson.wd5.myworkdayjobs.com/External",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://emerson.wd5.myworkdayjobs.com/wday/cxs/emerson/External/jobs",
+   "kept": false
+  },
+  {
+   "name": "Johnson Controls",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "name": "Vertiv",
+   "url": "https://vertiv.wd1.myworkdayjobs.com/vertiv_careers",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/vertiv_careers/jobs",
+   "kept": false
+  },
+  {
+   "name": "Carrier",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs",
+   "kind": "workday",
+   "sector": "Enerji & Endüstri",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Coca-Cola",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
+   "kind": "workday",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "name": "Mondelez",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External",
+   "kind": "workday",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "name": "Mastercard",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+   "kind": "workday",
+   "sector": "Finans & Ödeme",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "name": "Citi",
+   "url": "https://citi.wd5.myworkdayjobs.com/2",
+   "kind": "workday",
+   "sector": "Finans & Ödeme",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 2,
+   "error": ""
+  },
+  {
+   "name": "Visa",
+   "url": "Visa",
+   "kind": "smartrecruiters",
+   "sector": "Finans & Ödeme",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 0,
+   "error": ""
+  },
+  {
+   "name": "Maersk",
+   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers",
+   "kind": "workday",
+   "sector": "Lojistik",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 5,
+   "error": ""
+  },
+  {
+   "name": "Dream Games",
+   "url": "dreamgames",
+   "kind": "greenhouse",
+   "sector": "Oyun & Dijital",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": true,
+   "count": 1,
+   "error": ""
+  },
+  {
+   "name": "Insider",
+   "url": "useinsider",
+   "kind": "lever",
+   "sector": "Oyun & Dijital",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/useinsider?mode=json",
+   "kept": false
+  },
+  {
+   "name": "Getir",
+   "url": "getir",
+   "kind": "lever",
+   "sector": "Oyun & Dijital",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/getir?mode=json",
+   "kept": false
+  },
+  {
+   "name": "Papara",
+   "url": "papara",
+   "kind": "lever",
+   "sector": "Oyun & Dijital",
+   "checked": "2026-12-03T14:19:18+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/papara?mode=json",
+   "kept": false
   }
  ]
 }
