@@ -1,14 +1,139 @@
 {
- "updated": "2026-12-03T12:35:37+00:00",
+ "updated": "2026-12-03T12:38:38+00:00",
  "jobs": [
   {
-   "id": "wd:danaher:R1321584",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
-   "location": "Istanbul, Turkey (Türkiye)",
+   "id": "wd:abbott:31168815",
+   "company": "Abbott (Workday)",
+   "title": "Senior Product Manager",
+   "location": "Türkiye - İstanbul",
    "posted": "2026-12-01",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
-   "first_seen": "2026-12-03T12:35:37+00:00",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Senior-Product-Manager_31168815",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Minimum 3-5 years of experience in pharmaceutical/healthcare industry, with a proven track record in product/brand management,",
+    "Prior experience in Specialty Care or other specialized therapeutic areas (e",
+    "Experienced in development of brand strategy,",
+    "Experience in launching a brand for the sales team, executive committee",
+    "Excellent command of English,"
+   ]
+  },
+  {
+   "id": "wd:citi:26999998",
+   "company": "Citi",
+   "title": "Long Term Internship – Investment Banking, Turkey – Istanbul, 2027",
+   "location": "Istanbul  Turkey (Türkiye)",
+   "posted": "2026-11-20",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Long-Term-Internship---Investment-Banking--Turkey---Istanbul--2027_26999998",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "So, whatever your degree is in we will give you the training you need to excel",
+    "Fluent in English and Turkish"
+   ]
+  },
+  {
+   "id": "wd:abbott:31166978",
+   "company": "Abbott (Workday)",
+   "title": "Field Technical Engineer - Istanbul",
+   "location": "Türkiye - Istanbul",
+   "posted": "2026-11-09",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Field-Technical-Engineer---Istanbul_31166978",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "%50 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "·         Bachelor’s Degree in in biomedical engineer, biological, medical and physics sciences",
+    "·         Recent graduate or early-career professional (0-2 years of experience)",
+    "·         Experience in attending cases in the Operating Room is an advantage",
+    "·         Proficiency in English",
+    "·         Willingness to travel (50% of the time)"
+   ]
+  },
+  {
+   "id": "wd:abbott:31166518",
+   "company": "Abbott (Workday)",
+   "title": "Third Party Manufacturer QA Sr.Associate (TPM QA )",
+   "location": "Türkiye - İstanbul",
+   "posted": "2026-11-04",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-QA-SrAssociate--TPM-QA--_31166518",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%40 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor’s degree in pharmacy, Chemistry, Chemical Engineering, or a related scientific discipline",
+    "Minimum 5-7 years of experience in Quality Assurance (QA), Quality Control (QC), and/or pharmaceutical manufacturing within a GMP-regulated environment",
+    "Proficiency in written and spoken English, including technical documentation and report writing",
+    "Willingness and flexibility to travel domestically and internationally up to 40 % of the time",
+    "TRAVEL:"
+   ]
+  },
+  {
+   "id": "wd:abbott:31166517",
+   "company": "Abbott (Workday)",
+   "title": "Third Party Manufacturer and Technical Transfer QA Manager– EMEA",
+   "location": "Türkiye - İstanbul",
+   "posted": "2026-11-04",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-and-Technical-Transfer-QA-Manager--EMEA_31166517",
+   "first_seen": "2026-12-03T12:38:38+00:00",
    "fit": false,
    "tags": [
     {
@@ -20,7 +145,71 @@
      "k": "bad"
     },
     {
-     "t": "Arabic şartı",
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%40 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "10+ years of supervisory experience in Quality Assurance, Operations, or Pharmaceutical Engineering, including a minimum of 5 years of experience in Quality Assurance and/or Quality Control functions",
+    "Extensive experience with cGMP requirements, quality management systems, team leadership, and Quality Assurance/Quality Control management for sterile and non-sterile pharmaceutical products",
+    "Excellent written and verbal communication skills in English, including technical report writing",
+    "Willingness and ability to travel up to 40% of the time",
+    "TRAVEL:"
+   ]
+  },
+  {
+   "id": "wd:abbott:31159634",
+   "company": "Abbott (Workday)",
+   "title": "Tıbbi Satış Temsilcisi – Genel Başvuru",
+   "location": "Türkiye - Istanbul",
+   "posted": "2026-08-19",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi---Genel-Bavuru_31159634",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Üniversite veya yüksekokul mezunu,",
+    "Sağlık sektöründe minimum 2 yıl satış deneyimine sahip,",
+    "Minimum 2 yıl aktif sürüş deneyimi olan,",
+    "Seyahat engeli bulunmayan,",
+    "TRAVEL:"
+   ]
+  },
+  {
+   "id": "wd:citi:261011458",
+   "company": "Citi",
+   "title": "Applications Support Manager, Assistant Vice President (Istanbul, Turkiye)",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Applications-Support-Manager--Assistant-Vice-President--Istanbul--Turkiye-_261011458",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
      "k": "bad"
     }
    ],
@@ -286,32 +475,6 @@
    "req": []
   },
   {
-   "id": "wd:danaher:R1319679",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Financial Controller",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-11-16",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Financial-Controller_R1319679",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": []
-  },
-  {
    "id": "wd:danaher:R1320869",
    "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "title": "Regulatory Affairs Specialist",
@@ -331,33 +494,13 @@
     }
    ],
    "years": 5,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1321914",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Technical Service Manager - (Medical Devices)",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-10-29",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "%40 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": []
+   "req": [
+    "Minimum of 5 years of work experience in Medical Devices regulatory and quality",
+    "Bachelor’s degree is required, preferably in Engineering, Life Sciences, Healthcare or equivalent",
+    "Experienced in Turkey, central Asia regulatory requirements",
+    "Excellent English, verbal and written communication skills",
+    "It would be a plus if you also possess previous experience in:"
+   ]
   },
   {
    "id": "wd:medtronic:R77632",
@@ -412,54 +555,6 @@
    "req": []
   },
   {
-   "id": "wd:danaher:R1320471",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Clinical Sales Representative",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-10-09",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Clinical-Sales-Representative_R1320471",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1314433",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Senior Operations Coordinator",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-09-23",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Senior-Operations-Coordinator_R1314433",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": []
-  },
-  {
    "id": "wd:medtronic:R73559",
    "company": "Medtronic",
    "title": "Senior Director Strategic Accounts TURMECA",
@@ -491,6 +586,116 @@
     }
    ],
    "years": 15,
+   "req": []
+  },
+  {
+   "id": "wd:danaher:R1320471",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Clinical Sales Representative",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Clinical-Sales-Representative_R1320471",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:danaher:R1321584",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:danaher:R1319679",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Financial Controller",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Financial-Controller_R1319679",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:danaher:R1321914",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Technical Service Manager - (Medical Devices)",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:danaher:R1314433",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Senior Operations Coordinator",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Senior-Operations-Coordinator_R1314433",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
    "req": []
   },
   {

@@ -1,324 +1,352 @@
 {
- "updated": "2026-12-03T11:47:11+00:00",
+ "updated": "2026-12-03T12:38:38+00:00",
  "sources": [
   {
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
-   "checked": "2026-12-03T12:35:37+00:00",
-   "ok": true,
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": false,
    "count": 4,
-   "error": "",
-   "via": "Tarayıcı ile tarandı"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs",
+   "kept": true
   },
   {
    "name": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
-   "checked": "2026-12-03T12:35:37+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 6,
-   "error": "",
-   "via": "Tarayıcı ile tarandı"
+   "error": ""
   },
   {
    "name": "Baxter",
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
-   "checked": "2026-12-03T12:35:37+00:00",
-   "ok": true,
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": false,
    "count": 5,
-   "error": "",
-   "via": "Tarayıcı ile tarandı"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs",
+   "kept": true
   },
   {
    "name": "Roche",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "workday",
-   "checked": "2026-12-03T12:35:37+00:00",
-   "ok": true,
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": false,
    "count": 3,
-   "error": "",
-   "via": "Tarayıcı ile tarandı"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
+   "kept": true
   },
   {
    "name": "Edwards Lifesciences",
    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://edwards.wd5.myworkdayjobs.com/wday/cxs/edwards/EdwardsCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://edwards.wd5.myworkdayjobs.com/wday/cxs/edwards/EdwardsCareers/jobs",
+   "kept": false
   },
   {
    "name": "Getinge",
    "url": "https://careers.getinge.com",
    "kind": "successfactors",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 2,
-   "error": ""
+   "error": "",
+   "debug": "http 200, 82408 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
   },
   {
    "name": "Mindray",
    "url": "https://mindray.jobs.hr.cloud.sap",
    "kind": "successfactors",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 0,
-   "error": ""
+   "error": "",
+   "debug": "http 200, 38580 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
   },
   {
    "name": "Johnson & Johnson",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs",
+   "kept": false
   },
   {
    "name": "Thermo Fisher",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/thermofisher/ThermoFisherCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/thermofisher/ThermoFisherCareers/jobs",
+   "kept": false
   },
   {
    "name": "Stryker",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs",
+   "kept": false
   },
   {
    "name": "Alcon",
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs",
+   "kept": false
   },
   {
    "name": "Philips (Workday)",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "kept": false
   },
   {
    "name": "Abbott (Workday)",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs"
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": true,
+   "count": 5,
+   "error": ""
   },
   {
    "name": "Abbott",
    "url": "https://www.jobs.abbott/us/en",
    "kind": "phenom",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 0,
-   "error": ""
+   "error": "",
+   "debug": "Istanbul: http 200, 246146 bayt, ddo=var, hits=2186, jobs=10, örnek_konum=['United States - Iowa - Des Moines', 'United States - Iowa - Des Moines', 'United States - Illinois - Chicago'] | Turkey: http 200, 246146 bayt, ddo=var, hits=2186, jobs=10, örnek_konum=['United States - Iowa - Des Moines', 'United States - Iowa - Des Moines', 'United States - Illinois - Chicago']"
   },
   {
    "name": "GE HealthCare",
    "url": "https://careers.gehealthcare.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 0,
-   "error": ""
+   "error": "",
+   "debug": "Istanbul: http 200, 151352 bayt, ddo=var, hits=1090, jobs=10, örnek_konum=['Guangzhou, Guangdong, China, 510623', 'Bangkok, Thailand, 10400', 'Oak Creek, Wisconsin, United States of America, 53154'] | Turkey: http 200, 151352 bayt, ddo=var, hits=1090, jobs=10, örnek_konum=['Guangzhou, Guangdong, China, 510623', 'Bangkok, Thailand, 10400', 'Oak Creek, Wisconsin, United States of America, 53154']"
   },
   {
    "name": "Philips",
    "url": "https://www.careers.philips.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 0,
-   "error": ""
+   "error": "",
+   "debug": "Istanbul: http 200, 193343 bayt, ddo=var, hits=771, jobs=10, örnek_konum=['Blumenau, Santa Catarina, Brazil', 'Nanjing, Jiangsu, China', 'Urumqi, Xinjiang, China'] | Turkey: http 200, 193343 bayt, ddo=var, hits=771, jobs=10, örnek_konum=['Blumenau, Santa Catarina, Brazil', 'Nanjing, Jiangsu, China', 'Urumqi, Xinjiang, China']"
   },
   {
    "name": "Siemens Healthineers",
    "url": "https://careers.siemens-healthineers.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": true,
    "count": 0,
-   "error": ""
+   "error": "",
+   "debug": "Istanbul: http 200, 742796 bayt, ddo=var, hits=976, jobs=10, örnek_konum=['London, England, United Kingdom', 'Chennai, Tamil Nadu, India', 'Seville, Andalusia, Spain'] | Turkey: http 200, 742796 bayt, ddo=var, hits=976, jobs=10, örnek_konum=['London, England, United Kingdom', 'Chennai, Tamil Nadu, India', 'Seville, Andalusia, Spain']"
   },
   {
    "name": "Novartis",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "kept": false
   },
   {
    "name": "AstraZeneca",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": true,
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": false,
    "count": 13,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs",
+   "kept": true
   },
   {
    "name": "GSK",
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs",
+   "kept": false
   },
   {
    "name": "Pfizer",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs",
+   "kept": false
   },
   {
    "name": "Takeda",
    "url": "https://takeda.wd3.myworkdayjobs.com/External",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://takeda.wd3.myworkdayjobs.com/wday/cxs/takeda/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://takeda.wd3.myworkdayjobs.com/wday/cxs/takeda/External/jobs",
+   "kept": false
   },
   {
    "name": "Sanofi",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
+   "kept": false
   },
   {
    "name": "Coca-Cola",
    "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs",
+   "kept": false
   },
   {
    "name": "Kraft Heinz",
    "url": "https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kraftheinz.wd1.myworkdayjobs.com/wday/cxs/kraftheinz/KraftHeinz_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kraftheinz.wd1.myworkdayjobs.com/wday/cxs/kraftheinz/KraftHeinz_Careers/jobs",
+   "kept": false
   },
   {
    "name": "3M",
    "url": "https://3m.wd1.myworkdayjobs.com/Search",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": true,
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
+   "kept": true
   },
   {
    "name": "Mastercard",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+   "kept": false
   },
   {
    "name": "Citi",
    "url": "https://citi.wd5.myworkdayjobs.com/2",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs"
+   "checked": "2026-12-03T12:38:38+00:00",
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "name": "Dell",
    "url": "https://dell.wd1.myworkdayjobs.com/External",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
+   "kept": false
   },
   {
    "name": "HP",
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "kept": false
   },
   {
    "name": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
+   "kept": false
   },
   {
    "name": "Otis",
    "url": "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://otis.wd5.myworkdayjobs.com/wday/cxs/otis/REC_Ext_Gateway/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://otis.wd5.myworkdayjobs.com/wday/cxs/otis/REC_Ext_Gateway/jobs",
+   "kept": false
   },
   {
    "name": "Intel",
    "url": "https://intel.wd1.myworkdayjobs.com/External",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+   "kept": false
   },
   {
    "name": "Shell",
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
+   "kept": false
   },
   {
    "name": "Philip Morris",
    "url": "https://pmi.wd3.myworkdayjobs.com/PMI",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
+   "checked": "2026-12-03T12:38:38+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pmi.wd3.myworkdayjobs.com/wday/cxs/pmi/PMI/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pmi.wd3.myworkdayjobs.com/wday/cxs/pmi/PMI/jobs",
+   "kept": false
   }
  ]
 }
