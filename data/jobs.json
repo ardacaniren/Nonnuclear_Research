@@ -1,6 +1,707 @@
 {
- "updated": "2026-12-03T12:38:38+00:00",
+ "updated": "2026-12-03T13:01:26+00:00",
  "jobs": [
+  {
+   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050156EXTERNALENGLOBAL",
+   "company": "GE HealthCare",
+   "title": "Global Customs Classification Specialist",
+   "location": "Mexico City, Ciudad de Mexico, Mexico",
+   "posted": "2026-12-02",
+   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050156EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "Advanced English proficiency (mandatory)",
+    "Bachelor’s degree in International Business, Supply Chain, Logistics, Foreign Trade, International Trade, International Relations, or a related field, with 3–5 years of experience in customs classification",
+    "or 7–10 years of relevant professional experience in customs classification without a related degree (mandatory)",
+    "Strong hands-on customs classification experience , including assigning and validating HS/HTS classifications, interpreting technical product information, and applying Harmonized System classification principles, includi",
+    "Experience researching HTS, classification requirements and interpreting technical product specifications and regulatory texts"
+   ]
+  },
+  {
+   "id": "ph:https://www.jobs.abbott/us/en:ABLAUS31168815ENUSEXTERNAL",
+   "company": "Abbott",
+   "title": "Senior Product Manager",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-12-01",
+   "url": "https://www.jobs.abbott/us/en/job/ABLAUS31168815ENUSEXTERNAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Minimum 3-5 years of experience in pharmaceutical/healthcare industry, with a proven track record in product/brand management,",
+    "Prior experience in Specialty Care or other specialized therapeutic areas (e",
+    "Experienced in development of brand strategy,",
+    "Experience in launching a brand for the sales team, executive committee",
+    "Excellent command of English,"
+   ]
+  },
+  {
+   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4049624EXTERNALENGLOBAL",
+   "company": "GE HealthCare",
+   "title": "Pricing Strategy Leader, Ultrasound",
+   "location": "Ankara, Türkiye",
+   "posted": "2026-12-01",
+   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4049624EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans isteniyor",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor's degree in Business, Marketing, Finance, Economics, or a related field",
+    "Master's degree or MBA preferred",
+    "Significant experience in pricing strategy, commercial finance, or strategic marketing within the medical device, healthcare, or capital equipment industry, with a strong preference for ultrasound experience",
+    "Ability to travel domestically and internationally as required"
+   ]
+  },
+  {
+   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050192EXTERNALENGLOBAL",
+   "company": "GE HealthCare",
+   "title": "Pricing Strategy Leader, Molecular Imaging",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-12-01",
+   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050192EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans isteniyor",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor's degree in Business, Marketing, Finance, Economics, or a related field",
+    "Master's degree or MBA preferred",
+    "Significant experience in pricing strategy, commercial finance, or strategic marketing within the medical device, healthcare, or capital equipment industry, with a strong preference for ultrasound experience",
+    "Ability to travel domestically and internationally as required"
+   ]
+  },
+  {
+   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4049825EXTERNALENGLOBAL",
+   "company": "GE HealthCare",
+   "title": "SEM Manager, Global Markets",
+   "location": "Remote, São Paulo, Brazil",
+   "posted": "2026-11-27",
+   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4049825EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "6–8 years in paid search, with at least 3 years in a strategy role (Mandatory)",
+    "Advanced English proficiency",
+    "Bachelor's degree in marketing, business or a related field, or equivalent experience",
+    "Advanced proficiency in Google Ads and GA4, and experience with an enterprise bid-management platform and an enterprise analytics or business intelligence tool",
+    "Experience influencing senior stakeholders without formal authority"
+   ]
+  },
+  {
+   "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100537EXTERNALENGLOBAL",
+   "company": "Siemens Healthineers",
+   "title": "Part Time - Business Administration Professional",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-11-24",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100537EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Part Time",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Work Experience",
+    "Have a good command of written and spoken English",
+    "As a leader in medical technology, we constantly push the boundaries to create better outcomes and experiences for patients, no matter where they live or what health issues they are facing"
+   ]
+  },
+  {
+   "id": "ph:https://www.jobs.abbott/us/en:ABLAUS31166978ENUSEXTERNAL",
+   "company": "Abbott",
+   "title": "Field Technical Engineer - Istanbul",
+   "location": "Istanbul, State Not Indicated, Türkiye",
+   "posted": "2026-11-09",
+   "url": "https://www.jobs.abbott/us/en/job/ABLAUS31166978ENUSEXTERNAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "%50 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "·         Bachelor’s Degree in in biomedical engineer, biological, medical and physics sciences",
+    "·         Recent graduate or early-career professional (0-2 years of experience)",
+    "·         Experience in attending cases in the Operating Room is an advantage",
+    "·         Proficiency in English",
+    "·         Willingness to travel (50% of the time)"
+   ]
+  },
+  {
+   "id": "ph:https://www.jobs.abbott/us/en:ABLAUS31166517ENUSEXTERNAL",
+   "company": "Abbott",
+   "title": "Third Party Manufacturer and Technical Transfer QA Manager– EMEA",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-11-04",
+   "url": "https://www.jobs.abbott/us/en/job/ABLAUS31166517ENUSEXTERNAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%40 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "10+ years of supervisory experience in Quality Assurance, Operations, or Pharmaceutical Engineering, including a minimum of 5 years of experience in Quality Assurance and/or Quality Control functions",
+    "Extensive experience with cGMP requirements, quality management systems, team leadership, and Quality Assurance/Quality Control management for sterile and non-sterile pharmaceutical products",
+    "Excellent written and verbal communication skills in English, including technical report writing",
+    "Willingness and ability to travel up to 40% of the time"
+   ]
+  },
+  {
+   "id": "ph:https://www.jobs.abbott/us/en:ABLAUS31166518ENUSEXTERNAL",
+   "company": "Abbott",
+   "title": "Third Party Manufacturer QA Sr.Associate (TPM QA )",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-11-04",
+   "url": "https://www.jobs.abbott/us/en/job/ABLAUS31166518ENUSEXTERNAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%40 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor’s degree in pharmacy, Chemistry, Chemical Engineering, or a related scientific discipline",
+    "Minimum 5-7 years of experience in Quality Assurance (QA), Quality Control (QC), and/or pharmaceutical manufacturing within a GMP-regulated environment",
+    "Proficiency in written and spoken English, including technical documentation and report writing",
+    "Willingness and flexibility to travel domestically and internationally up to 40 % of the time"
+   ]
+  },
+  {
+   "id": "ph:https://www.careers.philips.com/global/en:PHILUS584098ENGLOBAL",
+   "company": "Philips",
+   "title": "Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-11-02",
+   "url": "https://www.careers.philips.com/global/en/job/PHILUS584098ENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Arabic",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Arabic şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "High School Diploma, Vocational Education/ Bachelor's Degree in Business Operations, Supply Chain Management, Operations or equivalent",
+    "Minimum required Experience:",
+    "Minimum 2 years of experience in Operations Coordinator, Supply Chain Management or Customer Services, Resource Planning or equivalent with Vocational Education OR no prior experience with Bachelor's Degree",
+    "Receiving customer requests and ensuring all the capabilities are available to answer on time with the right quality for the right Customer experience",
+    "University Degree,"
+   ]
+  },
+  {
+   "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100939EXTERNALENGLOBAL",
+   "company": "Siemens Healthineers",
+   "title": "Part-time Working Student Corporate Communications",
+   "location": "Karlıktepe, İstanbul, Türkiye",
+   "posted": "2026-10-27",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100939EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Working Student",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Work Experience",
+    "Good command of English and Turkish, both written and verbal",
+    "As a leader in medical technology, we constantly push the boundaries to create better outcomes and experiences for patients, no matter where they live or what health issues they are facing"
+   ]
+  },
+  {
+   "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100516EXTERNALENGLOBAL",
+   "company": "Siemens Healthineers",
+   "title": "Product Specialist",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-10-02",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100516EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Work Experience",
+    "Minimum of 3 years of experience in a product-related role",
+    "prior experience in a clinical or business environment is preferred",
+    "Experience in Product Management or Marketing within the healthcare or technology sector",
+    "Fluency in English"
+   ]
+  },
+  {
+   "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100149EXTERNALENGLOBAL",
+   "company": "Siemens Healthineers",
+   "title": "Sales Account Manager - Medical Imaging",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-09-24",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100149EXTERNALENGLOBAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "%70 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Work Experience",
+    "Bachelor's degree in Engineering",
+    "Proven experience in the medical device and healthcare industry",
+    "Experience in selling imaging solutions is considered a strong advantage",
+    "Willingness to travel up to 70%"
+   ]
+  },
+  {
+   "id": "ph:https://www.jobs.abbott/us/en:ABLAUS31159634ENUSEXTERNAL",
+   "company": "Abbott",
+   "title": "Tıbbi Satış Temsilcisi – Genel Başvuru",
+   "location": "Istanbul, State Not Indicated, Türkiye",
+   "posted": "2026-08-19",
+   "url": "https://www.jobs.abbott/us/en/job/ABLAUS31159634ENUSEXTERNAL",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Üniversite veya yüksekokul mezunu,",
+    "Sağlık sektöründe minimum 2 yıl satış deneyimine sahip,",
+    "Minimum 2 yıl aktif sürüş deneyimi olan,",
+    "Seyahat engeli bulunmayan,"
+   ]
+  },
+  {
+   "id": "wd:thermofisher:R-01368579",
+   "company": "Thermo Fisher",
+   "title": "FSP Sr Manager/Manager Clinical Operations",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/FSP-Manager-Clinical-Operations_R-01368579",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:thermofisher:R-01340398",
+   "company": "Thermo Fisher",
+   "title": "Clinical Research Associate (CRA) - Multiple Levels",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----All-Levels_R-01340398",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:thermofisher:R-01339813",
+   "company": "Thermo Fisher",
+   "title": "Clinical Trial Coordinator",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Trial-Coordinator_R-01339813",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:alcon:R-2026-47238",
+   "company": "Alcon",
+   "title": "Sr.Associate, Surgical Field Sales",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:alcon:R-2026-51030",
+   "company": "Alcon",
+   "title": "National Sales Manager Surgical, Türkiye",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/National-Sales-Manager-Surgical--Trkiye_R-2026-51030-2",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:alcon:R-2026-50870",
+   "company": "Alcon",
+   "title": "Demand Planner (S&OP)",
+   "location": "4 Locations",
+   "posted": "",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/Demand-Planner--S-OP-_R-2026-50870-1",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:mastercard:R-295215",
+   "company": "Mastercard",
+   "title": "Director, Commercialization, Security Solutions",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Commercialization--Security-Solutions_R-295215",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:mastercard:R-292672",
+   "company": "Mastercard",
+   "title": "Manager, Product Management",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Product-Management_R-292672",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:mastercard:R-288602",
+   "company": "Mastercard",
+   "title": "Director, SME",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--SME_R-288602",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:mastercard:R-277139",
+   "company": "Mastercard",
+   "title": "Director, Account Management",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Account-Management_R-277139",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
+   "id": "wd:mastercard:R-294318",
+   "company": "Mastercard",
+   "title": "Director, Eastern Europe Division Lead, Security Solutions",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Eastern-Europe-Division-Lead--Security-Solutions_R-294318",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
   {
    "id": "wd:abbott:31168815",
    "company": "Abbott (Workday)",
