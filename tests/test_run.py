@@ -51,7 +51,7 @@ def test_language_and_travel():
 
 
 class FakeHttp:
-    def post_json(self, url, body):
+    def post_json(self, url, body, headers=None):
         if body["searchText"] == "Istanbul" and body["offset"] == 0:
             return {"total": 2, "jobPostings": [
                 {"title": "Service Specialist", "externalPath": "/job/Istanbul/Service-Specialist_R1",

@@ -60,18 +60,27 @@ class Http:
             time.sleep(DELAY - gap)
         self.last = time.time()
 
-    def get(self, url: str, **kw) -> requests.Response:
-        self._wait()
-        r = self.s.get(url, timeout=TIMEOUT, **kw)
+    def _send(self, method: str, url: str, **kw) -> requests.Response:
+        """429/503 gelirse bekleyip en fazla 4 kez dener."""
+        for attempt in range(4):
+            self._wait()
+            r = self.s.request(method, url, timeout=TIMEOUT, **kw)
+            if r.status_code not in (429, 503):
+                r.raise_for_status()
+                return r
+            ra = r.headers.get("Retry-After", "")
+            wait = int(ra) if ra.isdigit() else 8 * (attempt + 1)
+            time.sleep(min(wait, 60))
         r.raise_for_status()
         return r
 
-    def post_json(self, url: str, body: dict) -> dict:
-        self._wait()
-        r = self.s.post(url, json=body, timeout=TIMEOUT,
-                        headers={"Accept": "application/json", "Content-Type": "application/json"})
-        r.raise_for_status()
-        return r.json()
+    def get(self, url: str, **kw) -> requests.Response:
+        return self._send("GET", url, **kw)
+
+    def post_json(self, url: str, body: dict, headers: dict | None = None) -> dict:
+        h = {"Accept": "application/json", "Content-Type": "application/json"}
+        h.update(headers or {})
+        return self._send("POST", url, json=body, headers=h).json()
 
 
 # ----------------------------------------------------------------------------- kaynak listesi
@@ -115,12 +124,19 @@ LOC_HINT = re.compile(r"istanbul|i̇stanbul|türkiye|turkiye|turkey|\d+\s+(locat
 def fetch_workday(http: Http, src: dict) -> list[dict]:
     host, tenant, site = src["host"], src["tenant"], src["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}"
+    page = f"https://{host}/{site}"
+    # Tarayıcı gibi önce sayfayı aç (çerezler), sonra aramayı aynı oturumla yap
+    try:
+        http.get(page, headers={"Accept": "text/html,application/xhtml+xml"})
+    except Exception:
+        pass
+    hdr = {"Origin": f"https://{host}", "Referer": page}
     found: dict[str, dict] = {}
     for q in ("Istanbul", "Türkiye", "Turkey"):
         offset = 0
         while offset < 200:
             data = http.post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20,
-                                                  "offset": offset, "searchText": q})
+                                                  "offset": offset, "searchText": q}, headers=hdr)
             posts = data.get("jobPostings") or []
             for p in posts:
                 path = p.get("externalPath")
@@ -134,7 +150,7 @@ def fetch_workday(http: Http, src: dict) -> list[dict]:
     jobs = []
     for path, p in list(found.items())[:MAX_PER_SOURCE]:
         try:
-            info = http.get(api + path, headers={"Accept": "application/json"}).json().get("jobPostingInfo", {})
+            info = http.get(api + path, headers={"Accept": "application/json", **hdr}).json().get("jobPostingInfo", {})
         except Exception:
             info = {}
         locs = [info.get("location") or p.get("locationsText") or ""] + list(info.get("additionalLocations") or [])
@@ -167,6 +183,10 @@ def fetch_successfactors(http: Http, src: dict) -> list[dict]:
         r = http.get(f"{root}/search/", params={"q": "", "locationsearch": "Istanbul", "startrow": start})
         soup = BeautifulSoup(r.text, "html.parser")
         rows = soup.select("tr.data-row")
+        if start == 0:
+            src.setdefault("_debug", []).append(
+                f"http {r.status_code}, {len(r.text)} bayt, satır={len(rows)}, "
+                f"başlık={(soup.title.get_text(strip=True) if soup.title else '')[:60]}")
         if not rows:
             break
         new = 0
@@ -219,7 +239,13 @@ def fetch_phenom(http: Http, src: dict) -> list[dict]:
         for frm in range(0, 100, 10):
             r = http.get(f"{base}/search-results", params={"keywords": q, "from": frm, "s": 1})
             ddo = _phenom_ddo(r.text)
-            jobs = (((ddo.get("eagerLoadRefineSearch") or {}).get("data") or {}).get("jobs")) or []
+            elr = ddo.get("eagerLoadRefineSearch") or {}
+            jobs = ((elr.get("data") or {}).get("jobs")) or []
+            if frm == 0:
+                src.setdefault("_debug", []).append(
+                    f"{q}: http {r.status_code}, {len(r.text)} bayt, ddo={'var' if ddo else 'yok'}, "
+                    f"hits={elr.get('totalHits')}, jobs={len(jobs)}, örnek_konum="
+                    f"{[ (j.get('location') or j.get('cityStateCountry') or '') for j in jobs[:3]]}")
             if not jobs:
                 break
             for j in jobs:
@@ -395,6 +421,8 @@ def main() -> int:
             msg = f"{type(e).__name__}: {e}"[:200]
             st.update(ok=False, count=0, error=msg)
             print(f"[hata] {src['name']}: {msg}", flush=True)
+        if src.get("_debug"):
+            st["debug"] = " | ".join(src["_debug"])[:600]
         status.append(st)
 
     seen = set()
