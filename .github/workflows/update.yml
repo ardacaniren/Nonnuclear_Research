@@ -36,12 +36,12 @@ jobs:
             try { $v = & $c --version 2>&1; if ($LASTEXITCODE -eq 0) { $py = $c; break } } catch {}
           }
           $who = [Security.Principal.WindowsIdentity]::GetCurrent().Name
-          if (-not $py) { Write-Output "::error::Python bulunamadı. Hesap: $who. Adaylar: $($cands -join ' ; ')"; exit 1 }
-          Write-Output "::notice::Python: $py ($v), hesap: $who"
+          if (-not $py) { Write-Output "::error::Python not found. Account: $who. Candidates: $($cands -join ' ; ')"; exit 1 }
+          Write-Output "::notice::Python: $py ($v), account: $who"
           & $py -m venv .venv
-          if ($LASTEXITCODE -ne 0) { Write-Output "::error::venv kurulamadı ($py)"; exit 1 }
+          if ($LASTEXITCODE -ne 0) { Write-Output "::error::venv failed ($py)"; exit 1 }
           .\.venv\Scripts\python -m pip install --quiet --disable-pip-version-check requests beautifulsoup4 2>&1 | Tee-Object -Variable pipout
-          if ($LASTEXITCODE -ne 0) { Write-Output "::error::pip hatası: $($pipout | Select-Object -Last 3)"; exit 1 }
+          if ($LASTEXITCODE -ne 0) { Write-Output "::error::pip error: $($pipout | Select-Object -Last 3)"; exit 1 }
       - name: Tara
         run: .\.venv\Scripts\python scraper\run.py
       - name: Değişiklikleri kaydet
@@ -51,7 +51,7 @@ jobs:
           git add data
           git diff --cached --quiet
           if ($LASTEXITCODE -ne 0) {
-            git commit -m "İlanlar güncellendi"
+            git commit -m "Ilanlar guncellendi"
             git pull --rebase --autostash origin main
             git push
           }
