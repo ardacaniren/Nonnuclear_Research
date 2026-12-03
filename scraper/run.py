@@ -26,7 +26,7 @@ DATA = ROOT / "data"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 DELAY = 1.5          # istekler arası bekleme (saniye)
-SOURCE_GAP = 5       # kaynaklar arası bekleme (saniye)
+SOURCE_GAP = 2       # kaynaklar arası bekleme (saniye)
 TIMEOUT = 25
 MAX_PER_SOURCE = 150  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
 
@@ -133,7 +133,57 @@ def classify(name: str, url: str) -> dict:
 LOC_HINT = re.compile(r"istanbul|İstanbul|i̇stanbul|türkiye|turkiye|turkey|\d+\s+(locations|lokasyon|konum)", re.I)
 
 
+WD_SITE_GUESSES = ["External", "Careers", "careers", "External_Careers", "External_Career_Site", "ExternalCareerSite",
+                   "{t}", "{T}", "{T}_Careers", "{T}Careers", "{t}_careers", "{t}careers", "jobs", "Jobs", "Search", "Global", "en-US"]
+WD_HOSTS = ["wd1", "wd3", "wd5", "wd12", "wd103", "wd501"]
+
+
+def _wd_probe(http: Http, host: str, tenant: str, site: str) -> bool:
+    try:
+        http.post_json(f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
+                       {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""})
+        return True
+    except requests.HTTPError as e:
+        if e.response is not None and e.response.status_code in (429, 503):
+            raise
+        return False
+    except requests.RequestException:
+        return False
+
+
+def _wd_autofix(http: Http, src: dict) -> bool:
+    """Yanlış Workday adresi için yaygın site adlarını / sunucuları dener; bulursa src'yi günceller."""
+    tenant = src["tenant"]
+    T = tenant[:1].upper() + tenant[1:]
+    sites = [src["site"]] + [g.replace("{t}", tenant).replace("{T}", T) for g in WD_SITE_GUESSES]
+    cur = src["host"].split(".")[1]
+    hosts = [src["host"]] + [f"{tenant}.{w}.myworkdayjobs.com" for w in WD_HOSTS if w != cur]
+    tries = 0
+    for host in hosts:
+        for site in (sites if host == src["host"] else sites[:6]):
+            if host == src["host"] and site == src["site"]:
+                continue
+            tries += 1
+            if tries > 30:
+                return False
+            if _wd_probe(http, host, tenant, site):
+                src.update(host=host, site=site, url=f"https://{host}/{site}")
+                src.setdefault("_debug", []).append(f"Adres otomatik düzeltildi: https://{host}/{site}")
+                return True
+    return False
+
+
 def fetch_workday(http: Http, src: dict) -> list[dict]:
+    try:
+        return _fetch_workday(http, src)
+    except requests.HTTPError as e:
+        code = e.response.status_code if e.response is not None else 0
+        if code in (400, 404, 422) and _wd_autofix(http, src):
+            return _fetch_workday(http, src)
+        raise
+
+
+def _fetch_workday(http: Http, src: dict) -> list[dict]:
     host, tenant, site = src["host"], src["tenant"], src["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}"
     page = f"https://{host}/{site}"
@@ -407,6 +457,7 @@ def required_years(desc: str) -> int | None:
 
 ROLE_CATS = [
     ("İhale & Teklif", r"tender|ihale|proposal|teklif|\bbid\b|quotation|pricing|order management|sipariş"),
+    ("Bankacılık & Finans", r"bank|banka|credit|kredi|risk|treasury|hazine|audit|denetim|müfettiş|teftiş|finance|finans|payment|ödeme|fraud|compliance analyst|kyc|aml"),
     ("Klinik Araştırma", r"clinical research|\bcra\b|clinical trial|site (activation|management)|study (start|coordinator)"),
     ("Uygulama & Ürün Uzmanı", r"application|product specialist|clinical specialist|ürün uzman|uygulama uzman|clinical application"),
     ("Teknik Servis & Destek", r"customer success|service|servis|support|destek|field|saha|maintenance|bakım|helpdesk|technical specialist|installation"),
@@ -484,7 +535,11 @@ def evaluate(job: dict, rules: dict) -> dict:
         if m:
             tag(f"Başlık: {m.group(0).strip()}", "bad"); fail = True
             break
-    if not any(re.search(p, title, re.I) for p in rules["baslikta_arti"]):
+    eng_ok = any(re.search(r"degree|bachelor|graduat|universit|mezun|lisans|bölüm|faculty|fakülte", s_, re.I)
+                 and re.search(r"engineer|mühendis", s_, re.I) for s_ in sentences(desc))
+    if eng_ok:
+        tag("Mühendislik mezunu kabul", "ok")
+    elif not any(re.search(p, title, re.I) for p in rules["baslikta_arti"]):
         tag("Rol alanı uymuyor", "bad"); fail = True
 
     # deneyim
@@ -534,7 +589,8 @@ def evaluate(job: dict, rules: dict) -> dict:
     req = [s for s in sentences(desc)
            if re.search(r"experience|years|degree|bachelor|english|travel|deneyim|tecrübe|lisans|mezun|ingilizce|seyahat", s, re.I)]
     return {"fit": not fail, "tags": tags, "years": yrs, "req": [r[:220] for r in req[:5]],
-            "role": role_category(title), "cv": cv_match(title, desc, not fail, yrs)}
+            "role": role_category(title), "cv": min(100, cv_match(title, desc, not fail, yrs) + (15 if eng_ok and not fail else 0)),
+            "eng": eng_ok}
 
 
 # ----------------------------------------------------------------------------- ana akış
@@ -563,7 +619,7 @@ def main() -> int:
             status.append(st); continue
         try:
             got = fn(http, src)
-            st.update(ok=True, count=len(got), error="")
+            st.update(ok=True, count=len(got), error="", url=src["url"])
             jobs.extend(got)
             print(f"[ok] {src['name']}: {len(got)}", flush=True)
         except Exception as e:  # kaynak bozuksa diğerleri devam etsin

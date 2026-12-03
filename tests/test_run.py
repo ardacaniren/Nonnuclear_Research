@@ -92,3 +92,24 @@ def test_role_and_cv():
     good = ev("Field Service Engineer - Medical Devices", desc="Troubleshooting medical device equipment, installation and maintenance. 2 years of experience. English.")
     weak = ev("Marketing Analyst", desc="Brand campaigns.")
     assert good["cv"] > weak["cv"] and good["cv"] >= 50
+
+
+def test_engineering_accepted_rule():
+    r = ev("Credit Risk Analyst", desc="Bachelor's degree in Engineering, Statistics, Economics or Logistics. Good English.")
+    assert r["fit"] and r["eng"] and any(t["t"] == "Mühendislik mezunu kabul" for t in r["tags"])
+    assert r["role"] == "Bankacılık & Finans"
+    assert not ev("Credit Risk Officer", desc="Degree in Economics or Business.")["fit"]
+    assert ev("Credit Risk Officer", desc="Degree in Engineering or Economics.")["fit"]
+
+
+def test_workday_autofix():
+    class H:
+        calls = []
+        def post_json(self, url, body, headers=None):
+            if "/Careers/" in url:
+                return {"total": 0, "jobPostings": []}
+            import requests
+            r = requests.Response(); r.status_code = 422
+            raise requests.HTTPError(response=r)
+    src = run.classify("X", "https://acme.wd3.myworkdayjobs.com/Wrong")
+    assert run._wd_autofix(H(), src) and src["site"] == "Careers"

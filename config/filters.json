@@ -8,7 +8,7 @@
 
   "baslikta_olmasin": ["senior", "\\bsr\\.?\\b", "\\blead\\b", "manager", "müdür", "director", "direktör", "\\bhead\\b", "principal", "\\bvp\\b", "vice president", "intern", "stajyer", "working student", "part[- ]time", "trainee",
                        "software", "developer", "firmware", "embedded", "design engineer", "designer", "layout", "rf design", "analog design", "frontend", "backend", "full[- ]?stack", "devops", "data engineer", "machine learning", "\\bai engineer", "\\bsre\\b",
-                       "accountant", "accounting", "muhasebe", "payroll", "legal", "lawyer", "counsel", "avukat", "tax", "audit",
+                       "accountant", "accounting", "muhasebe", "payroll", "legal", "lawyer", "counsel", "avukat", "tax",
                        "nurse", "hemşire", "physician", "doctor", "pharmacist", "medical lead", "medical science liaison",
                        "german", "french", "arabic", "russian", "italian", "spanish", "dutch", "polish"],
 

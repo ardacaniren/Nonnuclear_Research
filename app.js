@@ -126,7 +126,7 @@
     const base = state.jobs.filter((j) => state.tab === 'all' || j.fit);
     const counts = {};
     base.forEach((j) => { const k = j.sector || 'Diğer'; counts[k] = (counts[k] || 0) + 1; });
-    const order = ['Medikal Cihaz', 'İlaç & Klinik Araştırma', 'Teknoloji & IT', 'Enerji & Endüstri', 'Tüketim Ürünleri (FMCG)', 'Finans & Ödeme', 'Lojistik', 'Oyun & Dijital', 'Diğer'];
+    const order = ['Medikal Cihaz', 'İlaç & Klinik Araştırma', 'Teknoloji & IT', 'Enerji & Endüstri', 'Tüketim Ürünleri (FMCG)', 'Bankacılık & Finans', 'Lojistik', 'Oyun & Dijital', 'Diğer'];
     const names = Object.keys(counts).sort((a, b) => (order.indexOf(a) + 99 * (order.indexOf(a) < 0)) - (order.indexOf(b) + 99 * (order.indexOf(b) < 0)));
     const chip = (key, label, n) => `<button class="chip ${state.sector === key ? 'active' : ''}" data-sector="${esc(key)}">${esc(label)} <span class="count">${n}</span></button>`;
     $('#sectors').innerHTML = chip('', 'Tüm sektörler', base.length) + names.map((k) => chip(k, k, counts[k])).join('');
