@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 60
     defaults:
       run:
-        shell: powershell
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command ". '{0}'"
     steps:
       - uses: actions/checkout@v4
       - name: Python ortamı
