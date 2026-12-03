@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:19:18+00:00",
+ "updated": "2026-12-03T14:32:13+00:00",
  "jobs": [
   {
    "id": "wd:maersk:R205707",
@@ -186,7 +186,7 @@
     "Commitment to Maersk values while delivering an exceptional customer experience",
     "Fluency in both English and the local language (required)"
    ],
-   "role": "Diğer",
+   "role": "Teknik Servis & Destek",
    "cv": 34
   },
   {
@@ -821,9 +821,15 @@
     }
    ],
    "years": null,
-   "req": [],
+   "req": [
+    "Degree in Business Administration, IT, mechanical engineering, physics or similar",
+    "Experience in consulting or industry with focus on digital technology related to manufacturing",
+    "Advanced experience with IT solutions in SAP ERP (SD, aATP and/or MM)",
+    "Very good language skills in English",
+    "Willingness to travel"
+   ],
    "role": "Diğer",
-   "cv": 0
+   "cv": 20
   },
   {
    "id": "sr:BoschGroup:744000160534969",
@@ -842,9 +848,13 @@
     }
    ],
    "years": null,
-   "req": [],
+   "req": [
+    "University Degree in Mechanical or Metallurgical Engineering or other Engineering areas",
+    "Fluent in English (both written and spoken)",
+    "Knowledge of ISO 9001/IATF 16949, audit experience is an asset"
+   ],
    "role": "Kalite & Regülasyon",
-   "cv": 6
+   "cv": 8
   },
   {
    "id": "wd:gevernova:R5050517",
@@ -893,6 +903,10 @@
    "tags": [
     {
      "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Design Engineer",
      "k": "bad"
     },
     {
@@ -997,11 +1011,15 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Engineer--Analog-Design-Engineering_R268140-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
     },
     {
      "t": "2 yıl deneyim",
@@ -1106,11 +1124,15 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Engineer--Firmware-Engineering_R268143",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Firmware",
+     "k": "bad"
     },
     {
      "t": "3 yıl deneyim",
@@ -1150,6 +1172,10 @@
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
     },
     {
      "t": "7+ yıl deneyim",
@@ -1247,6 +1273,10 @@
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
     },
     {
      "t": "8+ yıl deneyim",
@@ -1491,6 +1521,10 @@
      "k": "bad"
     },
     {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
+    },
+    {
      "t": "5+ yıl deneyim",
      "k": "bad"
     }
@@ -1710,11 +1744,15 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Design-Evaluation-Engineering_R266034",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Designer",
+     "k": "bad"
     },
     {
      "t": "%10 seyahat",
@@ -1817,11 +1855,15 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--RF-Design-Engineering_R266033-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
     },
     {
      "t": "%10 seyahat",
