@@ -62,15 +62,15 @@ class Http:
 
     def _send(self, method: str, url: str, **kw) -> requests.Response:
         """429/503 gelirse bekleyip en fazla 4 kez dener."""
-        for attempt in range(4):
+        for attempt in range(2):
             self._wait()
             r = self.s.request(method, url, timeout=TIMEOUT, **kw)
-            if r.status_code not in (429, 503):
+            if r.status_code not in (429, 503) or attempt == 1:
                 r.raise_for_status()
                 return r
             ra = r.headers.get("Retry-After", "")
-            wait = int(ra) if ra.isdigit() else 8 * (attempt + 1)
-            time.sleep(min(wait, 60))
+            wait = int(ra) if ra.isdigit() else 3
+            time.sleep(min(wait, 5))
         r.raise_for_status()
         return r
 
