@@ -109,11 +109,14 @@
   }
 
   function renderSources() {
-    const rows = [...state.sources].sort((a, b) => (a.ok === b.ok ? b.count - a.count : a.ok ? -1 : 1));
+    const good = (s) => s.ok || s.kept;
+    const rows = [...state.sources].sort((a, b) => (good(a) === good(b) ? b.count - a.count : good(a) ? -1 : 1));
     $('#sources').innerHTML = rows.length ? rows.map((s) => `<div class="src ${s.ok ? '' : 'bad'}">
       <div><strong>${esc(s.name)}</strong> <span class="meta">· ${esc(s.kind)}</span>
-        ${s.ok ? '' : `<div class="err">Hata: ${esc(s.error)} — linki kontrol et</div>`}</div>
-      <span class="n">${s.ok ? s.count + ' ilan' : 'çalışmadı'}</span></div>`).join('')
+        ${s.ok ? (s.via ? `<div class="meta">${esc(s.via)}</div>` : '') : s.kept
+          ? `<div class="meta">Otomatik taramada erişilemedi; son tarayıcı taramasındaki ilanlar gösteriliyor.</div>`
+          : `<div class="err">Hata: ${esc(s.error)} — linki kontrol et</div>`}</div>
+      <span class="n">${s.ok || s.kept ? s.count + ' ilan' : 'çalışmadı'}</span></div>`).join('')
       : '<p class="empty">Kaynak durumu ilk güncellemeden sonra görünecek.</p>';
   }
 

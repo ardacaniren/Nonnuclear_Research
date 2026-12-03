@@ -118,7 +118,7 @@ def classify(name: str, url: str) -> dict:
 
 # ----------------------------------------------------------------------------- Workday
 
-LOC_HINT = re.compile(r"istanbul|i̇stanbul|türkiye|turkiye|turkey|\d+\s+(locations|lokasyon|konum)", re.I)
+LOC_HINT = re.compile(r"istanbul|İstanbul|i̇stanbul|türkiye|turkiye|turkey|\d+\s+(locations|lokasyon|konum)", re.I)
 
 
 def fetch_workday(http: Http, src: dict) -> list[dict]:
@@ -251,7 +251,7 @@ def fetch_phenom(http: Http, src: dict) -> list[dict]:
             for j in jobs:
                 seq = j.get("jobSeqNo") or j.get("jobId")
                 where = " ".join(str(j.get(k) or "") for k in ("location", "cityStateCountry", "city", "country"))
-                if seq and seq not in found and re.search(r"istanbul|i̇stanbul|türkiye|turkey", where, re.I):
+                if seq and seq not in found and re.search(r"istanbul|İstanbul|i̇stanbul|türkiye|turkey", where, re.I):
                     j["_where"] = where
                     found[seq] = j
             if len(jobs) < 10:
@@ -404,7 +404,7 @@ def main() -> int:
             prev = {}
 
     http = Http()
-    jobs, status = [], []
+    jobs, status, carried = [], [], []
     stamp = now_iso()
     for src in sources:
         st = {"name": src["name"], "url": src["url"], "kind": src["kind"], "checked": stamp}
@@ -419,8 +419,11 @@ def main() -> int:
             print(f"[ok] {src['name']}: {len(got)}", flush=True)
         except Exception as e:  # kaynak bozuksa diğerleri devam etsin
             msg = f"{type(e).__name__}: {e}"[:200]
-            st.update(ok=False, count=0, error=msg)
-            print(f"[hata] {src['name']}: {msg}", flush=True)
+            # Erişilemeyen kaynağın daha önce (ör. tarayıcıyla) eklenmiş ilanlarını koru
+            old = [j for j in prev.values() if j.get("company") == src["name"]]
+            carried.extend(old)
+            st.update(ok=False, count=len(old), error=msg, kept=bool(old))
+            print(f"[hata] {src['name']}: {msg} ({len(old)} eski ilan korundu)", flush=True)
         if src.get("_debug"):
             st["debug"] = " | ".join(src["_debug"])[:600]
         status.append(st)
@@ -439,6 +442,10 @@ def main() -> int:
             "first_seen": old.get("first_seen") or stamp,
             **ev,
         })
+    for j in carried:
+        if j["id"] not in seen:
+            seen.add(j["id"])
+            out.append(j)
     out.sort(key=lambda x: (x["first_seen"], x["posted"]), reverse=True)
 
     DATA.mkdir(exist_ok=True)

@@ -5,37 +5,41 @@
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+   "checked": "2026-12-03T12:35:37+00:00",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "via": "Tarayıcı ile tarandı"
   },
   {
    "name": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://danaher.wd1.myworkdayjobs.com/wday/cxs/danaher/DanaherJobs/jobs"
+   "checked": "2026-12-03T12:35:37+00:00",
+   "ok": true,
+   "count": 6,
+   "error": "",
+   "via": "Tarayıcı ile tarandı"
   },
   {
    "name": "Baxter",
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs"
+   "checked": "2026-12-03T12:35:37+00:00",
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "via": "Tarayıcı ile tarandı"
   },
   {
    "name": "Roche",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "workday",
-   "checked": "2026-12-03T11:47:11+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs"
+   "checked": "2026-12-03T12:35:37+00:00",
+   "ok": true,
+   "count": 3,
+   "error": "",
+   "via": "Tarayıcı ile tarandı"
   },
   {
    "name": "Edwards Lifesciences",
