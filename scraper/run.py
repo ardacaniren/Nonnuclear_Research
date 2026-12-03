@@ -88,19 +88,30 @@ class Http:
 
 def load_sources(path: Path = CONFIG / "sources.txt") -> list[dict]:
     out = []
+    sector = "Diğer"
     for raw in path.read_text(encoding="utf-8").splitlines():
         line = raw.strip()
+        if line.startswith("## "):
+            sector = line[3:].strip()
+            continue
         if not line or line.startswith("#"):
             continue
         if "|" in line:
             name, url = [p.strip() for p in line.split("|", 1)]
         else:
             name, url = "", line
-        out.append(classify(name, url))
+        src = classify(name, url)
+        src["sector"] = sector
+        out.append(src)
     return out
 
 
 def classify(name: str, url: str) -> dict:
+    low = url.lower()
+    for prefix, kind in (("sr:", "smartrecruiters"), ("lever:", "lever"), ("gh:", "greenhouse")):
+        if low.startswith(prefix):
+            key = url.split(":", 1)[1].strip()
+            return {"name": name or key, "url": key, "kind": kind, "key": key}
     if url.lower().startswith("phenom:"):
         base = url.split(":", 1)[1].strip().rstrip("/")
         base = re.sub(r"/search-results.*$", "", base)
@@ -294,7 +305,76 @@ def fetch_phenom(http: Http, src: dict) -> list[dict]:
     return out
 
 
-FETCHERS = {"workday": fetch_workday, "successfactors": fetch_successfactors, "phenom": fetch_phenom}
+# ----------------------------------------------------------------------------- SmartRecruiters / Lever / Greenhouse (herkese açık API)
+
+TR_LOC = re.compile(r"istanbul|İstanbul|i̇stanbul|türkiye|turkiye|turkey", re.I)
+
+
+def fetch_smartrecruiters(http: Http, src: dict) -> list[dict]:
+    key = src["key"]
+    out, offset = [], 0
+    while offset < 500:
+        d = http.get(f"https://api.smartrecruiters.com/v1/companies/{key}/postings",
+                     params={"country": "tr", "limit": 100, "offset": offset}).json()
+        items = d.get("content") or []
+        for p in items:
+            loc = p.get("location") or {}
+            where = ", ".join(x for x in (loc.get("city"), loc.get("region"), loc.get("country")) if x)
+            if not TR_LOC.search(where) and (loc.get("country") or "").lower() != "tr":
+                continue
+            desc = ""
+            try:
+                det = http.get(f"https://api.smartrecruiters.com/v1/companies/{key}/postings/{p['id']}").json()
+                secs = ((det.get("jobAd") or {}).get("sections")) or {}
+                desc = strip_html(" ".join((v or {}).get("text", "") for v in secs.values()))
+            except Exception:
+                pass
+            out.append({"id": f"sr:{key}:{p['id']}", "company": src["name"], "title": p.get("name") or "",
+                        "location": where + (" (Türkiye)" if "tür" not in where.lower() and "turk" not in where.lower() else ""),
+                        "posted": (p.get("releasedDate") or "")[:10],
+                        "url": f"https://jobs.smartrecruiters.com/{key}/{p['id']}", "description": desc})
+        offset += len(items)
+        if len(items) < 100:
+            break
+    return out
+
+
+def fetch_lever(http: Http, src: dict) -> list[dict]:
+    key = src["key"]
+    data = http.get(f"https://api.lever.co/v0/postings/{key}", params={"mode": "json"}).json()
+    out = []
+    for p in data:
+        cats = p.get("categories") or {}
+        where = " ".join([cats.get("location") or ""] + list(cats.get("allLocations") or []))
+        if not TR_LOC.search(where):
+            continue
+        desc = strip_html((p.get("descriptionPlain") or "") + " " +
+                          " ".join(strip_html(x.get("content", "")) for x in p.get("lists") or []))
+        ts = p.get("createdAt")
+        out.append({"id": f"lv:{key}:{p['id']}", "company": src["name"], "title": p.get("text") or "",
+                    "location": cats.get("location") or where.strip(),
+                    "posted": dt.datetime.fromtimestamp(ts / 1000, dt.timezone.utc).date().isoformat() if ts else "",
+                    "url": p.get("hostedUrl") or "", "description": desc})
+    return out
+
+
+def fetch_greenhouse(http: Http, src: dict) -> list[dict]:
+    key = src["key"]
+    data = http.get(f"https://boards-api.greenhouse.io/v1/boards/{key}/jobs", params={"content": "true"}).json()
+    out = []
+    for p in data.get("jobs") or []:
+        where = (p.get("location") or {}).get("name") or ""
+        offices = " ".join(o.get("name", "") for o in p.get("offices") or [])
+        if not TR_LOC.search(where + " " + offices):
+            continue
+        out.append({"id": f"gh:{key}:{p['id']}", "company": src["name"], "title": p.get("title") or "",
+                    "location": where or offices, "posted": (p.get("updated_at") or "")[:10],
+                    "url": p.get("absolute_url") or "", "description": strip_html(html.unescape(p.get("content") or ""))})
+    return out
+
+
+FETCHERS = {"workday": fetch_workday, "successfactors": fetch_successfactors, "phenom": fetch_phenom,
+            "smartrecruiters": fetch_smartrecruiters, "lever": fetch_lever, "greenhouse": fetch_greenhouse}
 
 
 # ----------------------------------------------------------------------------- "bana uygun" değerlendirmesi
@@ -323,6 +403,52 @@ def required_years(desc: str) -> int | None:
             if 0 < n <= 20:
                 best = n if best is None else max(best, n)
     return best
+
+
+ROLE_CATS = [
+    ("İhale & Teklif", r"tender|ihale|proposal|teklif|\bbid\b|quotation|pricing|order management|sipariş"),
+    ("Klinik Araştırma", r"clinical research|\bcra\b|clinical trial|site (activation|management)|study (start|coordinator)"),
+    ("Uygulama & Ürün Uzmanı", r"application|product specialist|clinical specialist|ürün uzman|uygulama uzman|clinical application"),
+    ("Teknik Servis & Destek", r"service|servis|support|destek|field|saha|maintenance|bakım|helpdesk|technical specialist|installation"),
+    ("Satış & Presales", r"sales|satış|pre-?sales|account|business development|territory|solution(s)? (engineer|consultant|specialist)|commercial"),
+    ("Kalite & Regülasyon", r"quality|kalite|regulatory|regülasyon|ruhsat|compliance|\bqa\b|validation|registration"),
+    ("IT & Altyapı", r"network|system(s)? (engineer|admin)|infrastructure|\bit\b|cloud|\bnoc\b|data ?center|helpdesk"),
+    ("Operasyon & Tedarik", r"operations|operasyon|supply|logistics|lojistik|planning|planlama|procurement|purchasing|satın ?alma|customer service|coordinator|koordinatör"),
+    ("Mühendislik & Proje", r"engineer|mühendis|project|proje"),
+]
+
+CV_KEYS = {  # CV'deki deneyim ve becerilerden: anahtar kelime -> ağırlık
+    r"technical service|teknik servis|field service": 3, r"service|servis": 2, r"support|destek": 2,
+    r"troubleshoot|root.cause|arıza|fault": 2, r"medical device|tıbbi cihaz|medikal|medtech": 3, r"hospital|hastane|clinical|klinik": 1,
+    r"tender|ihale|proposal|teklif|bid": 3, r"technical (report|documentation)|şartname|specification": 1,
+    r"customer|müşteri": 1, r"warranty|garanti|spare part|yedek parça": 2, r"installation|kurulum|maintenance|bakım": 2,
+    r"electrical|electronic|elektrik|elektronik": 2, r"engineer|mühendis": 1, r"network|ağ|vmware|virtuali[sz]ation|data ?center|infrastructure|cloud": 2,
+    r"erp|odoo|crm|ticket": 1, r"english|ingilizce": 1, r"cross.?functional|coordinat|koordin|global team|regional": 1,
+    r"operations|operasyon|process improvement|süreç": 1, r"equipment|device|cihaz|hardware|donanım": 1,
+}
+
+
+def role_category(title: str) -> str:
+    for name, pat in ROLE_CATS:
+        if re.search(pat, title, re.I):
+            return name
+    return "Diğer"
+
+
+def cv_match(title: str, desc: str, fit: bool, years: int | None) -> int:
+    t, d = title.lower(), desc.lower()
+    score = 0
+    for pat, w in CV_KEYS.items():
+        if re.search(pat, t):
+            score += 6 * w
+        elif re.search(pat, d):
+            score += 2 * w
+    score = min(score, 90)
+    if years is not None and years <= 3:
+        score += 10
+    if not fit:
+        score = min(score, 45)
+    return max(0, min(100, score))
 
 
 def sentences(desc: str) -> list[str]:
@@ -407,7 +533,8 @@ def evaluate(job: dict, rules: dict) -> dict:
     # özet: şartlardan birkaç satır
     req = [s for s in sentences(desc)
            if re.search(r"experience|years|degree|bachelor|english|travel|deneyim|tecrübe|lisans|mezun|ingilizce|seyahat", s, re.I)]
-    return {"fit": not fail, "tags": tags, "years": yrs, "req": [r[:220] for r in req[:5]]}
+    return {"fit": not fail, "tags": tags, "years": yrs, "req": [r[:220] for r in req[:5]],
+            "role": role_category(title), "cv": cv_match(title, desc, not fail, yrs)}
 
 
 # ----------------------------------------------------------------------------- ana akış
@@ -429,7 +556,7 @@ def main() -> int:
     for n, src in enumerate(sources):
         if n:
             time.sleep(SOURCE_GAP)
-        st = {"name": src["name"], "url": src["url"], "kind": src["kind"], "checked": stamp}
+        st = {"name": src["name"], "url": src["url"], "kind": src["kind"], "sector": src.get("sector", "Diğer"), "checked": stamp}
         fn = FETCHERS.get(src["kind"])
         if not fn:
             st.update(ok=False, count=0, error="Link türü tanınmadı")
@@ -467,6 +594,7 @@ def main() -> int:
             pass
         time.sleep(SOURCE_GAP)
 
+    sector_of = {src["name"]: src.get("sector", "Diğer") for src in sources}
     seen = set()
     out = []
     for j in jobs:
@@ -477,11 +605,14 @@ def main() -> int:
         old = prev.get(j["id"], {})
         out.append({
             "id": j["id"], "company": j["company"], "title": j["title"], "location": j["location"],
-            "posted": j["posted"], "url": j["url"],
+            "posted": j["posted"], "url": j["url"], "sector": sector_of.get(j["company"], "Diğer"),
             "first_seen": old.get("first_seen") or stamp,
             **ev,
         })
     for j in carried:
+        j.setdefault("sector", sector_of.get(j.get("company"), "Diğer"))
+        j.setdefault("role", role_category(j.get("title", "")))
+        j.setdefault("cv", 0)
         if j["id"] not in seen:
             seen.add(j["id"])
             out.append(j)

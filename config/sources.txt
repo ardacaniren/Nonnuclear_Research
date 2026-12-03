@@ -1,54 +1,85 @@
-# Kaynak listesi — her satır: Şirket adı | kariyer sayfası linki
-# Yeni şirket eklemek için bu dosyaya bir satır yazman yeterli.
+# Kaynak listesi — sektör başlığı "## Sektör adı", altındaki her satır: Şirket adı | link
+# Yeni şirket eklemek için ilgili sektörün altına bir satır yazman yeterli.
 #
-# Desteklenen türler (link tipinden otomatik anlaşılır):
+# Desteklenen türler:
 #   Workday         -> https://<şirket>.wdN.myworkdayjobs.com/<site>   (en yaygın tür)
 #   SuccessFactors  -> https://<site>/search/   (örn. careers.getinge.com, *.jobs.hr.cloud.sap)
-#   Phenom          -> başına "phenom:" yaz, örn. phenom:https://www.jobs.abbott/us/en
+#   Phenom          -> phenom:https://careers.ornek.com/global/en
+#   SmartRecruiters -> sr:<ŞirketKodu>     (jobs.smartrecruiters.com/<ŞirketKodu> adresindeki kod)
+#   Lever           -> lever:<şirket>      (jobs.lever.co/<şirket>)
+#   Greenhouse      -> gh:<şirket>         (boards.greenhouse.io/<şirket>)
 #
-# Workday linkini bulmak için: şirketin kariyer sayfasında bir ilana tıkla,
-# adres çubuğunda "myworkdayjobs.com" görürsen linkin ilan kısmından öncesini kopyala.
-# Örn. https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/... -> https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
-#
+# Workday linki: bir ilana tıkla, adres çubuğunda "myworkdayjobs.com" görürsen "/job/" öncesini kopyala.
 # "#" ile başlayan satırlar yok sayılır. Çalışmayan kaynaklar sitede "Kaynaklar" sekmesinde görünür.
 
-# --- Medikal cihaz / sağlık (doğrulandı) ---
+## Medikal Cihaz
 Medtronic | https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
 Danaher (Radiometer, Beckman, Leica, Masimo...) | https://danaher.wd1.myworkdayjobs.com/DanaherJobs
 Baxter | https://baxter.wd1.myworkdayjobs.com/baxter
-Roche | https://roche.wd3.myworkdayjobs.com/roche-ext
 Edwards Lifesciences | https://edwards.wd5.myworkdayjobs.com/EdwardsCareers
 Getinge | https://careers.getinge.com/search/
 Mindray | https://mindray.jobs.hr.cloud.sap/search/
-
-# --- Medikal cihaz / sağlık (deneme — çalışmazsa Kaynaklar sekmesinde görünür) ---
 Johnson & Johnson | https://jj.wd5.myworkdayjobs.com/JJ
-Thermo Fisher | https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers
 Stryker | https://stryker.wd1.myworkdayjobs.com/StrykerCareers
 Alcon | https://alcon.wd5.myworkdayjobs.com/careers_alcon
-Philips (Workday) | https://philips.wd3.myworkdayjobs.com/jobs-and-careers
-Abbott (Workday) | https://abbott.wd5.myworkdayjobs.com/abbottcareers
+Philips | https://philips.wd3.myworkdayjobs.com/jobs-and-careers
+Abbott | https://abbott.wd5.myworkdayjobs.com/abbottcareers
 GE HealthCare | phenom:https://careers.gehealthcare.com/global/en
 Siemens Healthineers | phenom:https://careers.siemens-healthineers.com/global/en
 
-# --- İlaç / sağlık ---
+## İlaç & Klinik Araştırma
+Roche | https://roche.wd3.myworkdayjobs.com/roche-ext
+Thermo Fisher | https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers
 Novartis | https://novartis.wd3.myworkdayjobs.com/Novartis_Careers
 AstraZeneca | https://astrazeneca.wd3.myworkdayjobs.com/Careers
 GSK | https://gsk.wd5.myworkdayjobs.com/GSKCareers
 Pfizer | https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
-# (link yanlış, doğru Workday adresi bulunursa düzelt) Takeda | https://takeda.wd3.myworkdayjobs.com/External
 Sanofi | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
+# (link yanlış, doğru Workday adresi bulunursa düzelt) Takeda | https://takeda.wd3.myworkdayjobs.com/External
 
-# --- Diğer global şirketler (Workday, İstanbul ofisi olabilecekler) ---
-Coca-Cola | https://coke.wd1.myworkdayjobs.com/coca-cola-careers
-# (link yanlış, doğru Workday adresi bulunursa düzelt) Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
-3M | https://3m.wd1.myworkdayjobs.com/Search
-Mastercard | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
-Citi | https://citi.wd5.myworkdayjobs.com/2
-# (link yanlış, doğru Workday adresi bulunursa düzelt) Dell | https://dell.wd1.myworkdayjobs.com/External
+## Teknoloji & IT
 HP | https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
 Salesforce | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
-# (link yanlış, doğru Workday adresi bulunursa düzelt) Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
 Intel | https://intel.wd1.myworkdayjobs.com/External
+Analog Devices | https://analogdevices.wd1.myworkdayjobs.com/External
+HPE | https://hpe.wd5.myworkdayjobs.com/Jobsathpe
+Kyndryl | https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers
+Red Hat | https://redhat.wd5.myworkdayjobs.com/jobs
+Motorola Solutions | https://motorolasolutions.wd5.myworkdayjobs.com/Careers
+Zebra Technologies | https://zebra.wd1.myworkdayjobs.com/Zebra_Careers
+NXP | https://nxp.wd3.myworkdayjobs.com/careers
+Equinix | https://equinix.wd1.myworkdayjobs.com/External
+Bosch | sr:BoschGroup
+ServiceNow | sr:ServiceNow
+# (link yanlış) Dell | https://dell.wd1.myworkdayjobs.com/External
+
+## Enerji & Endüstri
+3M | https://3m.wd1.myworkdayjobs.com/Search
 Shell | https://shell.wd3.myworkdayjobs.com/ShellCareers
-# (link yanlış, doğru Workday adresi bulunursa düzelt) Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI
+GE Vernova | https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
+Baker Hughes | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes
+Emerson | https://emerson.wd5.myworkdayjobs.com/External
+Johnson Controls | https://jci.wd5.myworkdayjobs.com/JCI
+Vertiv | https://vertiv.wd1.myworkdayjobs.com/vertiv_careers
+Carrier | https://carrier.wd5.myworkdayjobs.com/jobs
+# (link yanlış) Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
+
+## Tüketim Ürünleri (FMCG)
+Coca-Cola | https://coke.wd1.myworkdayjobs.com/coca-cola-careers
+Mondelez | https://mdlz.wd3.myworkdayjobs.com/External
+# (link yanlış) Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
+# (link yanlış) Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI
+
+## Finans & Ödeme
+Mastercard | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
+Citi | https://citi.wd5.myworkdayjobs.com/2
+Visa | sr:Visa
+
+## Lojistik
+Maersk | https://maersk.wd3.myworkdayjobs.com/Maersk_Careers
+
+## Oyun & Dijital
+Dream Games | gh:dreamgames
+Insider | lever:useinsider
+Getir | lever:getir
+Papara | lever:papara

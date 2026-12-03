@@ -59,3 +59,14 @@ code { background: var(--bg); padding: 1px 5px; border-radius: 4px; font-size: 1
 .src.bad .n { color: var(--bad); }
 .foot { color: var(--muted); font-size: 12.5px; padding-bottom: 24px; }
 @media (max-width: 600px) { .tab { padding: 8px 8px; font-size: 14px; } .brand { width: 100%; } }
+
+.sectors { display: flex; gap: 6px; overflow-x: auto; padding: 14px 0 2px; scrollbar-width: thin; }
+.chip { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 13.5px; padding: 6px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.chip .count { background: var(--bg); }
+.chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip.active .count { background: rgba(255,255,255,.25); color: #fff; }
+.cvbar { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); margin-left: 8px; }
+.cvbar i { display: inline-block; width: 60px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.cvbar i b { display: block; height: 100%; background: var(--ok); }
+.pill { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 6px; background: var(--bg); color: var(--muted); margin-right: 4px; }
+.src-sector { margin: 14px 0 6px; font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }

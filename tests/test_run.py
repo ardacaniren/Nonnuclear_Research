@@ -74,3 +74,20 @@ def test_fetch_workday_filters_location():
     src = run.classify("X", "https://x.wd1.myworkdayjobs.com/Ext")
     jobs = run.fetch_workday(FakeHttp(), src)
     assert len(jobs) == 1 and jobs[0]["id"] == "wd:x:R1" and "2+ years" in jobs[0]["description"]
+
+
+def test_sectors_and_kinds():
+    src = run.load_sources()
+    by = {s["name"]: s for s in src}
+    assert by["Medtronic"]["sector"] == "Medikal Cihaz"
+    assert by["Visa"]["kind"] == "smartrecruiters" and by["Visa"]["key"] == "Visa"
+    assert by["Insider"]["kind"] == "lever" and by["Dream Games"]["kind"] == "greenhouse"
+
+
+def test_role_and_cv():
+    assert run.role_category("Technical Service Engineer") == "Teknik Servis & Destek"
+    assert run.role_category("Proposal Engineer") == "İhale & Teklif"
+    assert run.role_category("Clinical Research Associate") == "Klinik Araştırma"
+    good = ev("Field Service Engineer - Medical Devices", desc="Troubleshooting medical device equipment, installation and maintenance. 2 years of experience. English.")
+    weak = ev("Marketing Analyst", desc="Brand campaigns.")
+    assert good["cv"] > weak["cv"] and good["cv"] >= 50
