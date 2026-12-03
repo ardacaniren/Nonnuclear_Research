@@ -81,7 +81,8 @@ def test_sectors_and_kinds():
     by = {s["name"]: s for s in src}
     assert by["Medtronic"]["sector"] == "Medikal Cihaz"
     assert by["Visa"]["kind"] == "smartrecruiters" and by["Visa"]["key"] == "Visa"
-    assert by["Insider"]["kind"] == "lever" and by["Dream Games"]["kind"] == "greenhouse"
+    assert by["Dream Games"]["kind"] == "greenhouse"
+    assert run.classify("X", "lever:abc")["kind"] == "lever"
 
 
 def test_role_and_cv():
