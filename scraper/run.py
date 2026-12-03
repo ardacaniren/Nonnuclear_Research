@@ -25,8 +25,8 @@ DATA = ROOT / "data"
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
-DELAY = 3.0          # istekler arası bekleme (saniye)
-SOURCE_GAP = 15      # kaynaklar arası bekleme (saniye)
+DELAY = 1.5          # istekler arası bekleme (saniye)
+SOURCE_GAP = 5       # kaynaklar arası bekleme (saniye)
 TIMEOUT = 25
 MAX_PER_SOURCE = 150  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
 
