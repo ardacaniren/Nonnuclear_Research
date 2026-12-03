@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T14:02:29+00:00",
+ "updated": "2026-12-03T14:12:00+00:00",
  "sources": [
   {
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 4,
    "error": ""
@@ -14,7 +14,7 @@
    "name": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 6,
    "error": ""
@@ -23,7 +23,7 @@
    "name": "Baxter",
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -32,7 +32,7 @@
    "name": "Roche",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -41,7 +41,7 @@
    "name": "Edwards Lifesciences",
    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -50,7 +50,7 @@
    "name": "Getinge",
    "url": "https://careers.getinge.com",
    "kind": "successfactors",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 2,
    "error": "",
@@ -60,17 +60,17 @@
    "name": "Mindray",
    "url": "https://mindray.jobs.hr.cloud.sap",
    "kind": "successfactors",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 38580 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
+   "debug": "http 200, 38579 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
   },
   {
    "name": "Johnson & Johnson",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -79,7 +79,7 @@
    "name": "Thermo Fisher",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -88,7 +88,7 @@
    "name": "Stryker",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -97,7 +97,7 @@
    "name": "Alcon",
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -106,7 +106,7 @@
    "name": "Philips (Workday)",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -115,46 +115,26 @@
    "name": "Abbott (Workday)",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 5,
    "error": ""
   },
   {
-   "name": "Abbott",
-   "url": "https://www.jobs.abbott/us/en",
-   "kind": "phenom",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": true,
-   "count": 5,
-   "error": "",
-   "debug": "ülke=['Türkiye'], csrf=var, toplam=5"
-  },
-  {
    "name": "GE HealthCare",
    "url": "https://careers.gehealthcare.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 4,
    "error": "",
    "debug": "ülke=['Türkiye'], csrf=var, toplam=4"
   },
   {
-   "name": "Philips",
-   "url": "https://www.careers.philips.com/global/en",
-   "kind": "phenom",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": true,
-   "count": 1,
-   "error": "",
-   "debug": "ülke=['Türkiye'], csrf=var, toplam=1"
-  },
-  {
    "name": "Siemens Healthineers",
    "url": "https://careers.siemens-healthineers.com/global/en",
    "kind": "phenom",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 4,
    "error": "",
@@ -164,7 +144,7 @@
    "name": "Novartis",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 15,
    "error": ""
@@ -173,7 +153,7 @@
    "name": "AstraZeneca",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 10,
    "error": ""
@@ -182,7 +162,7 @@
    "name": "GSK",
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -191,26 +171,16 @@
    "name": "Pfizer",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 1,
    "error": ""
   },
   {
-   "name": "Takeda",
-   "url": "https://takeda.wd3.myworkdayjobs.com/External",
-   "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://takeda.wd3.myworkdayjobs.com/wday/cxs/takeda/External/jobs",
-   "kept": false
-  },
-  {
    "name": "Sanofi",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -219,26 +189,16 @@
    "name": "Coca-Cola",
    "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 2,
    "error": ""
   },
   {
-   "name": "Kraft Heinz",
-   "url": "https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers",
-   "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://kraftheinz.wd1.myworkdayjobs.com/wday/cxs/kraftheinz/KraftHeinz_Careers/jobs",
-   "kept": false
-  },
-  {
    "name": "3M",
    "url": "https://3m.wd1.myworkdayjobs.com/Search",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -247,7 +207,7 @@
    "name": "Mastercard",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -256,26 +216,16 @@
    "name": "Citi",
    "url": "https://citi.wd5.myworkdayjobs.com/2",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 2,
    "error": ""
   },
   {
-   "name": "Dell",
-   "url": "https://dell.wd1.myworkdayjobs.com/External",
-   "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
-   "kept": false
-  },
-  {
    "name": "HP",
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -284,26 +234,16 @@
    "name": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 0,
    "error": ""
   },
   {
-   "name": "Otis",
-   "url": "https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway",
-   "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://otis.wd5.myworkdayjobs.com/wday/cxs/otis/REC_Ext_Gateway/jobs",
-   "kept": false
-  },
-  {
    "name": "Intel",
    "url": "https://intel.wd1.myworkdayjobs.com/External",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -312,20 +252,10 @@
    "name": "Shell",
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
    "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
+   "checked": "2026-12-03T14:12:00+00:00",
    "ok": true,
    "count": 0,
    "error": ""
-  },
-  {
-   "name": "Philip Morris",
-   "url": "https://pmi.wd3.myworkdayjobs.com/PMI",
-   "kind": "workday",
-   "checked": "2026-12-03T14:02:29+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://pmi.wd3.myworkdayjobs.com/wday/cxs/pmi/PMI/jobs",
-   "kept": false
   }
  ]
 }
