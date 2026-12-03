@@ -233,33 +233,52 @@ def _phenom_ddo(text: str) -> dict:
     return json.loads(m.group(1)) if m else {}
 
 
+def _ph_val(html_text: str, key: str, default: str = "") -> str:
+    m = re.search(rf'"?{key}"?\s*[:=]\s*"([^"]+)"', html_text)
+    return m.group(1) if m else default
+
+
 def fetch_phenom(http: Http, src: dict) -> list[dict]:
+    """Phenom kariyer siteleri: sayfadaki ayarları okuyup /widgets servisine ülke filtresiyle sorar."""
     base = src["url"]
-    found: dict[str, dict] = {}
-    for q in ("Istanbul", "Turkey"):
-        for frm in range(0, 100, 10):
-            r = http.get(f"{base}/search-results", params={"keywords": q, "from": frm, "s": 1})
-            ddo = _phenom_ddo(r.text)
-            elr = ddo.get("eagerLoadRefineSearch") or {}
-            jobs = ((elr.get("data") or {}).get("jobs")) or []
-            if frm == 0:
-                src.setdefault("_debug", []).append(
-                    f"{q}: http {r.status_code}, {len(r.text)} bayt, ddo={'var' if ddo else 'yok'}, "
-                    f"hits={elr.get('totalHits')}, jobs={len(jobs)}, örnek_konum="
-                    f"{[ (j.get('location') or j.get('cityStateCountry') or '') for j in jobs[:3]]}")
-            if not jobs:
-                break
-            for j in jobs:
-                seq = j.get("jobSeqNo") or j.get("jobId")
-                where = " ".join(str(j.get(k) or "") for k in ("location", "cityStateCountry", "city", "country"))
-                if seq and seq not in found and re.search(r"istanbul|İstanbul|i̇stanbul|türkiye|turkey", where, re.I):
-                    j["_where"] = where
-                    found[seq] = j
-            if len(jobs) < 10:
-                break
+    root = re.match(r"(https?://[^/]+)", base).group(1)
+    page = http.get(f"{base}/search-results").text
+    ddo = _phenom_ddo(page)
+    csrf = _ph_val(page, "csrfToken")
+    endpoint = _ph_val(page, "widgetApiEndpoint", f"{root}/widgets")
+    if endpoint.startswith("/"):
+        endpoint = root + endpoint
+    # ülke filtresinin bu sitedeki adı (Türkiye / Turkey)
+    aggs = (((ddo.get("eagerLoadRefineSearch") or {}).get("data") or {}).get("aggregations")) or []
+    cagg = next((a for a in aggs if isinstance(a, dict) and a.get("field") == "country"), {})
+    names = re.findall(r'"(T[üu]rk[^"]*)"', json.dumps(cagg, ensure_ascii=False))
+    country_vals = list(dict.fromkeys(names)) or ["Türkiye", "Turkey"]
+    body = {"lang": _ph_val(page, "locale", "en_us"), "deviceType": "desktop",
+            "country": _ph_val(page, "country", "us"), "pageName": "search-results",
+            "ddoKey": "refineSearch", "sortBy": "", "subsearch": "", "from": 0, "jobs": True,
+            "counts": True, "all_fields": ["country", "city"], "size": 50, "clearAll": False,
+            "jdsource": "facets", "isSliderEnable": False,
+            "pageId": _ph_val(page, "pageId", "page1"), "siteType": _ph_val(page, "siteType", "external"),
+            "keywords": "", "global": True, "selected_fields": {"country": country_vals}, "locationData": {}}
+    hdr = {"x-csrf-token": csrf, "Origin": root, "Referer": f"{base}/search-results"}
+    found: list[dict] = []
+    total = None
+    while total is None or body["from"] < min(total, 300):
+        data = http.post_json(endpoint, body, headers=hdr)
+        rs = data.get("refineSearch") or {}
+        jobs = ((rs.get("data") or {}).get("jobs")) or []
+        total = rs.get("totalHits") or 0
+        found.extend(jobs)
+        if not jobs:
+            break
+        body["from"] += len(jobs)
+    src.setdefault("_debug", []).append(f"ülke={country_vals}, csrf={'var' if csrf else 'yok'}, toplam={total}")
 
     out = []
-    for seq, j in list(found.items())[:MAX_PER_SOURCE]:
+    for j in found[:MAX_PER_SOURCE]:
+        seq = j.get("jobSeqNo") or j.get("jobId")
+        if not seq:
+            continue
         url = f"{base}/job/{seq}"
         desc = strip_html(j.get("descriptionTeaser") or "")
         try:
@@ -270,7 +289,7 @@ def fetch_phenom(http: Http, src: dict) -> list[dict]:
         except Exception:
             pass
         out.append({"id": f"ph:{base}:{seq}", "company": src["name"], "title": j.get("title") or "",
-                    "location": j.get("cityStateCountry") or j.get("location") or j["_where"].strip(),
+                    "location": j.get("cityStateCountry") or j.get("location") or "",
                     "posted": (j.get("postedDate") or "")[:10], "url": url, "description": desc})
     return out
 
@@ -430,6 +449,23 @@ def main() -> int:
         if src.get("_debug"):
             st["debug"] = " | ".join(src["_debug"])[:600]
         status.append(st)
+
+    # Workday bazen rastgele 429 veriyor: başarısız olanları tur sonunda bir kez daha dene
+    retry = [i for i, (src, st) in enumerate(zip(sources, status)) if not st["ok"] and src["kind"] == "workday"]
+    if retry:
+        time.sleep(60)
+    for i in retry:
+        src, st = sources[i], status[i]
+        try:
+            got = FETCHERS["workday"](http, src)
+            ids = {j["id"] for j in got}
+            carried[:] = [j for j in carried if j.get("company") != src["name"]]
+            jobs.extend(got)
+            st.update(ok=True, count=len(got), error="", kept=False)
+            print(f"[ok-2] {src['name']}: {len(got)}", flush=True)
+        except Exception:
+            pass
+        time.sleep(SOURCE_GAP)
 
     seen = set()
     out = []

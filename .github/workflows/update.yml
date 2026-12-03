@@ -2,7 +2,7 @@ name: İlanları güncelle
 
 on:
   schedule:
-    - cron: "17 5,14 * * *"   # her gün 08:17 ve 17:17 (Türkiye saati)
+    - cron: "17 */3 * * *"     # 3 saatte bir (engellenen kaynaklar sonraki turlarda yakalanır)
   workflow_dispatch: {}        # "Run workflow" ile elle çalıştırma
   push:
     paths:
