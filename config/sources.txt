@@ -46,8 +46,8 @@ HPE | https://hpe.wd5.myworkdayjobs.com/Jobsathpe
 Kyndryl | https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers
 Red Hat | https://redhat.wd5.myworkdayjobs.com/jobs
 Motorola Solutions | https://motorolasolutions.wd5.myworkdayjobs.com/Careers
-Zebra Technologies | https://zebra.wd1.myworkdayjobs.com/Zebra_Careers
-NXP | https://nxp.wd3.myworkdayjobs.com/careers
+# (link yanlış) Zebra Technologies | https://zebra.wd1.myworkdayjobs.com/Zebra_Careers
+# (link yanlış) NXP | https://nxp.wd3.myworkdayjobs.com/careers
 Equinix | https://equinix.wd1.myworkdayjobs.com/External
 Bosch | sr:BoschGroup
 ServiceNow | sr:ServiceNow
@@ -58,9 +58,9 @@ ServiceNow | sr:ServiceNow
 Shell | https://shell.wd3.myworkdayjobs.com/ShellCareers
 GE Vernova | https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
 Baker Hughes | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes
-Emerson | https://emerson.wd5.myworkdayjobs.com/External
+# (link yanlış) Emerson | https://emerson.wd5.myworkdayjobs.com/External
 Johnson Controls | https://jci.wd5.myworkdayjobs.com/JCI
-Vertiv | https://vertiv.wd1.myworkdayjobs.com/vertiv_careers
+# (link yanlış) Vertiv | https://vertiv.wd1.myworkdayjobs.com/vertiv_careers
 Carrier | https://carrier.wd5.myworkdayjobs.com/jobs
 # (link yanlış) Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
 
@@ -80,6 +80,6 @@ Maersk | https://maersk.wd3.myworkdayjobs.com/Maersk_Careers
 
 ## Oyun & Dijital
 Dream Games | gh:dreamgames
-Insider | lever:useinsider
-Getir | lever:getir
-Papara | lever:papara
+# (link yanlış) Insider | lever:useinsider
+# (link yanlış) Getir | lever:getir
+# (link yanlış) Papara | lever:papara

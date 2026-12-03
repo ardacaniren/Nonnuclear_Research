@@ -409,7 +409,7 @@ ROLE_CATS = [
     ("İhale & Teklif", r"tender|ihale|proposal|teklif|\bbid\b|quotation|pricing|order management|sipariş"),
     ("Klinik Araştırma", r"clinical research|\bcra\b|clinical trial|site (activation|management)|study (start|coordinator)"),
     ("Uygulama & Ürün Uzmanı", r"application|product specialist|clinical specialist|ürün uzman|uygulama uzman|clinical application"),
-    ("Teknik Servis & Destek", r"service|servis|support|destek|field|saha|maintenance|bakım|helpdesk|technical specialist|installation"),
+    ("Teknik Servis & Destek", r"customer success|service|servis|support|destek|field|saha|maintenance|bakım|helpdesk|technical specialist|installation"),
     ("Satış & Presales", r"sales|satış|pre-?sales|account|business development|territory|solution(s)? (engineer|consultant|specialist)|commercial"),
     ("Kalite & Regülasyon", r"quality|kalite|regulatory|regülasyon|ruhsat|compliance|\bqa\b|validation|registration"),
     ("IT & Altyapı", r"network|system(s)? (engineer|admin)|infrastructure|\bit\b|cloud|\bnoc\b|data ?center|helpdesk"),
