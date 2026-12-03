@@ -4,7 +4,7 @@
   "istanbul_kelimeleri": ["istanbul", "İstanbul"],
   "turkiye_kelimeleri": ["türkiye", "turkiye", "turkey"],
   "diger_sehirler": ["Ankara", "İzmir", "Izmir", "Bursa", "Antalya", "Adana", "Konya", "Kayseri", "Gaziantep", "Mersin", "Eskişehir", "Eskisehir", "Samsun", "Trabzon", "Diyarbakır", "Diyarbakir", "Denizli", "Manisa", "Tekirdağ", "Tekirdag", "Sakarya", "Kocaeli", "İzmit", "Izmit", "Edirne", "Çorlu", "Corlu", "Malatya", "Erzurum"],
-  "haric_ilceler": ["Ümraniye", "Umraniye", "Ataşehir", "Atasehir", "Kadıköy", "Kadikoy", "Maltepe", "Pendik", "Tuzla", "Kartal", "Üsküdar", "Uskudar", "Beykoz", "Sancaktepe", "Sultanbeyli", "Çekmeköy", "Cekmekoy", "Kavacık", "Kavacik", "Kozyatağı", "Kozyatagi", "Gebze", "Kocaeli", "Asian side", "Anadolu"],
+  "haric_ilceler": ["Ümraniye", "Umraniye", "Ataşehir", "Atasehir", "Kadıköy", "Kadikoy", "Maltepe", "Pendik", "Tuzla", "Kartal", "Üsküdar", "Uskudar", "Beykoz", "Sancaktepe", "Sultanbeyli", "Çekmeköy", "Cekmekoy", "Kavacık", "Kavacik", "Kozyatağı", "Kozyatagi", "Kurtköy", "Kurtkoy", "Sabiha", "Dudullu", "Şerifali", "Serifali", "Gebze", "Kocaeli", "Asian side", "Anadolu"],
 
   "baslikta_olmasin": ["senior", "\\bsr\\.?\\b", "\\blead\\b", "manager", "müdür", "director", "direktör", "\\bhead\\b", "principal", "\\bvp\\b", "vice president", "intern", "stajyer", "working student", "part[- ]time", "trainee",
                        "software", "developer", "frontend", "backend", "full[- ]?stack", "devops", "data engineer", "machine learning", "\\bai engineer", "\\bsre\\b",

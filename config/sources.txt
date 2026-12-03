@@ -28,9 +28,7 @@ Stryker | https://stryker.wd1.myworkdayjobs.com/StrykerCareers
 Alcon | https://alcon.wd5.myworkdayjobs.com/careers_alcon
 Philips (Workday) | https://philips.wd3.myworkdayjobs.com/jobs-and-careers
 Abbott (Workday) | https://abbott.wd5.myworkdayjobs.com/abbottcareers
-Abbott | phenom:https://www.jobs.abbott/us/en
 GE HealthCare | phenom:https://careers.gehealthcare.com/global/en
-Philips | phenom:https://www.careers.philips.com/global/en
 Siemens Healthineers | phenom:https://careers.siemens-healthineers.com/global/en
 
 # --- İlaç / sağlık ---
@@ -38,26 +36,19 @@ Novartis | https://novartis.wd3.myworkdayjobs.com/Novartis_Careers
 AstraZeneca | https://astrazeneca.wd3.myworkdayjobs.com/Careers
 GSK | https://gsk.wd5.myworkdayjobs.com/GSKCareers
 Pfizer | https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
-Takeda | https://takeda.wd3.myworkdayjobs.com/External
+# (link yanlış, doğru Workday adresi bulunursa düzelt) Takeda | https://takeda.wd3.myworkdayjobs.com/External
 Sanofi | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
 
 # --- Diğer global şirketler (Workday, İstanbul ofisi olabilecekler) ---
 Coca-Cola | https://coke.wd1.myworkdayjobs.com/coca-cola-careers
-Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
+# (link yanlış, doğru Workday adresi bulunursa düzelt) Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
 3M | https://3m.wd1.myworkdayjobs.com/Search
 Mastercard | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
 Citi | https://citi.wd5.myworkdayjobs.com/2
-Dell | https://dell.wd1.myworkdayjobs.com/External
+# (link yanlış, doğru Workday adresi bulunursa düzelt) Dell | https://dell.wd1.myworkdayjobs.com/External
 HP | https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
 Salesforce | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
-Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
+# (link yanlış, doğru Workday adresi bulunursa düzelt) Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
 Intel | https://intel.wd1.myworkdayjobs.com/External
 Shell | https://shell.wd3.myworkdayjobs.com/ShellCareers
-Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI
-
-
-
-
-
-
-
+# (link yanlış, doğru Workday adresi bulunursa düzelt) Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI
