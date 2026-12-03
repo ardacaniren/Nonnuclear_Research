@@ -27,8 +27,21 @@ jobs:
       - uses: actions/checkout@v4
       - name: Python ortamı
         run: |
-          python -m venv .venv
-          .\.venv\Scripts\python -m pip install --quiet --disable-pip-version-check requests beautifulsoup4
+          $cands = @()
+          foreach ($c in 'python','py') { $g = Get-Command $c -ErrorAction SilentlyContinue; if ($g) { $cands += $g.Source } }
+          $cands += Get-ChildItem 'C:\Program Files\Python3*\python.exe','C:\Python3*\python.exe','C:\Users\*\AppData\Local\Programs\Python\Python3*\python.exe' -ErrorAction SilentlyContinue | ForEach-Object FullName
+          $py = $null
+          foreach ($c in $cands) {
+            if ($c -like '*WindowsApps*') { continue }
+            try { $v = & $c --version 2>&1; if ($LASTEXITCODE -eq 0) { $py = $c; break } } catch {}
+          }
+          $who = [Security.Principal.WindowsIdentity]::GetCurrent().Name
+          if (-not $py) { Write-Output "::error::Python bulunamadı. Hesap: $who. Adaylar: $($cands -join ' ; ')"; exit 1 }
+          Write-Output "::notice::Python: $py ($v), hesap: $who"
+          & $py -m venv .venv
+          if ($LASTEXITCODE -ne 0) { Write-Output "::error::venv kurulamadı ($py)"; exit 1 }
+          .\.venv\Scripts\python -m pip install --quiet --disable-pip-version-check requests beautifulsoup4 2>&1 | Tee-Object -Variable pipout
+          if ($LASTEXITCODE -ne 0) { Write-Output "::error::pip hatası: $($pipout | Select-Object -Last 3)"; exit 1 }
       - name: Tara
         run: .\.venv\Scripts\python scraper\run.py
       - name: Değişiklikleri kaydet
