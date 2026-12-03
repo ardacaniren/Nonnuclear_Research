@@ -1,6 +1,1018 @@
 {
- "updated": "2026-12-03T13:01:26+00:00",
+ "updated": "2026-12-03T14:02:29+00:00",
  "jobs": [
+  {
+   "id": "wd:jj:R-113808",
+   "company": "Johnson & Johnson",
+   "title": "J&J Electrophysiology - Field Product Manager, Emerging Markets",
+   "location": "Prague, Czechia, Istanbul, Turkey, Dubai, United Arab Emirates",
+   "posted": "2026-12-01",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Prague-Czechia/J-J-Electrophysiology---Field-Product-Manager--Emerging-Markets_R-113808",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "%50 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "For more than 30 years, we’ve been the global market leader in the science and technology of cardiac arrythmia treatment",
+    "Degree in engineering or life science",
+    "Three (3) to five (5) years’ experience in the Electrophysiology Field in clinical role",
+    "Analytical thinking: systematic gathering, organizing and synthesizing of relevant information Strong project management experience in managing expectations of internal and external partners, including gathering delivera",
+    "Experienced trainer"
+   ]
+  },
+  {
+   "id": "wd:gsk:450397",
+   "company": "GSK",
+   "title": "Supply Chain Planner (Secondment, 1 Year Contract))",
+   "location": "Istanbul River Plaza (Türkiye)",
+   "posted": "2026-11-27",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Istanbul-River-Plaza/Supply-Chain-Planner--Secondment--1-Year-Contract--_450397",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "- Bachelor’s degree in supply chain, logistics, business, engineering, or related field",
+    "- At least 3 years of practical experience in supply planning or related roles within manufacturing or supply chain environments",
+    "- Experience working with manufacturing sites and/or Contract Manufacturing Organisations",
+    "- Strong skills in Microsoft Excel and experience with ERP or supply planning systems",
+    "- Clear and confident written and verbal communication skills in English"
+   ]
+  },
+  {
+   "id": "wd:pfizer:4968485",
+   "company": "Pfizer",
+   "title": "Senior Manager, Vaccines Real-World Evidence Scientist / Epidemiologist",
+   "location": "Poland - Warsaw, Peru - Lima, Lithuania - Vilnius, Argentina - Buenos Aires, Romania - Bucharest, Colombia - Bogota, Mexico - Mexico City, Slovakia - Bratislava, Portugal - Lisbon, Greece - Thessaloniki Pylaia, Greece-Thessaloniki Chortiatis, Denmark - Ballerup, Serbia - Belgrade, Netherlands - Capelle Ad Ijssel, Czech Republic - Prague, Croatia - Zagreb, Turkey - Istanbul, Brazil - Rio de Janeiro, Greece - Athens - N. Psychiko, Brazil - São Paulo, Costa Rica - San Jose, Spain - Madrid, Germany - Berlin",
+   "posted": "2026-11-27",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Vaccines-Real-World-Evidence-Scientist---Epidemiologist_4968485-2",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans isteniyor",
+     "k": "warn"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "This position requires skill and experience with infectious disease epidemiology and vaccinology, including surveillance and database studies",
+    "· PhD in Epidemiology or a related discipline or MD and + 3 years of relevant experience in the pharmaceutical, academic and/or medical or public health environments",
+    "or MPH or another relevant Master's degree + 5 years of relevant experience as previously stated",
+    "·         Experience in infectious-disease epidemiology and/or vaccinology, including research, clinical development, epidemiologic studies, or infectious-disease surveillance",
+    "·         Prior experience conducting analyses of real-world data, for example using large databases from health care systems containing ICD-10 codes or claims data preferred"
+   ]
+  },
+  {
+   "id": "wd:stryker:R577930",
+   "company": "Stryker",
+   "title": "Associate Mako Product Specialist",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-11-26",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Associate-Mako-Product-Specialist_R577930",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%70 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Bachelor's degree in Biomedical Engineering or a related field",
+    "Minimum 2 years of relevant professional experience",
+    "Fluent in English, with strong verbal and written communication skills",
+    "Willingness to travel up to 70% of the time",
+    "Travel Percentage: 70%"
+   ]
+  },
+  {
+   "id": "wd:gsk:452058",
+   "company": "GSK",
+   "title": "Selling & Marketing Excellence Manager",
+   "location": "Istanbul River Plaza (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Istanbul-River-Plaza/Selling---Marketing-Excellence-Manager_452058",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "We are looking for a curious, collaborative professional who combines pharmaceutical industry experience with strong coaching skills, commercial insight and a passion for digital learning",
+    "- Leverage digital learning platforms, AI-enabled solutions and emerging technologies to create engaging, scalable and impactful learning experiences",
+    "- Bachelor’s degree in Business, Marketing, Life Sciences, or related field",
+    "- Minimum 3 years of experience in the pharmaceutical industry in Sales Training, Marketing, Commercial Excellence or a closely related commercial capability role",
+    "- Fluent written and spoken English and Turkish, with the ability to communicate and collaborate confidently in an international environment"
+   ]
+  },
+  {
+   "id": "wd:sanofi:R2879981",
+   "company": "Sanofi",
+   "title": "Head of Legal Türkiye & Rare Diseases Legal Business Partner Eurasia",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Istanbul/Head-of-Legal-Trkiye---Rare-Diseases-Legal-Business-Partner-Eurasia_R2879981-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Head",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Skills, Experience & Knowledge requirements:",
+    "Law degree from an accredited university in Turkey",
+    "Significant experience in a similar senior legal position, preferably in the pharmaceutical or healthcare industry or in a multinational corporate environment",
+    "Experience working in both local and multi-country legal environments",
+    "Languages: Excellent written, oral, and presentation skills in English and Turkish"
+   ]
+  },
+  {
+   "id": "wd:stryker:R575479",
+   "company": "Stryker",
+   "title": "Lead Specialist, Logistics Operations",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-11-24",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Lead-Specialist--Logistics-Operations_R575479",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "You will collaborate with cross-functional teams and external partners to ensure product availability, operational efficiency, regulatory compliance, and an exceptional customer experience",
+    "Bachelor's degree in Logistics, Supply Chain Management, International Trade, Business Administration, or a related field",
+    "Minimum 4 years of relevant experience in international logistics, customs, import/export, transportation, inventory, or warehousing",
+    "Experience coordinating external logistics partners and cross-functional stakeholders",
+    "Advanced written and spoken English (minimum B2 level)"
+   ]
+  },
+  {
+   "id": "wd:coke:R-149300",
+   "company": "Coca-Cola",
+   "title": "Public Affairs, Communication and Sustainability Intern",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-11-20",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Public-Affairs--Communication-and-Sustainability-Intern_R-149300",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans isteniyor",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Currently pursuing a Bachelor’s or Master's degree in Communications, Public Relations, Marketing, Journalism, Political Science, Sustainability, Business, or a related field",
+    "Related Work Experience:",
+    "Previous internship, academic project, campus leadership, or volunteer experience related to communications, sustainability, public affairs, marketing, or stakeholder engagement is preferred",
+    "Experience working in collaborative team environments is an advantage",
+    "Travel Required:"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10093324",
+   "company": "Novartis",
+   "title": "Quality Operations Coordinator",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-11-18",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Quality-Operations-Coordinator_REQ-10093324-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor’s degree in Pharmacy, Chemistry, Chemical Engineering, Biology, Bioengineering, Life Sciences or a related discipline",
+    "Minimum 5 years of experience in the pharmaceutical industry, preferably within Quality Assurance, Quality Operations, Manufacturing or another GMP-regulated function",
+    "Experience in deviation investigations, root cause analysis and CAPA management",
+    "Experience in batch documentation review and/or batch release activities",
+    "Good command of written and spoken English"
+   ]
+  },
+  {
+   "id": "wd:coke:R-149038",
+   "company": "Coca-Cola",
+   "title": "Manager, Commercial Capabilities",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-11-17",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Manager--Commercial-Capabilities_R-149038",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "As a global business operating across more than 200 markets, we are continuously evolving our portfolio, strengthening our brands, and creating meaningful experiences for consumers everywhere",
+    "Bachelor’s degree in Management, Engineering or relevant field",
+    "4+ years of experience in Commercial",
+    "Direct experience with commercial, RGM, Execution, Go to Market",
+    "Experience working in cross-functional and cross-geographical teams is preferred"
+   ]
+  },
+  {
+   "id": "wd:hp:3164246",
+   "company": "HP",
+   "title": "HR Global Services Advisor for Türkiye and Greece",
+   "location": "Athens, Attiki, Greece, Istanbul, İstanbul, Türkiye",
+   "posted": "2026-11-16",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Athens-Attiki-Greece/HR-Global-Services-Advisor-for-Trkiye-and-Greece_3164246-2",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Greek şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "You will also identify opportunities to improve HR processes and the employee experience, support HR projects and initiatives, and contribute to HR education, training, and knowledge sharing",
+    "Recognizes and reports trends to improve employees' and managers' direct access experience with HR sites, myHR sites, myHR services, and HR systems",
+    "Partners with peers to improve processes and systems to deliver a positive experience throughout the employee’s lifecycle",
+    "Works closely with HR systems and process integration teams to streamline processes, leverage automation and workflow, and spearhead improvements to systems and user experience",
+    "Education and Experience Required:"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10092827",
+   "company": "Novartis",
+   "title": "Quality Operations Specialist",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-11-13",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Quality-Operations-Specialist_REQ-10092827",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor’s degree, preferably in Pharmacy, Chemistry, Chemical Engineering, Biology, Bioengineering, Life Sciences, or a related field",
+    "Good command of English, both written and spoken",
+    "Previous experience or internship in Quality Assurance, Quality Control, or pharmaceutical manufacturing",
+    "Experience or familiarity with Batch Record Review, deviation management, batch release, or shopfloor QA activities",
+    "Experience in a GMP-regulated pharmaceutical manufacturing environment is an advantage"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10092435",
+   "company": "Novartis",
+   "title": "Long-Term P&O / HR Intern at Novartis Kurtkoy Manufacturing Site",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-11-10",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Long-Term-P-O---HR-Intern-at-Novartis-Kurtkoy-Manufacturing-Site_REQ-10092435",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Are you passionate about people, eager to learn, and curious about how People & Organization (P&O) / Human Resources (HR) contributes to the employee experience?",
+    "We are looking for a Long-Term P&O / HR Intern to join our team and gain hands-on experience in a dynamic and collaborative environment at Novartis Kurtkoy Manufacturing Site",
+    "Contribute to employee experience, engagement and development initiatives",
+    "Good command of English",
+    "A long-term internship where you can gain hands-on P&O / HR experience , contribute to meaningful projects, collaborate with different teams and develop your skills in a global organization"
+   ]
+  },
+  {
+   "id": "wd:stryker:R576287",
+   "company": "Stryker",
+   "title": "Senior Customer Service Specialist - Order Management",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-11-05",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Senior-Customer-Service-Specialist---Order-Management_R576287",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Bachelor’s degree in a relevant field",
+    "Minimum 3 years of experience in order management and customer service processes",
+    "Proficiency in English, both written and spoken",
+    "Experience in the medical device or healthcare industry",
+    "Experience in Order Management"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10087809",
+   "company": "Novartis",
+   "title": "Process Team Lead (Solid Production Supervisor)",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-11-04",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Process-Team-Lead--Manufacturing--Small-Site---Process-Support-Unit-Lead--Small-Site---Senior-Process-Expert---Manufacturing-Systems-Lead---Senior-Manufacturing-Systems-Expert---Senior-Technical-Trainer_REQ-10087809-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor's Degree in Pharmacy, Chemical Engineering, Chemistry, Pharmaceutical Technology, Life Sciences, or a related field",
+    "Experience",
+    "Minimum 5 years of experience in the pharmaceutical or life sciences industry within a GMP-regulated environment",
+    "Minimum 2 years of people leadership or supervisory experience is preferred",
+    "Experience in commercial manufacturing operations is highly desirable"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10091870",
+   "company": "Novartis",
+   "title": "Long Term IT Intern, AI & Power Platform",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-11-04",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Long-Term-IT-Intern--AI---Power-Platform_REQ-10091870-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Advanced English, written and spoken",
+    "Experience with, or strong willingness to learn, any of the following:",
+    "Long Term Hands-on experience on real AI, data and automation projects at a global pharmaceutical company",
+    "Mentoring from experienced IT/OT and automation professionals"
+   ]
+  },
+  {
+   "id": "wd:philips:584098",
+   "company": "Philips (Workday)",
+   "title": "Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-11-02",
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Service-and-Solution-Delivery-Specialist---Resource-Planning_584098-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Arabic",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Arabic şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "High School Diploma, Vocational Education/ Bachelor's Degree in Business Operations, Supply Chain Management, Operations or equivalent",
+    "Minimum required Experience:",
+    "Minimum 2 years of experience in Operations Coordinator, Supply Chain Management or Customer Services, Resource Planning or equivalent with Vocational Education OR no prior experience with Bachelor's Degree",
+    "Receiving customer requests and ensuring all the capabilities are available to answer on time with the right quality for the right Customer experience",
+    "University Degree,"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10090405",
+   "company": "Novartis",
+   "title": "Satış Temsilcisi — Onkoloji (İstanbul Anadolu)",
+   "location": "Istanbul Ataşehir (Türkiye)",
+   "posted": "2026-10-21",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Istanbul-Ataehir/Sat-Temsilcisi---Onkoloji--stanbul-Anadolu-_REQ-10090405-2",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Müşteri deneyimi yaklaşımımızın sahadaki yüzü olarak, müşteriler ve hastalar için değer yaratan derin ve güvene dayalı ilişkiler kurar",
+    "İlgili bölümlerden 4 yıllık üniversite mezunu olmak",
+    "İlaç sektöründe minimum 5 yıl satış temsilciliği deneyimine sahip olmak",
+    "Aktif araç kullanabilmek ve seyahat engelinin bulunmaması",
+    "Onkoloji, Hematoloji ve özel uzmanlık gerektiren diğer tedavi alanlarında deneyim sahibi olmak"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10088815",
+   "company": "Novartis",
+   "title": "Operational Scheduler",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-10-16",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Operational-Scheduler_REQ-10088815-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required Experience",
+    "Experience in pharmaceutical manufacturing, production planning, or manufacturing operations",
+    "Experience working in GMP-regulated environments",
+    "Experience collaborating with cross-functional teams in a manufacturing environment",
+    "Experience supporting continuous improvement initiatives"
+   ]
+  },
+  {
+   "id": "wd:stryker:R574272",
+   "company": "Stryker",
+   "title": "Senior Tenders & Contracts Specialist",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-10-14",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Senior-Tenders---Contracts-Specialist_R574272",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%20 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 6,
+   "req": [
+    "6+ years of relevant experience in pricing, tender management, bids, contracts, or commercial operations , with strong exposure to pricing activities",
+    "Demonstrated experience in tender pricing, price analysis, discount management, pricing strategy, or commercial negotiations",
+    "Bachelor’s degree or equivalent experience, preferably in Business, Economics, Finance, Law, or a related field",
+    "Experience working with ERP, pricing, or contract/tender management systems",
+    "Fluent English, written and spoken"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10087993",
+   "company": "Novartis",
+   "title": "Production Systems Expert",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-10-12",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Production-Systems-Expert_REQ-10087993-2",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Yüksek lisans isteniyor",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Candidates with hands-on experience in manufacturing systems will be strongly preferred over traditional production operations profiles",
+    "Bachelor's or Master's degree in Chemical Engineering, Chemistry, or Pharmacy",
+    "Experience",
+    "Minimum 3 years of experience in Manufacturing Systems, MES, Digital Manufacturing, Production Technology, Automation, or related functions within a GMP/GxP-regulated environment",
+    "Hands-on experience with Manufacturing Execution Systems (MES)"
+   ]
+  },
+  {
+   "id": "wd:hp:3167507",
+   "company": "HP",
+   "title": "Turkey Commercial Marketing Lead",
+   "location": "Istanbul, İstanbul, Türkiye",
+   "posted": "2026-10-06",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Istanbul-stanbul-Trkiye/Turkey-Commercial-Marketing-Lead_3167507-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "Education & Experience Recommended:",
+    "Graduate Degree in Marketing, Business Administration, Communications or related discipline",
+    "Typically 7-9 years of experience in B2B marketing, demand generation, commercial marketing, account-based marketing, channel marketing or related fields",
+    "Experience working closely with sales organizations and driving measurable pipeline growth",
+    "Experience managing marketing automation, CRM platforms and data-driven campaign execution"
+   ]
+  },
+  {
+   "id": "wd:stryker:R574593",
+   "company": "Stryker",
+   "title": "Technical Services Specialist",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-10-05",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Technical-Services-Specialist_R574593",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "%70 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Based in our Istanbul office, you will spend approximately 70% of your time travelling to customer sites to ensure our products are functioning safely, reliably, and in line with Stryker standards",
+    "Bachelor’s degree in Biomedical Engineering or a related technical field",
+    "0–2 years of relevant experience",
+    "previous experience in a technical, engineering, medical device, or field service environment is an advantage",
+    "Fluent English and Turkish, written and spoken"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10087942",
+   "company": "Novartis",
+   "title": "REFS Specialist",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-09-14",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/REFS-Specialist_REQ-10087942-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Drive customer-focused improvements while balancing compliance, service continuity, cost, quality, and employee experience",
+    "University degree or equivalent qualification",
+    "Good command of written and spoken English",
+    "Experience",
+    "Approximately five years of relevant professional experience, preferably within multinational organizations"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10078280",
+   "company": "Novartis",
+   "title": "Process Specialist",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-07-20",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Process-Specialist_REQ-10078280-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Minimum 2 years of relevant experience in a manufacturing environment",
+    "Technical education or equivalent industrial manufacturing experience",
+    "Good command of English (for communication and documentation)",
+    "Ability and willingness to work with English documentation",
+    "Proven experience in:"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10081713",
+   "company": "Novartis",
+   "title": "Tablet Baskı Operatörü (Geçici)",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-06-19",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Tablet-Bask-Operatr--Geici-_REQ-10081713-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "teknik düzeyde eğitim veren liselerden mezun",
+    "Tercihen ilaç sektöründe tecrübeli",
+    "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10078378",
+   "company": "Novartis",
+   "title": "LDC Deployment Manager - Manufacturing",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-05-15",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/LDC-Deployment-Manager---Manufacturing_REQ-10078378-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "EDUCATION & EXPERIENCE",
+    "University level degree",
+    "At least 3 years’ experience in country and global roles",
+    "English as a must and additional language(s) preferred",
+    "Support a   very large program over 5+ years potentially in the magnitude of >500mUSD"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10077588",
+   "company": "Novartis",
+   "title": "Kaplama Operatörü (Geçici)",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-05-07",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Kaplama-Operatr--Geici-_REQ-10077588-2",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "teknik düzeyde eğitim veren liselerden mezun",
+    "Tercihen ilaç sektöründe tecrübeli",
+    "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10077580",
+   "company": "Novartis",
+   "title": "Tartım/Granulasyon Operatorü (Geçici)",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-05-07",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Process-Unit-Operator_REQ-10077580-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "teknik düzeyde eğitim veren liselerden mezun",
+    "Tercihen ilaç sektöründe tecrübeli",
+    "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
+   ]
+  },
+  {
+   "id": "wd:novartis:REQ-10077587",
+   "company": "Novartis",
+   "title": "Ambalaj Blisterleme/Kutulama Operatörü (Geçici)",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-05-07",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Production-Operator_REQ-10077587-1",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "teknik düzeyde eğitim veren liselerden mezun",
+    "Tercihen ilaç sektöründe tecrübeli",
+    "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
+   ]
+  },
+  {
+   "id": "wd:mastercard:R-295215",
+   "company": "Mastercard",
+   "title": "Director, Commercialization, Security Solutions",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-03",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Commercialization--Security-Solutions_R-295215",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Ideally has consulting or sales/business development experience in payments, financial services, or security solutions",
+    "An intellectually curious and humble leader with a high degree of compassion"
+   ]
+  },
+  {
+   "id": "wd:mastercard:R-292672",
+   "company": "Mastercard",
+   "title": "Manager, Product Management",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-03",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Product-Management_R-292672",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Russian şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Bachelor's degree in Business, Information Technology, Engineering, Computer Science, or a related field",
+    "4+ years of experience in project management, implementation management, business analysis, or a similar client-facing role",
+    "Experience managing technical projects involving APIs, system integrations, or payment-related solutions",
+    "Professional proficiency in English (written and spoken)",
+    "Experience within payments, banking, fintech, card products, loyalty, digital platforms, or related industries"
+   ]
+  },
   {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050156EXTERNALENGLOBAL",
    "company": "GE HealthCare",
@@ -124,6 +1136,124 @@
    ]
   },
   {
+   "id": "wd:mastercard:R-288602",
+   "company": "Mastercard",
+   "title": "Director, SME",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-01",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--SME_R-288602",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Deep knowledge of cards products and services, including small business card and solutions offerings, with experience in market research, client advisory, ecosystem engagement, promotion or regional coordination",
+    "Progressive business experience with a strong track record in the payments industry and a solid understanding of commercial and consumer payments",
+    "Experience in consulting, client advisory or advisory-led client management, with a strong track record of working directly with customers in on-site environments to understand business needs, develop strategic recommend"
+   ]
+  },
+  {
+   "id": "wd:mastercard:R-277139",
+   "company": "Mastercard",
+   "title": "Director, Account Management",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-01",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Account-Management_R-277139",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience Required:",
+    "Extensive account management skills and sales experience",
+    "Bachelors Degree or sales experience within a Blue Chip organisation essential"
+   ]
+  },
+  {
+   "id": "wd:alcon:R-2026-51030",
+   "company": "Alcon",
+   "title": "National Sales Manager Surgical, Türkiye",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-11-30",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/National-Sales-Manager-Surgical--Trkiye_R-2026-51030-2",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor's degree required",
+    "Significant commercial leadership experience within Ophthalmology, Medical Devices, MedTech, Healthcare, or another complex and highly regulated commercial environment",
+    "Proven experience leading managers and multi-layer sales organizations with national responsibility",
+    "Strong experience working with hospitals, surgeons, healthcare professionals, strategic accounts, and complex customer environments",
+    "Experience managing commercial negotiations, tenders, and customer relationships across Public and Private healthcare channels"
+   ]
+  },
+  {
+   "id": "wd:mastercard:R-294318",
+   "company": "Mastercard",
+   "title": "Director, Eastern Europe Division Lead, Security Solutions",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-11-30",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Eastern-Europe-Division-Lead--Security-Solutions_R-294318",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": []
+  },
+  {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4049825EXTERNALENGLOBAL",
    "company": "GE HealthCare",
    "title": "SEM Manager, Global Markets",
@@ -183,6 +1313,100 @@
     "Work Experience",
     "Have a good command of written and spoken English",
     "As a leader in medical technology, we constantly push the boundaries to create better outcomes and experiences for patients, no matter where they live or what health issues they are facing"
+   ]
+  },
+  {
+   "id": "wd:thermofisher:R-01368579",
+   "company": "Thermo Fisher",
+   "title": "FSP Sr Manager/Manager Clinical Operations",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-11-18",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/FSP-Manager-Clinical-Operations_R-01368579",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We have successfully supported the top 50 pharmaceutical companies and more than 750 biotechs, spanning 2,700 clinical trials across 100+ countries in the last 5 years",
+    "Ensures all staff CVs, training records, position profiles and experience profiles are complete and up-to-date",
+    "Education and Experience Requirements:",
+    "Previous experience that provides the knowledge, skills, and abilities to perform the job (comparable to 5+ years)",
+    "In some cases an equivalency, consisting of a combination of appropriate education, training and/or directly related experience, will be considered sufficient for an individual to meet the requirements of the role"
+   ]
+  },
+  {
+   "id": "wd:alcon:R-2026-47238",
+   "company": "Alcon",
+   "title": "Sr.Associate, Surgical Field Sales",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-11-12",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "·        Minimum 3 years of experience in Medical Devices Sales",
+    "·        Ophthalmology experience would be an advantage",
+    "·        Fluent English and Turkish (Written and spoken)"
+   ]
+  },
+  {
+   "id": "wd:alcon:R-2026-50870",
+   "company": "Alcon",
+   "title": "Demand Planner (S&OP)",
+   "location": "Istanbul, Turkey, Budapest, Hungary, Warszawa, Poland, Bucharest, Romania (Türkiye)",
+   "posted": "2026-11-10",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/Demand-Planner--S-OP-_R-2026-50870-1",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Bachelor's degree in Supply Chain Management, Business Administration, Engineering, Economics, Operations Management, or a related field",
+    "Fluent English language skills, both written and spoken, Turkish language skills are considered strong advantages",
+    "3+ years of experience in Demand Planning, S&OP, IBP, Forecasting, or Supply Chain Planning within an international environment",
+    "Strong experience with SAP, SAP IBP, APO, Kinaxis, or similar planning and ERP systems",
+    "Experience with master data management, data quality, and planning performance optimization"
    ]
   },
   {
@@ -350,6 +1574,34 @@
    ]
   },
   {
+   "id": "wd:thermofisher:R-01340398",
+   "company": "Thermo Fisher",
+   "title": "Clinical Research Associate (CRA) - Multiple Levels",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-12",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----All-Levels_R-01340398",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Our Clinical Operations team is searching for an experienced Clinical Research Associate (CRA) - Multiple Levels !",
+    "Education and Experience:",
+    "Bachelor's degree in a life science-related field",
+    "Minimal clinical monitoring experience that provides the knowledge, skills, and abilities to perform the job (comparable to 2+ years independent on-site monitoring experience as clinical research monitor ) in a clinical ",
+    "Fluent in English and Turkish"
+   ]
+  },
+  {
    "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100516EXTERNALENGLOBAL",
    "company": "Siemens Healthineers",
    "title": "Product Specialist",
@@ -414,6 +1666,30 @@
    ]
   },
   {
+   "id": "wd:thermofisher:R-01339813",
+   "company": "Thermo Fisher",
+   "title": "Clinical Trial Coordinator",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-09-04",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Trial-Coordinator_R-01339813",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Education and Experience:",
+    "Life Science degree",
+    "Previous experience that provides the knowledge, skills, and abilities to perform the job",
+    "Good English and Turkish language and grammar skills and proficient local language skills as needed",
+    "#StartYourStory with PPD, part of Thermo Fisher Scientific, where diverse experiences, backgrounds and perspectives are valued"
+   ]
+  },
+  {
    "id": "ph:https://www.jobs.abbott/us/en:ABLAUS31159634ENUSEXTERNAL",
    "company": "Abbott",
    "title": "Tıbbi Satış Temsilcisi – Genel Başvuru",
@@ -445,264 +1721,6 @@
    ]
   },
   {
-   "id": "wd:thermofisher:R-01368579",
-   "company": "Thermo Fisher",
-   "title": "FSP Sr Manager/Manager Clinical Operations",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/FSP-Manager-Clinical-Operations_R-01368579",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:thermofisher:R-01340398",
-   "company": "Thermo Fisher",
-   "title": "Clinical Research Associate (CRA) - Multiple Levels",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----All-Levels_R-01340398",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:thermofisher:R-01339813",
-   "company": "Thermo Fisher",
-   "title": "Clinical Trial Coordinator",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Trial-Coordinator_R-01339813",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:alcon:R-2026-47238",
-   "company": "Alcon",
-   "title": "Sr.Associate, Surgical Field Sales",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr.",
-     "k": "bad"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:alcon:R-2026-51030",
-   "company": "Alcon",
-   "title": "National Sales Manager Surgical, Türkiye",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/National-Sales-Manager-Surgical--Trkiye_R-2026-51030-2",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:alcon:R-2026-50870",
-   "company": "Alcon",
-   "title": "Demand Planner (S&OP)",
-   "location": "4 Locations",
-   "posted": "",
-   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/Demand-Planner--S-OP-_R-2026-50870-1",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:mastercard:R-295215",
-   "company": "Mastercard",
-   "title": "Director, Commercialization, Security Solutions",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Commercialization--Security-Solutions_R-295215",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:mastercard:R-292672",
-   "company": "Mastercard",
-   "title": "Manager, Product Management",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Product-Management_R-292672",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:mastercard:R-288602",
-   "company": "Mastercard",
-   "title": "Director, SME",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--SME_R-288602",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:mastercard:R-277139",
-   "company": "Mastercard",
-   "title": "Director, Account Management",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Account-Management_R-277139",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:mastercard:R-294318",
-   "company": "Mastercard",
-   "title": "Director, Eastern Europe Division Lead, Security Solutions",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Eastern-Europe-Division-Lead--Security-Solutions_R-294318",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
    "id": "wd:abbott:31168815",
    "company": "Abbott (Workday)",
    "title": "Senior Product Manager",
@@ -732,6 +1750,36 @@
     "Experienced in development of brand strategy,",
     "Experience in launching a brand for the sales team, executive committee",
     "Excellent command of English,"
+   ]
+  },
+  {
+   "id": "wd:citi:261011458",
+   "company": "Citi",
+   "title": "Applications Support Manager, Assistant Vice President (Istanbul, Turkiye)",
+   "location": "Istanbul  Turkey, Izmir  Turkey (Türkiye)",
+   "posted": "2026-11-24",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Applications-Support-Manager--Assistant-Vice-President--Istanbul--Turkiye-_261011458",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "5-8 years experience in an Apps Support role with commensurate people management experience",
+    "Experience with real-time monitoring systems",
+    "Bachelor’s/University degree or equivalent experience"
    ]
   },
   {
@@ -896,26 +1944,36 @@
    ]
   },
   {
-   "id": "wd:citi:261011458",
-   "company": "Citi",
-   "title": "Applications Support Manager, Assistant Vice President (Istanbul, Turkiye)",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Applications-Support-Manager--Assistant-Vice-President--Istanbul--Turkiye-_261011458",
-   "first_seen": "2026-12-03T12:38:38+00:00",
+   "id": "wd:danaher:R1321584",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-01",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
+   "first_seen": "2026-12-03T12:35:37+00:00",
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul dışı",
-     "k": "bad"
+     "t": "İstanbul",
+     "k": "ok"
     },
     {
      "t": "Başlık: Manager",
      "k": "bad"
+    },
+    {
+     "t": "Arabic şartı",
+     "k": "bad"
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "You hold a bachelor’s degree in Biotechnology, Bioengineering, Life Sciences, Chemistry, Molecular Biology, or a related discipline",
+    "A degree in Business Administration combined with relevant technical product or applications experience is also suitable",
+    "You bring several years of customer-facing experience in life sciences or biotechnology, ideally as an Application Specialist, Product Specialist, Technical Sales Specialist , or in a distributor or key account role with",
+    "You have experience supporting customers or channel partners, following commercial opportunities, and working across sales, applications, and operations teams in a matrix organization",
+    "You are fluent in English, Arabic, and the relevant local language"
+   ]
   },
   {
    "id": "wd:roche:202606-115076",
@@ -945,7 +2003,12 @@
     }
    ],
    "years": 10,
-   "req": []
+   "req": [
+    "Experience",
+    "University degree, preferably in Life Sciences, Health Economics, Public Administration, Business, or a related field (Master’s or PhD in Health Economics or Public Policy is a plus)",
+    "Minimum of 10 years of progressive experience in Market Access, Government Affairs, and Public Policy, preferably in the medical device, diagnostics, or pharmaceutical industries",
+    "Fluent in written and oral English"
+   ]
   },
   {
    "id": "wd:roche:202611-130515",
@@ -975,7 +2038,13 @@
     }
    ],
    "years": 2,
-   "req": []
+   "req": [
+    "● Degree in Medicine or Pharmacy is preferred or PhD in Life Sciences is required",
+    "● At least 2 years experiences in pharmaceutical industry within Medical Affairs, RWE, or Clinical Operations",
+    "● Hands-on experience in Real World Evidence (RWE) and/or data generation projects is highly desirable",
+    "● Fluency in Turkish and English",
+    "● Experience working with cross-functional and global teams in a matrix environment"
+   ]
   },
   {
    "id": "wd:roche:202611-130659",
@@ -1001,7 +2070,12 @@
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "You have Medicine or Pharmacy graduate degree",
+    "You have previous experience in the Pharma Industry",
+    "You are fluent in Turkish and English",
+    "You are collaborative and experienced in stakeholder management"
+   ]
   },
   {
    "id": "wd:baxter:JR-214021",
@@ -1031,7 +2105,13 @@
     }
    ],
    "years": 4,
-   "req": []
+   "req": [
+    "Take ownership of customer portfolio with regular travel required across the assigned territory, including Elazığ, Mardin, Van, Şanlıurfa, Muş , working with customers and healthcare professionals to improve commercial g",
+    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
+    "Minimum 4 years of sales experience in related field",
+    "Communicative level of English is preferred",
+    "Candidates should have a driving license with two years of driving experience"
+   ]
   },
   {
    "id": "wd:baxter:JR-213740",
@@ -1061,7 +2141,13 @@
     }
    ],
    "years": 4,
-   "req": []
+   "req": [
+    "Take ownership of customer portfolio and territory in Ankara with regular travel required across the assigned territory, including Kırıkkale, Kırşehir, Çankırı, Bolu, Düzce, Zonguldak, Kastamonu , working with customers ",
+    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
+    "Minimum 4 years of sales experience in related field",
+    "Communicative level of English is preferred",
+    "Candidates should have a driving license with two years of driving experience"
+   ]
   },
   {
    "id": "wd:baxter:JR-213523",
@@ -1084,14 +2170,15 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans isteniyor",
-     "k": "warn"
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "A bachelor’s degree in pharmacy, Life Sciences, Medicine or Business Administration",
+    "A master’s degree is preferred, not required",
+    "At least six years of pharmaceutical sales experience, with a track record of managing complex accounts and growing business in specialty care or hospital markets",
+    "A valid driver’s license and the ability to travel extensively across Eastern Anatolia"
+   ]
   },
   {
    "id": "wd:baxter:JR-211145",
@@ -1121,7 +2208,12 @@
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "Medical Degree (MD) in Surgery or Veterinary Medicine Degree (DVM) is required",
+    "Experience in Medical Affairs, medical education or a related clinical role would be valuable",
+    "Excellent written and spoken English is required",
+    "The role involves substantial regional travel ( over 40% of working time outside the office) and time in operating room settings"
+   ]
   },
   {
    "id": "wd:baxter:JR-213258",
@@ -1151,7 +2243,13 @@
     }
    ],
    "years": 4,
-   "req": []
+   "req": [
+    "Take ownership of customer portfolio or territory in İzmir with regular travel required across the assigned territory, including Manisa, Aydın, Muğla, Denizli, Uşak , working with customers and healthcare professionals t",
+    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
+    "Minimum 4 years of sales experience in related field",
+    "Communicative level of English is preferred",
+    "Candidates should have a driving license with two years of driving experience"
+   ]
   },
   {
    "id": "wd:medtronic:R81959",
@@ -1168,12 +2266,54 @@
      "k": "ok"
     },
     {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
      "t": "Yüksek lisans isteniyor",
      "k": "warn"
     }
    ],
-   "years": null,
-   "req": []
+   "years": 3,
+   "req": [
+    "Travel within Türkiye and occasionally across the Middle East and North Africa (MENA) region is expected, representing approximately 60% of the role",
+    "Evaluate patient pathways, workflows, and care delivery processes to improve quality, efficiency, and patient experience",
+    "Master's degree in Industrial Engineering, Healthcare Management, Business Administration, Public Health, or a related healthcare discipline and 3+ years of experience in healthcare consulting, healthcare operations, hea",
+    "Experience working with hospital leadership, including directors, chief physicians, and department heads within the Türkiye healthcare system",
+    "Experience leading consulting, transformation, or performance improvement projects, including project planning, stakeholder management, risk management, and delivery of measurable outcomes"
+   ]
+  },
+  {
+   "id": "wd:danaher:R1319679",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Financial Controller",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-11-16",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Financial-Controller_R1319679",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "At first glance, you’ll see that for more than 80 years we’ve been dedicated to advancing and optimizing the laboratory to move science and healthcare forward",
+    "We’re building a culture that celebrates backgrounds, experiences, and perspectives of all our associates",
+    "Degree in Finance / Accounting /business administration or similar with min",
+    "7 years of related experience required",
+    "financial audit experience is preferable"
+   ]
   },
   {
    "id": "wd:danaher:R1320869",
@@ -1204,10 +2344,42 @@
    ]
   },
   {
+   "id": "wd:danaher:R1321914",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Technical Service Manager - (Medical Devices)",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-29",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "%40 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We’re building a culture that celebrates different backgrounds, experiences and perspectives",
+    "A degree or recognised technical qualification in engineering, electronics, biomedical engineering or a related discipline",
+    "Multiple years of experience in Technical Service, field service or service operations within healthcare, medical devices, diagnostics or another regulated technical environment",
+    "Demonstrated experience leading, coaching and developing a Technical Service or field service team",
+    "Experience using service data and performance measures to improve productivity, service quality and customer outcomes"
+   ]
+  },
+  {
    "id": "wd:medtronic:R77632",
    "company": "Medtronic",
    "title": "Principal Pricing Strategy Analyst",
-   "location": "Istanbul, Istanbul, Türkiye, Bucharest, Romania, Bratislava, Slovakia, Johannesburg, South Africa, Prague, Czech Republic, Almaty, Kazakhstan, Warsaw, Poland",
+   "location": "Istanbul, Istanbul, Türkiye, Bucharest, Bucharest, Romania, Bratislava, Bratislava, Slovakia, Johannesburg, Gauteng, South Africa, Prague, Hlavni Mesto Praha, Czech Republic, Almaty, Almaty, Kazakhstan, Warsaw, Mazowieckie, Poland",
    "posted": "2026-10-20",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Principal-Pricing-Strategy-Analyst_R77632-1",
    "first_seen": "2026-12-03T12:35:37+00:00",
@@ -1227,13 +2399,17 @@
     }
    ],
    "years": 5,
-   "req": []
+   "req": [
+    "Bachelor's degree in Economics, Finance or Business Administration",
+    "Min 5 years of experience in pricing, commercial finance",
+    "The final salary within this range will be determined based on objective, job-related criteria, including relevant experience, skills and qualifications, in accordance with our compensation framework"
+   ]
   },
   {
    "id": "wd:medtronic:R77633",
    "company": "Medtronic",
    "title": "Principal Pricing Strategy Analyst- 12 months contract",
-   "location": "Prague, Czech Republic, Bucharest, Romania, Bratislava, Slovakia, Johannesburg, South Africa, Istanbul, Istanbul, Türkiye, Almaty, Kazakhstan, Warsaw, Poland",
+   "location": "Prague, Hlavni Mesto Praha, Czech Republic, Bucharest, Bucharest, Romania, Bratislava, Bratislava, Slovakia, Johannesburg, Gauteng, South Africa, Istanbul, Istanbul, Türkiye, Almaty, Almaty, Kazakhstan, Warsaw, Mazowieckie, Poland (Czechia)",
    "posted": "2026-10-20",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Prague-Hlavni-MestoPraha-Czech-Republic/Principal-Pricing-Strategy-Analyst--12-months-contract_R77633-1",
    "first_seen": "2026-12-03T12:35:37+00:00",
@@ -1253,13 +2429,77 @@
     }
    ],
    "years": 5,
-   "req": []
+   "req": [
+    "Bachelor's degree in Economics, Finance or Business Administration",
+    "Min 5 years of experience in pricing, commercial finance",
+    "The final salary within this range will be determined based on objective, job-related criteria, including relevant experience, skills and qualifications, in accordance with our compensation framework"
+   ]
+  },
+  {
+   "id": "wd:danaher:R1320471",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Clinical Sales Representative",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-09",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Clinical-Sales-Representative_R1320471",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "·       Two or more years of Medical Device sales experience",
+    "·       Experience in a key account sales management role within an organization",
+    "Travel, Motor Vehicle Record & Physical/Environment Requirements:",
+    "Ability to travel as needed",
+    "It would be a plus if you also possess previous experience in:"
+   ]
+  },
+  {
+   "id": "wd:danaher:R1314433",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Senior Operations Coordinator",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-09-23",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Senior-Operations-Coordinator_R1314433",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "High school diploma, vocational qualification or associate degree in Logistics, Supply Chain, Business Administration or a related field",
+    "Relevant hands-on warehouse and logistics experience may also be considered",
+    "Minimum 2–4 years of experience in warehouse operations, logistics support, order fulfilment, inventory control or supply chain administration",
+    "Experience in a regulated, quality-controlled or healthcare-related environment is preferred",
+    "Medical device, diagnostics, IVD, pharma or life sciences experience would be an advantage"
+   ]
   },
   {
    "id": "wd:medtronic:R73559",
    "company": "Medtronic",
    "title": "Senior Director Strategic Accounts TURMECA",
-   "location": "Riyadh, Riyadh, Saudi Arabia, Istanbul, Istanbul, Türkiye (Suudi Arabistan)",
+   "location": "Riyadh, Riyadh, Saudi Arabia, Istanbul, Istanbul, Türkiye",
    "posted": "2026-08-11",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Riyadh-Riyadh-Saudi-Arabia/Senior-Director-Strategic-Accounts-TURMECA_R73559-2",
    "first_seen": "2026-12-03T12:35:37+00:00",
@@ -1287,117 +2527,13 @@
     }
    ],
    "years": 15,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1320471",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Clinical Sales Representative",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Clinical-Sales-Representative_R1320471",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1321584",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1319679",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Financial Controller",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Financial-Controller_R1319679",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1321914",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Technical Service Manager - (Medical Devices)",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:danaher:R1314433",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Senior Operations Coordinator",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Senior-Operations-Coordinator_R1314433",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
+   "req": [
+    "Required Knowledge and Experience:",
+    "Bachelor’s degree in Business, Engineering, Healthcare Management, Public Health, Life Sciences or a related field",
+    "A Master’s degree or MBA is an advantage",
+    "Minimum of 15 years of relevant experience in strategic account management, business development, healthcare sales, commercial leadership or procurement strategy",
+    "or an advanced degree with a minimum of 13 years of relevant experience"
+   ]
   },
   {
    "id": "sf:https://careers.getinge.com:/job/Istanbul-Territory-Manager/1434826633/",
@@ -1579,8 +2715,8 @@
    "id": "wd:astrazeneca:R-264690",
    "company": "AstraZeneca",
    "title": "AZ201 – AstraZeneca Internship Program – Marketing Intern (CVRM)",
-   "location": "Turkey - Istanbul",
-   "posted": "",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-11-20",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201---AstraZeneca-Internship-Program---Marketing-Intern--CVRM-_R-264690",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1599,14 +2735,17 @@
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "Good command of written and spoken English",
+    "High degree of analytical thinking skills and the ability to analyze,"
+   ]
   },
   {
    "id": "wd:astrazeneca:R-264681",
    "company": "AstraZeneca",
    "title": "AZ201 AstraZeneca Internship Program – Market Access Intern",
-   "location": "Turkey - Istanbul",
-   "posted": "",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-11-20",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201-AstraZeneca-Internship-Program---Market-Access-Intern_R-264681",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1625,14 +2764,17 @@
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "Good command of written and spoken English",
+    "High degree of analytical thinking skills and the ability to analyze,"
+   ]
   },
   {
    "id": "wd:astrazeneca:R-264249",
    "company": "AstraZeneca",
    "title": "Head of AI & Digital Excellence",
-   "location": "Turkey - Istanbul",
-   "posted": "",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-11-13",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Head-of-AI---Digital-Excellence_R-264249",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1651,14 +2793,20 @@
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "Education, Qualifications, Skills and Experience",
+    "Significant experience in pharmaceutical, biotech, or healthcare commercial roles, with a strong understanding of the end-to-end commercial model",
+    "Experience in Data, Insight and Analytics (including forecasting, performance analytics and data visualisation), and familiarity with digital health / EMR-enabled deployment",
+    "Demonstrated leadership experience in digital, commercial excellence, or transformation functions",
+    "Experience managing cross-functional programmes and external partners/vendors"
+   ]
   },
   {
    "id": "wd:astrazeneca:R-262840",
    "company": "AstraZeneca",
    "title": "Medical Diagnostics Manager (Histopathology & Molecular)",
-   "location": "Turkey - Istanbul",
-   "posted": "",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-10-27",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Diagnostics-Manager--Histopathology---Molecular-_R-262840",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1674,17 +2822,26 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
     }
    ],
-   "years": null,
-   "req": []
+   "years": 2,
+   "req": [
+    "University degree from Medical Faculty",
+    "At least 2 years of experience in pharma sector",
+    "Advanced command of written and spoken English",
+    "No restriction to travel frequently and must have a valid driving license"
+   ]
   },
   {
    "id": "wd:astrazeneca:R-262770",
    "company": "AstraZeneca",
    "title": "Head of Diagnostics",
-   "location": "Turkey - Istanbul",
-   "posted": "",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-10-27",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Head-of-Diagnostics_R-262770",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1700,17 +2857,27 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
     }
    ],
-   "years": null,
-   "req": []
+   "years": 5,
+   "req": [
+    "Essential Skills/Experience",
+    "University degree from a Medical Faculty",
+    "Minimum 5 years of Medical Affairs experience , including at least 2 years within the pharmaceutical industry",
+    "Advanced command of written and spoken English",
+    "No restrictions on frequent travel and a valid driving licence"
+   ]
   },
   {
    "id": "wd:astrazeneca:R-262436",
    "company": "AstraZeneca",
    "title": "Ürün Tanıtım Uzmanı / Onkoloji (Dönemsel 6 ay) / İstanbul (Anadolu)",
-   "location": "Turkey - Istanbul - Atasehir",
-   "posted": "",
+   "location": "Turkey - Istanbul - Atasehir (Türkiye)",
+   "posted": "2026-10-22",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul---Atasehir/rn-Tantm-Uzman---Onkoloji--Dnemsel-6-ay----stanbul--Anadolu-_R-262436",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1721,14 +2888,18 @@
     }
    ],
    "years": null,
-   "req": []
+   "req": [
+    "4 yıllık üniversite mezunu",
+    "Üniversitelerin Fen Bilimi bölümlerinden mezun ya da ilaç sektöründe   Onkoloji alanında deneyime sahip",
+    "Seyahat engeli olmayan"
+   ]
   },
   {
    "id": "wd:astrazeneca:R-252906",
    "company": "AstraZeneca",
    "title": "Medical Science Manager (GU & GYN Cancers)",
-   "location": "Turkey - Istanbul",
-   "posted": "",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-05-22",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Science-Manager--GU---GYN-Cancers-_R-252906",
    "first_seen": "2026-12-03T11:47:11+00:00",
    "fit": false,
@@ -1747,69 +2918,13 @@
     }
    ],
    "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:astrazeneca:R-264964",
-   "company": "AstraZeneca",
-   "title": "Ürün Tanıtım Uzmanı - Hematoloji - Ankara",
-   "location": "Turkey - Ankara",
-   "posted": "",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Ankara/rn-Tantm-Uzman---Hematoloji---Ankara_R-264964",
-   "first_seen": "2026-12-03T11:47:11+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:astrazeneca:R-264794",
-   "company": "AstraZeneca",
-   "title": "Ürün Tanıtım Uzmanı (Onkoloji - Ankara)",
-   "location": "Turkey - Ankara",
-   "posted": "",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Ankara/rn-Tantm-Uzman--Onkoloji---Ankara-_R-264794",
-   "first_seen": "2026-12-03T11:47:11+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": []
-  },
-  {
-   "id": "wd:astrazeneca:R-261473",
-   "company": "AstraZeneca",
-   "title": "Field Scientific Leader (GU & GYN & GI Cancers) - Ankara",
-   "location": "Turkey - Ankara",
-   "posted": "",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Ankara/Field-Scientific-Leader--GU---GYN---GI-Cancers----Ankara_R-261473-1",
-   "first_seen": "2026-12-03T11:47:11+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": []
+   "req": [
+    "University degree from Medical Faculty",
+    "At least 2-year experience in in pharma sector",
+    "At least 1 year experience in oncology therapeutic area",
+    "Good command of written and spoken English",
+    "No restriction to travel frequently and must have a valid driving license"
+   ]
   }
  ]
 }
