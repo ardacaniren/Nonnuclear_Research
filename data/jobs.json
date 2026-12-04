@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-04T07:51:14+00:00",
+ "updated": "2026-12-04T08:45:06+00:00",
  "jobs": [
+  {
+   "id": "wd:mastercard:R-275588",
+   "company": "Mastercard",
+   "title": "Senior Specialist Sales - Digital Payments",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-04",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Senior-Specialist-Sales---Digital-Payments_R-275588",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T08:45:06+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience in the financial services, payments and/or e-commerce industry or management consulting",
+    "Strong product management experience",
+    "Cross-functional project, people management and organizational experience, ability to multi-task",
+    "Excellent writing and presentation skills, extensive experience in communicating in international environment at senior management level"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 22,
+   "eng": false
+  },
   {
    "id": "amazon:10553355",
    "company": "Amazon / AWS",
@@ -1456,6 +1487,70 @@
    "eng": true
   },
   {
+   "id": "wd:icon:JR165552",
+   "company": "ICON",
+   "title": "Senior Clinical Associate",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-11-27",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Associate_JR165552",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Bachelor's degree in a relevant scientific discipline or healthcare-related field",
+    "Significant experience in clinical trial management, with a strong understanding of clinical trial processes and regulatory requirements",
+    "Clinical research, life sciences, healthcare or relevant coordination experience",
+    "Experience coordinating study documents, trackers, meetings and operational requests"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR165501",
+   "company": "ICON",
+   "title": "Clinical Trial Associate",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-11-27",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Trial-Associate_JR165501-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Bachelor's degree in a scientific or healthcare-related field",
+    "Prior experience or strong interest in clinical research",
+    "Clinical research, life sciences, healthcare or relevant coordination experience",
+    "Experience coordinating study documents, trackers, meetings and operational requests"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 18,
+   "eng": false
+  },
+  {
    "id": "wd:iqvia:R1567341",
    "company": "IQVIA",
    "title": "Sr Site Activation Coordinator - Contracts",
@@ -1528,70 +1623,6 @@
     "High degree of discretion and confidentiality"
    ],
    "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR165552",
-   "company": "ICON",
-   "title": "Senior Clinical Associate",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Associate_JR165552",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Required qualifications and experience",
-    "Bachelor's degree in a relevant scientific discipline or healthcare-related field",
-    "Significant experience in clinical trial management, with a strong understanding of clinical trial processes and regulatory requirements",
-    "Clinical research, life sciences, healthcare or relevant coordination experience",
-    "Experience coordinating study documents, trackers, meetings and operational requests"
-   ],
-   "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR165501",
-   "company": "ICON",
-   "title": "Clinical Trial Associate",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Trial-Associate_JR165501-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Required qualifications and experience",
-    "Bachelor's degree in a scientific or healthcare-related field",
-    "Prior experience or strong interest in clinical research",
-    "Clinical research, life sciences, healthcare or relevant coordination experience",
-    "Experience coordinating study documents, trackers, meetings and operational requests"
-   ],
-   "role": "Klinik Araştırma",
    "cv": 18,
    "eng": false
   },
@@ -11207,7 +11238,8 @@
     "=============Please provide your resume in English ================"
    ],
    "role": "Diğer",
-   "cv": 12
+   "cv": 12,
+   "eng": false
   },
   {
    "id": "wd:astrazeneca:R-265214",
