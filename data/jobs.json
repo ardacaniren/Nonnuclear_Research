@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:45:06+00:00",
+ "updated": "2026-12-04T09:38:40+00:00",
  "jobs": [
   {
    "id": "wd:mastercard:R-275588",
@@ -29,7 +29,7 @@
     "Excellent writing and presentation skills, extensive experience in communicating in international environment at senior management level"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -73,7 +73,7 @@
     "Ongoing events and learning experiences, including our Conversations on Race and Ethnicity and AmazeCon conferences, inspire us to never stop embracing our uniqueness"
    ],
    "role": "Satış & Presales",
-   "cv": 28,
+   "cv": 24,
    "eng": false
   },
   {
@@ -109,7 +109,7 @@
     "Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (gender diversity) conferences, inspire us to never stop embracing our uniqueness"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -191,7 +191,7 @@
     "- Are enrolled in or have completed a Master's degree in computer science, computer engineering, or related field"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 24,
+   "cv": 20,
    "eng": true
   },
   {
@@ -227,7 +227,7 @@
     "- Can read write and speak English / Turkish fluently"
    ],
    "role": "Satış & Presales",
-   "cv": 32,
+   "cv": 28,
    "eng": false
   },
   {
@@ -275,11 +275,15 @@
    "url": "https://www.amazon.jobs/en/jobs/10566501/rme-automation-engineer-reliability-maintenance-engineering",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
+     "k": "bad"
     },
     {
      "t": "Mühendislik mezunu kabul",
@@ -303,7 +307,7 @@
     "- Proficiency in English for technical communication and documentation"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 69,
+   "cv": 45,
    "eng": true
   },
   {
@@ -368,7 +372,7 @@
     "Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (gender diversity) conferences, inspire us to never stop embracing our uniqueness"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -448,7 +452,7 @@
     "- Experience in procurement, negotiation, sales, consulting, supply chain, product/project management, or marketing"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -516,7 +520,7 @@
     "- Speak, write, and read fluently in Turkish & English, and have the ability to take direction in English"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -548,7 +552,7 @@
     "- Experience of communicating with a wide range of stakeholders, including your peers and leadership"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -588,7 +592,7 @@
     "- 8+ years of operations management experience"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -622,7 +626,7 @@
     "- Ability to use experience and data to assess and recommend a best course of action even in an ambiguous situation"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -634,11 +638,15 @@
    "url": "https://www.amazon.jobs/en/jobs/10591054/rme-technician-mechanical-reliability-maintenance-engineering",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Mechanical",
+     "k": "bad"
     },
     {
      "t": "3 yıl deneyim",
@@ -653,7 +661,7 @@
     "- Experience with vibration analysis tools or basic condition monitoring techniques"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 48,
+   "cv": 45,
    "eng": false
   },
   {
@@ -665,11 +673,15 @@
    "url": "https://www.amazon.jobs/en/jobs/10591051/rme-automation-technician-reliability-maintenance-engineering",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Automation Technician",
+     "k": "bad"
     },
     {
      "t": "3 yıl deneyim",
@@ -687,7 +699,7 @@
     "- Hands-on experience with PLC systems"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 50,
+   "cv": 45,
    "eng": false
   },
   {
@@ -781,7 +793,7 @@
     "- Technology & Innovation — Drive adoption of HR technology and AI-enabled tools to improve data accuracy, decision speed, and associate experience"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 30,
+   "cv": 26,
    "eng": false
   },
   {
@@ -817,7 +829,7 @@
     "- Prior experience in retail and/or e-commerce is highly desirable"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -853,7 +865,7 @@
     "- Experience working with cross-functional teams"
    ],
    "role": "Satış & Presales",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -889,7 +901,7 @@
     "Satış ve müşteri yönetimi konusunda deneyim sahibi olmak"
    ],
    "role": "Diğer",
-   "cv": 45,
+   "cv": 42,
    "eng": false
   },
   {
@@ -988,7 +1000,115 @@
     "We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds"
    ],
    "role": "Satış & Presales",
-   "cv": 14,
+   "cv": 10,
+   "eng": true
+  },
+  {
+   "id": "wd:ing:REQ-10125357",
+   "company": "ING",
+   "title": "Executive Assistant",
+   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
+   "posted": "2026-12-02",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Are you an experienced Executive Assistant who thrives in a dynamic, international environment and enjoys working closely with senior leadership?",
+    "Coordinate domestic and international travel, accommodation, transfers and related executive logistics",
+    "Significant experience supporting a C-level executive, Managing Director or equivalent senior leader",
+    "Proven experience supporting multiple senior leaders within a complex, international organization",
+    "Excellent written and verbal communication skills in English"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "garanti:0000007601",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Leasing Müşteri Yöneticisi - Taksim Şubesi (Garanti BBVA Leasing)",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-02",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007683/0000007601/leasing-musteri-yoneticisi---taksim-subesi",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "Üniversitelerin lisans bölümlerinden mezun olmak",
+    "En az 2 yıl deneyime sahip olmak",
+    "Satış ve müşteri yönetimi konusunda deneyim sahibi olmak"
+   ],
+   "role": "Diğer",
+   "cv": 42,
+   "eng": false
+  },
+  {
+   "id": "garanti:0000007599",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Müşteri Analitiği Veri Bilimi - Lead, Sr. Lead, Functional Lead",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-02",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007681/0000007599/musteri-analitigi-veri-bilimi---lead-sr-lead-functional-lead",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 6,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "bu içgörüleri müşteri deneyimini geliştirecek analitik projelere ve aksiyonlara dönüştürür",
+    "Dijital kanal verilerini ve müşteri yolculuklarını analiz ederek müşteri deneyimini ve dijital performansı geliştirecek fırsatları belirler ve analitik çözümler geliştirir",
+    "Üniversitelerin Matematik, İstatistik, Mühendislik, Bilgisayar Bilimleri veya ilgili sayısal bölümlerinden mezun olmak"
+   ],
+   "role": "Diğer",
+   "cv": 18,
    "eng": true
   },
   {
@@ -1056,114 +1176,6 @@
    "role": "Bankacılık & Finans",
    "cv": 12,
    "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10125357",
-   "company": "ING",
-   "title": "Executive Assistant",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-02",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Are you an experienced Executive Assistant who thrives in a dynamic, international environment and enjoys working closely with senior leadership?",
-    "Coordinate domestic and international travel, accommodation, transfers and related executive logistics",
-    "Significant experience supporting a C-level executive, Managing Director or equivalent senior leader",
-    "Proven experience supporting multiple senior leaders within a complex, international organization",
-    "Excellent written and verbal communication skills in English"
-   ],
-   "role": "Diğer",
-   "cv": 22,
-   "eng": false
-  },
-  {
-   "id": "garanti:0000007601",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Leasing Müşteri Yöneticisi - Taksim Şubesi (Garanti BBVA Leasing)",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-12-02",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007683/0000007601/leasing-musteri-yoneticisi---taksim-subesi",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "Üniversitelerin lisans bölümlerinden mezun olmak",
-    "En az 2 yıl deneyime sahip olmak",
-    "Satış ve müşteri yönetimi konusunda deneyim sahibi olmak"
-   ],
-   "role": "Diğer",
-   "cv": 45,
-   "eng": false
-  },
-  {
-   "id": "garanti:0000007599",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Müşteri Analitiği Veri Bilimi - Lead, Sr. Lead, Functional Lead",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-12-02",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007681/0000007599/musteri-analitigi-veri-bilimi---lead-sr-lead-functional-lead",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 6,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "bu içgörüleri müşteri deneyimini geliştirecek analitik projelere ve aksiyonlara dönüştürür",
-    "Dijital kanal verilerini ve müşteri yolculuklarını analiz ederek müşteri deneyimini ve dijital performansı geliştirecek fırsatları belirler ve analitik çözümler geliştirir",
-    "Üniversitelerin Matematik, İstatistik, Mühendislik, Bilgisayar Bilimleri veya ilgili sayısal bölümlerinden mezun olmak"
-   ],
-   "role": "Diğer",
-   "cv": 22,
-   "eng": true
   },
   {
    "id": "wd:fortrea:264849",
@@ -1276,7 +1288,7 @@
     "Sermaye piyasalarında hazine, yatırım yönetimi veya ilişkili bölümlerde en az 5 yıl deneyimli olmak"
    ],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 26,
    "eng": true
   },
   {
@@ -1293,6 +1305,10 @@
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Bulut",
+     "k": "bad"
     },
     {
      "t": "Mühendislik mezunu kabul",
@@ -1316,7 +1332,7 @@
     "Kubernetes, konteyner teknolojileri ve Servicemesh konusunda deneyim sahibi olmak"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 45,
+   "cv": 44,
    "eng": true
   },
   {
@@ -1366,6 +1382,10 @@
      "k": "ok"
     },
     {
+     "t": "Başlık: Siber",
+     "k": "bad"
+    },
+    {
      "t": "5+ yıl deneyim",
      "k": "bad"
     }
@@ -1411,7 +1431,7 @@
     "Ağır yükleri taşıma konusunda deneyimli olmak"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -1447,7 +1467,7 @@
     "Seyahat etme ve araç kullanma engeli bulunmamak"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 42,
+   "cv": 38,
    "eng": false
   },
   {
@@ -1459,11 +1479,15 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007668/0000007586/sistem-muhendisi-–-bulut-altyapi-teknolojileri",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Bulut",
+     "k": "bad"
     },
     {
      "t": "Mühendislik mezunu kabul",
@@ -1483,7 +1507,7 @@
     "Cloud teknolojileri ve hibrit kimlik yönetimi (On-Prem AD / Cloud Identity) mimarileri hakkında bilgi ve deneyim sahibi olmak"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 69,
+   "cv": 45,
    "eng": true
   },
   {
@@ -1583,7 +1607,7 @@
     "1+ years in healthcare or similar"
    ],
    "role": "Klinik Araştırma",
-   "cv": 40,
+   "cv": 36,
    "eng": false
   },
   {
@@ -1623,7 +1647,7 @@
     "High degree of discretion and confidentiality"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -1694,7 +1718,7 @@
     "Experience working with vendors and cross-functional teams"
    ],
    "role": "Diğer",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -1760,7 +1784,7 @@
     "Strong communication and stakeholder management skills, with fluent English"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -1884,7 +1908,7 @@
     "Experience working in Agile organizations"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": true
   },
   {
@@ -1928,7 +1952,7 @@
     "Experience with scalable distributed systems and microservices"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": true
   },
   {
@@ -1960,7 +1984,7 @@
     "Experience working in Agile organizations"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -1996,7 +2020,7 @@
     "SPF Düzey 3 Lisansına sahip olmak"
    ],
    "role": "Diğer",
-   "cv": 28,
+   "cv": 24,
    "eng": false
   },
   {
@@ -2040,7 +2064,7 @@
     "Experience with scalable distributed systems and microservices"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": true
   },
   {
@@ -2068,43 +2092,7 @@
     "Satış deneyimine sahip"
    ],
    "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:unilever:R-1191313",
-   "company": "Unilever",
-   "title": "Türkiye Manager Corporate Affairs",
-   "location": "Saray Mahallesi, Turkey (Türkiye)",
-   "posted": "2026-11-23",
-   "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Saray-Mahallesi-Turkey/Trkiye-Manager-Corporate-Affairs_R-1191313",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands",
-    "EXPERIENCE & SKILLS",
-    "Relevant experience in Corporate Affairs, Public Affairs, Government Relations, Communications or a related discipline",
-    "Experience building relationships with policymakers, industry bodies, media and other external stakeholders",
-    "Experience representing the business in trade associations and collaborating with external partners, supported by a strong network of policymakers and government stakeholders"
-   ],
-   "role": "Diğer",
-   "cv": 16,
+   "cv": 26,
    "eng": false
   },
   {
@@ -2148,8 +2136,44 @@
     "Strong experience with"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 24,
+   "cv": 20,
    "eng": true
+  },
+  {
+   "id": "wd:unilever:R-1191313",
+   "company": "Unilever",
+   "title": "Türkiye Manager Corporate Affairs",
+   "location": "Saray Mahallesi, Turkey (Türkiye)",
+   "posted": "2026-11-23",
+   "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Saray-Mahallesi-Turkey/Trkiye-Manager-Corporate-Affairs_R-1191313",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands",
+    "EXPERIENCE & SKILLS",
+    "Relevant experience in Corporate Affairs, Public Affairs, Government Relations, Communications or a related discipline",
+    "Experience building relationships with policymakers, industry bodies, media and other external stakeholders",
+    "Experience representing the business in trade associations and collaborating with external partners, supported by a strong network of policymakers and government stakeholders"
+   ],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
   },
   {
    "id": "wd:hitachi:R0147324",
@@ -2177,7 +2201,7 @@
     "·       Pano ve kablaj konusunda tecrübeli,"
    ],
    "role": "Diğer",
-   "cv": 12,
+   "cv": 8,
    "eng": false
   },
   {
@@ -2221,7 +2245,7 @@
     "Bachelor's degree in Computer Engineering, Software Engineering, or a related discipline"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 20,
+   "cv": 16,
    "eng": true
   },
   {
@@ -2251,7 +2275,7 @@
     "We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds"
    ],
    "role": "Satış & Presales",
-   "cv": 32,
+   "cv": 28,
    "eng": false
   },
   {
@@ -2315,7 +2339,7 @@
     "Experience in compliance operations, financial crime operations, transaction monitoring, sanctions screening, investigations, or digital asset operations"
    ],
    "role": "Kalite & Regülasyon",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -2391,7 +2415,7 @@
     "Experience supporting production applications and resolving complex incidents"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -2573,7 +2597,7 @@
     "Proficiency in both spoken & written English language is required"
    ],
    "role": "Diğer",
-   "cv": 16,
+   "cv": 12,
    "eng": true
   },
   {
@@ -2707,7 +2731,7 @@
     "Excellent command over both written & spoken English"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 14,
+   "cv": 10,
    "eng": false
   },
   {
@@ -2806,7 +2830,7 @@
     "Fluent in both written & spoken English"
    ],
    "role": "Diğer",
-   "cv": 16,
+   "cv": 12,
    "eng": false
   },
   {
@@ -2841,7 +2865,7 @@
     "Fluent in both written & spoken English"
    ],
    "role": "Diğer",
-   "cv": 10,
+   "cv": 6,
    "eng": false
   },
   {
@@ -3009,7 +3033,7 @@
     "Fluent in both written & spoken English"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 14,
+   "cv": 10,
    "eng": false
   },
   {
@@ -3076,7 +3100,7 @@
     "Fluent in both written & spoken English"
    ],
    "role": "Diğer",
-   "cv": 10,
+   "cv": 6,
    "eng": false
   },
   {
@@ -3116,7 +3140,7 @@
     "o    Pandas experienced also considered"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -3271,7 +3295,7 @@
     "A degree in Mathematics, Engineering, Economics, MIS, Statistics, or a related quantitative field"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": true
   },
   {
@@ -3355,52 +3379,8 @@
     "İngilizceyi yazılı ve sözlü olarak aktif kullanmak"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": true
-  },
-  {
-   "id": "wd:spgi:332035",
-   "company": "S&P Global",
-   "title": "Customer Success Manager (Fluent Russian)",
-   "location": "Dubai, AE, Istanbul, TR (United Arab Emirates)",
-   "posted": "2026-10-13",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Dubai-AE/Customer-Success-Manager--Fluent-Russian-_332035-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Russian şartı",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Part of the wider Customer Experience team at S&P Global Energy, the team focuses on value, trust and delight: ensuring a smooth onboarding, education and enablement of our customers with our solutions",
-    "Serve as a trusted advisor, providing insights and recommendations to enhance customer experience and success",
-    "Be the voice of the customer to continue improving their experience",
-    "Cross functional collaboration: innovate and partner across different functions to create seamless elevated customer experience",
-    "Fluency in Russian & English is required , with a demonstrated ability to communicate effectively in verbally and in writing"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 34,
-   "eng": false
   },
   {
    "id": "wd:ing:REQ-10122783",
@@ -3431,7 +3411,7 @@
     "Demonstrable experience translating business needs into requirements and working with technology teams through design, build, test and implementation"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 36,
+   "cv": 32,
    "eng": false
   },
   {
@@ -3463,7 +3443,7 @@
     "Strong experience in functional and user acceptance testing, issue and root-cause analysis, operational readiness, control evidence and delivery documentation"
    ],
    "role": "Diğer",
-   "cv": 28,
+   "cv": 24,
    "eng": false
   },
   {
@@ -3495,7 +3475,7 @@
     "Experience with Power BI, Tableau, SQL or Python"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -3535,7 +3515,7 @@
     "Strong Python skills and experience delivering production-ready code"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": true
   },
   {
@@ -3575,7 +3555,7 @@
     "Strong hands-on experience with Java (Java 17+ preferred)"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 28,
+   "cv": 24,
    "eng": true
   },
   {
@@ -3615,7 +3595,7 @@
     "Fluent English communication skills (C1 level or above)"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 28,
+   "cv": 24,
    "eng": true
   },
   {
@@ -3651,7 +3631,7 @@
     "Experience designing or implementing LLM-powered applications and modern AI architectures"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -3774,7 +3754,7 @@
     "Expert-level Python development experience"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 26,
+   "cv": 22,
    "eng": true
   },
   {
@@ -3837,7 +3817,7 @@
     "İnsan Kaynakları, işe alım veya operasyon süreçlerinde deneyim sahibi olmak tercih sebebidir"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -3889,11 +3869,15 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Agentic-AI-Data-Scientist--Wholesale-Banking-_REQ-10112451",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Data Scientist",
+     "k": "bad"
     },
     {
      "t": "Mühendislik mezunu kabul",
@@ -3917,7 +3901,7 @@
     "Experience applying Data Science methods to real business problems"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 47,
+   "cv": 28,
    "eng": true
   },
   {
@@ -3985,7 +3969,7 @@
     "Fluent English"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -4021,7 +4005,7 @@
     "·       Mekanik ve kaynak işlemlerinde tecrübesi olan"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -4268,7 +4252,7 @@
     "Strong communication skills in English"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": true
   },
   {
@@ -4332,7 +4316,7 @@
     "English Language Development Support: Improve your language skills through courses, coaching, or certification support"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -4527,7 +4511,7 @@
     "Holder of a bachelor’s or post-graduate degree, with experience in agile methodologies"
    ],
    "role": "Diğer",
-   "cv": 12,
+   "cv": 8,
    "eng": false
   },
   {
@@ -4558,7 +4542,7 @@
     "Holder of a bachelor’s or post-graduate degree, with experience in agile methodologies"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 12,
+   "cv": 8,
    "eng": false
   },
   {
@@ -4692,7 +4676,7 @@
     "Knowledge of SAP Systems or experience testing SAP-integrated applications is a plus"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -4915,7 +4899,7 @@
     "Good to have Experience from transformer or automotive industry"
    ],
    "role": "Kalite & Regülasyon",
-   "cv": 20,
+   "cv": 16,
    "eng": true
   },
   {
@@ -4970,7 +4954,7 @@
     "İyi derece İngilizce bilen, (Yunanca bilmek tercih sebebidir"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -5003,7 +4987,7 @@
     "En az 1 yıl Çağrı Merkezi deneyimi sahibi olmak,"
    ],
    "role": "Diğer",
-   "cv": 28,
+   "cv": 24,
    "eng": false
   },
   {
@@ -5034,7 +5018,7 @@
     "Excellent conversational and business English (written and oral),"
    ],
    "role": "Diğer",
-   "cv": 41,
+   "cv": 37,
    "eng": true
   },
   {
@@ -5107,7 +5091,7 @@
     "En az 1 yıl Çağrı Merkezi deneyimi sahibi olmak,"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -5139,7 +5123,7 @@
     "Sürücü belgesi olan ve araç kullanım deneyimine sahip,"
    ],
    "role": "Diğer",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -5164,7 +5148,7 @@
     "İyi derece İngilizce bilen, (Yunanca bilmek tercih sebebidir"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -5200,7 +5184,7 @@
     "2 years Force"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -5263,7 +5247,7 @@
     "İyi derece İngilizce bilen"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 44,
+   "cv": 40,
    "eng": false
   },
   {
@@ -5335,7 +5319,7 @@
     "Denetim firmaları ve vergi danışmanlarıyla çalışma deneyimine sahip"
    ],
    "role": "Diğer",
-   "cv": 12,
+   "cv": 8,
    "eng": false
   },
   {
@@ -5365,7 +5349,7 @@
     "Tercihen iyi seviyede İngilizce bilgisine sahip olmak"
    ],
    "role": "Diğer",
-   "cv": 8,
+   "cv": 4,
    "eng": false
   },
   {
@@ -5436,7 +5420,7 @@
     "Experience in MS Office Applications, knowledgeable about digital co-working platforms"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 24,
+   "cv": 20,
    "eng": true
   },
   {
@@ -5472,7 +5456,7 @@
     "Experience working on AI, Machine Learning, data or software development projects"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 43,
+   "cv": 39,
    "eng": true
   },
   {
@@ -5512,7 +5496,7 @@
     "Strong experience in SQL, databases, data integration, ETL, and data modeling"
    ],
    "role": "Diğer",
-   "cv": 32,
+   "cv": 28,
    "eng": true
   },
   {
@@ -5552,7 +5536,7 @@
     "Experience in leading cross-functional teams and managing external consultants and strategic technology partners"
    ],
    "role": "Diğer",
-   "cv": 32,
+   "cv": 28,
    "eng": true
   },
   {
@@ -5564,11 +5548,15 @@
    "url": "https://www.kockariyerim.com/jobAd/aygaz-a-S-cyber-security-specialist/37bfdc4b-c957-4a70-a1cc-53d788695520",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Cyber",
+     "k": "bad"
     },
     {
      "t": "3 yıl deneyim",
@@ -5588,7 +5576,7 @@
     "Experience with"
    ],
    "role": "Diğer",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -5620,7 +5608,7 @@
     "Seyahat engelin bulunmuyorsa (Türkiye’nin dört bir yanında yer alan mağazaların fiziken ziyaret edilmesi gereklidir"
    ],
    "role": "Diğer",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -5654,7 +5642,7 @@
     "Otomotiv sektöründe en az 1 yıl satış deneyimi olan,"
    ],
    "role": "Satış & Presales",
-   "cv": 32,
+   "cv": 28,
    "eng": false
   },
   {
@@ -5688,7 +5676,7 @@
     "Tercihen otomotiv yedek parça konusunda en az 3 yıl tecrübeli"
    ],
    "role": "Satış & Presales",
-   "cv": 32,
+   "cv": 28,
    "eng": false
   },
   {
@@ -5722,7 +5710,7 @@
     "Tercihen otomotiv yedek parça konusunda en az 3 yıl tecrübeli"
    ],
    "role": "Satış & Presales",
-   "cv": 32,
+   "cv": 28,
    "eng": false
   },
   {
@@ -5752,7 +5740,7 @@
     "Otomotiv sektöründe en az 2 yıl servis deneyimi olan"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 44,
+   "cv": 40,
    "eng": false
   },
   {
@@ -5829,7 +5817,7 @@
     "Hands-on experience with AD, DHCP, DNS, RADIUS, GPO, and ADFS services,"
    ],
    "role": "IT & Altyapı",
-   "cv": 45,
+   "cv": 38,
    "eng": true
   },
   {
@@ -5896,7 +5884,7 @@
     "Üniversitelerin Hemşirelik bölümünden mezun"
    ],
    "role": "Diğer",
-   "cv": 14,
+   "cv": 10,
    "eng": false
   },
   {
@@ -5928,7 +5916,7 @@
     "Lisans düzeyinde Hemşirelik bölümü mezuniyeti olan,"
    ],
    "role": "Diğer",
-   "cv": 14,
+   "cv": 10,
    "eng": false
   },
   {
@@ -6021,7 +6009,7 @@
     "En az 1 yıl deneyimli,"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -6082,7 +6070,7 @@
     "Advanced English"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": true
   },
   {
@@ -6121,7 +6109,7 @@
     "Travel requirements: 10%"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -6157,7 +6145,7 @@
     "Previous professional IC design experience is not required"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 22,
+   "cv": 18,
    "eng": true
   },
   {
@@ -6258,7 +6246,7 @@
     "Professional proficiency in English (both written and spoken)"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 38,
+   "cv": 34,
    "eng": true
   },
   {
@@ -6476,7 +6464,7 @@
     "Experience selling to partners in a complex environment"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -6505,7 +6493,7 @@
     "Required Travel: No"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 16,
+   "cv": 12,
    "eng": false
   },
   {
@@ -6535,7 +6523,7 @@
     "Required Travel: No"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -6564,7 +6552,7 @@
     "Excellent command of written and spoken English,"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": true
   },
   {
@@ -6604,7 +6592,7 @@
     "Fluency in English and Turkish"
    ],
    "role": "Satış & Presales",
-   "cv": 22,
+   "cv": 18,
    "eng": true
   },
   {
@@ -6648,7 +6636,7 @@
     "Minimum 5 years of work experience"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 28,
+   "cv": 24,
    "eng": true
   },
   {
@@ -6696,7 +6684,7 @@
     "7+ years of experience in DevSecOps, Cloud Security, Security Engineering, Application Security, or related technical roles"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 44,
+   "cv": 40,
    "eng": true
   },
   {
@@ -6732,7 +6720,7 @@
     "Analog & Mixed-Signal semiconductor expertise, telecommunications, RF or a related technical or business-engineering field experience preferred"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 30,
+   "cv": 26,
    "eng": true
   },
   {
@@ -6780,7 +6768,7 @@
     "Job Req Type: Experienced"
    ],
    "role": "Uygulama & Ürün Uzmanı",
-   "cv": 26,
+   "cv": 22,
    "eng": true
   },
   {
@@ -6812,7 +6800,7 @@
     "2-3 years of product sales in the desired specialty"
    ],
    "role": "Satış & Presales",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -6848,7 +6836,7 @@
     "Typically 10-12+ years’ experience in sales, including success in achieving progressively higher quota and other sales goals"
    ],
    "role": "Satış & Presales",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -6908,7 +6896,7 @@
     "Willingness to travel"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": true
   },
   {
@@ -7045,7 +7033,7 @@
     "1+ years of automotive applications, electronics design, or product definition experience"
    ],
    "role": "Uygulama & Ürün Uzmanı",
-   "cv": 38,
+   "cv": 34,
    "eng": false
   },
   {
@@ -7149,7 +7137,7 @@
     "CMOS Technology : Knowledge of CMOS circuit design principles and practical application experience"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 38,
+   "cv": 34,
    "eng": true
   },
   {
@@ -7265,7 +7253,7 @@
     "Experience developing firmware and bare metal drivers for MCUs, DSPs, or heterogeneous SoC architectures, including silicon and board bring-up, with proficiency in debugging silicon, hardware, and software using IDE and "
    ],
    "role": "Mühendislik & Proje",
-   "cv": 32,
+   "cv": 28,
    "eng": false
   },
   {
@@ -7309,7 +7297,7 @@
     "Demonstrated IC tape-out experience is needed"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 26,
+   "cv": 22,
    "eng": true
   },
   {
@@ -7344,7 +7332,7 @@
     "Willingness to travel domestically and internationally"
    ],
    "role": "Diğer",
-   "cv": 53,
+   "cv": 49,
    "eng": true
   },
   {
@@ -7417,7 +7405,7 @@
     "Good Communication / presentation skills in English and teamwork skills"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 22,
+   "cv": 18,
    "eng": false
   },
   {
@@ -7501,7 +7489,7 @@
     "Required Travel: Yes, 10% of the time"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 12,
+   "cv": 8,
    "eng": true
   },
   {
@@ -7545,7 +7533,7 @@
     "Job Req Type: Experienced"
    ],
    "role": "Uygulama & Ürün Uzmanı",
-   "cv": 26,
+   "cv": 22,
    "eng": true
   },
   {
@@ -7561,6 +7549,10 @@
    "tags": [
     {
      "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
      "k": "bad"
     },
     {
@@ -7646,7 +7638,7 @@
     "Experience integrating OT and IT systems"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 42,
+   "cv": 38,
    "eng": true
   },
   {
@@ -7750,7 +7742,7 @@
     "Ability to manage multiple tasks effectively with a high degree of flexibility within a changing workplace environment"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 38,
+   "cv": 34,
    "eng": true
   },
   {
@@ -7828,7 +7820,7 @@
     "Tercihen İngilizce bilen"
    ],
    "role": "Diğer",
-   "cv": 40,
+   "cv": 36,
    "eng": false
   },
   {
@@ -7891,7 +7883,7 @@
     "Good verbal and written English communication skills"
    ],
    "role": "Diğer",
-   "cv": 32,
+   "cv": 28,
    "eng": true
   },
   {
@@ -7927,7 +7919,7 @@
     "High speed and low power Analog IC Layout and Verification experience is a plus"
    ],
    "role": "Diğer",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -7955,7 +7947,7 @@
     "Very good command of English"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 22,
+   "cv": 18,
    "eng": true
   },
   {
@@ -8047,7 +8039,7 @@
     "Required Travel: Yes, 10% of the time"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 12,
+   "cv": 8,
    "eng": false
   },
   {
@@ -8079,7 +8071,7 @@
     "Good English communication skills"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -8107,7 +8099,7 @@
     "Very good command of English, both written and spoken"
    ],
    "role": "Diğer",
-   "cv": 16,
+   "cv": 12,
    "eng": false
   },
   {
@@ -8179,7 +8171,7 @@
     "Bachelor's degree in Computer Science, Computer Engineering, Electronic Engineering, or related field"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 32,
+   "cv": 28,
    "eng": true
   },
   {
@@ -8231,7 +8223,7 @@
     "Experience in managing and coordinating sales projects on EMEA scale"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 36,
+   "cv": 32,
    "eng": true
   },
   {
@@ -8275,7 +8267,7 @@
     "Required Travel: Yes, 10% of the time"
    ],
    "role": "Mühendislik & Proje",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -8366,7 +8358,7 @@
     "Yazılı ve sözlü İngilizce iletişim kurabilecek düzeyde İngilizce bilgisine sahip"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 45,
+   "cv": 44,
    "eng": false
   },
   {
@@ -8395,7 +8387,7 @@
     "Good verbal and written English communication skills"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -8429,7 +8421,7 @@
     "Fluency in English and Turkish (verbal and written)"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -8458,7 +8450,7 @@
     "Good verbal and written English communication skills"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 24,
+   "cv": 20,
    "eng": true
   },
   {
@@ -8482,7 +8474,7 @@
     "Meslek Lisesi veya MYO ilgili bölümlerinden mezun (Makine, Hidrolik, İş Makinaları, Mekatronik vb"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -8782,7 +8774,7 @@
     "Advanced written and spoken English (minimum B2 level)"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 30,
+   "cv": 26,
    "eng": false
   },
   {
@@ -8898,7 +8890,7 @@
     "Experience working in cross-functional and cross-geographical teams is preferred"
    ],
    "role": "Satış & Presales",
-   "cv": 14,
+   "cv": 10,
    "eng": true
   },
   {
@@ -9157,7 +9149,7 @@
     "Onkoloji, Hematoloji ve özel uzmanlık gerektiren diğer tedavi alanlarında deneyim sahibi olmak"
    ],
    "role": "Satış & Presales",
-   "cv": 20,
+   "cv": 16,
    "eng": false
   },
   {
@@ -9399,7 +9391,7 @@
     "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -9443,7 +9435,7 @@
     "Support a   very large program over 5+ years potentially in the magnitude of >500mUSD"
    ],
    "role": "Diğer",
-   "cv": 42,
+   "cv": 38,
    "eng": false
   },
   {
@@ -9473,7 +9465,7 @@
     "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -9503,7 +9495,7 @@
     "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -9533,7 +9525,7 @@
     "Bu rol deneyiminize veya kariyer hedeflerinize uygun değilse, ancak yine de bizimle iletişimde kalmak ve Novartis ile kariyer fırsatlarımız hakkında daha fazla bilgi almak istiyorsanız, buradan Novartis ağına katılabilir"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -9566,7 +9558,7 @@
     "An intellectually curious and humble leader with a high degree of compassion"
    ],
    "role": "Satış & Presales",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -9610,7 +9602,7 @@
     "Experience within payments, banking, fintech, card products, loyalty, digital platforms, or related industries"
    ],
    "role": "Diğer",
-   "cv": 32,
+   "cv": 28,
    "eng": true
   },
   {
@@ -9746,7 +9738,7 @@
     "Experience in consulting, client advisory or advisory-led client management, with a strong track record of working directly with customers in on-site environments to understand business needs, develop strategic recommend"
    ],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -9812,7 +9804,7 @@
    "years": null,
    "req": [],
    "role": "Diğer",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -9952,7 +9944,7 @@
     "·        Fluent English and Turkish (Written and spoken)"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 36,
+   "cv": 32,
    "eng": false
   },
   {
@@ -10224,7 +10216,7 @@
     "Bachelor’s/University degree or equivalent experience"
    ],
    "role": "Uygulama & Ürün Uzmanı",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -10257,7 +10249,7 @@
     "Fluent in English and Turkish"
    ],
    "role": "Bankacılık & Finans",
-   "cv": 18,
+   "cv": 14,
    "eng": false
   },
   {
@@ -10337,7 +10329,7 @@
     "TRAVEL:"
    ],
    "role": "Kalite & Regülasyon",
-   "cv": 32,
+   "cv": 28,
    "eng": true
   },
   {
@@ -10377,7 +10369,7 @@
     "TRAVEL:"
    ],
    "role": "Kalite & Regülasyon",
-   "cv": 30,
+   "cv": 26,
    "eng": false
   },
   {
@@ -10413,7 +10405,7 @@
     "TRAVEL:"
    ],
    "role": "Satış & Presales",
-   "cv": 24,
+   "cv": 20,
    "eng": false
   },
   {
@@ -10492,7 +10484,7 @@
     "Fluent in written and oral English"
    ],
    "role": "Diğer",
-   "cv": 26,
+   "cv": 22,
    "eng": false
   },
   {
@@ -11512,7 +11504,7 @@
     "Seyahat engeli olmayan"
    ],
    "role": "Diğer",
-   "cv": 10,
+   "cv": 6,
    "eng": false
   },
   {
