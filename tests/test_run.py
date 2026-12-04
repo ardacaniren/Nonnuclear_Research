@@ -113,3 +113,23 @@ def test_workday_autofix():
             raise requests.HTTPError(response=r)
     src = run.classify("X", "https://acme.wd3.myworkdayjobs.com/Wrong")
     assert run._wd_autofix(H(), src) and src["site"] == "Careers"
+
+
+def test_turkish_portals_classify():
+    assert run.classify("x", "https://kariyer.garantibbva.com.tr")["kind"] == "garanti"
+    assert run.classify("x", "https://www.kockariyerim.com")["kind"] == "koc"
+    assert run.classify("x", "https://ik.isbank.com.tr/is-ilanlari-listesi")["kind"] == "isbank"
+    assert run.classify("x", "https://group.bnpparibas/en/careers/all-job-offers/turkey")["kind"] == "bnpp"
+    assert run.classify("x", "https://www.amazon.jobs")["kind"] == "amazon"
+
+
+def test_masters_and_far_travel():
+    rules = json.loads((run.CONFIG / "filters.json").read_text(encoding="utf-8"))
+    d = ("Master's degree in Industrial Engineering or Business and 3+ years of experience. "
+         "Travel within Türkiye and occasionally across the Middle East and North Africa region is expected, representing approximately 60% of the role.")
+    ev = run.evaluate({"title": "Consultant", "location": "Istanbul, Türkiye", "description": d, "company": "X"}, rules)
+    tags = {t["t"] for t in ev["tags"]}
+    assert not ev["fit"] and "Yüksek lisans şartı" in tags and "%60 seyahat" in tags
+    d2 = "Bachelor's degree in Engineering required; Master's degree is a plus. 2 years of experience."
+    ev2 = run.evaluate({"title": "Service Engineer", "location": "Istanbul, Türkiye", "description": d2, "company": "X"}, rules)
+    assert "Yüksek lisans şartı" not in {t["t"] for t in ev2["tags"]}

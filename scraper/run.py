@@ -14,7 +14,9 @@ import html
 import json
 import re
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
@@ -28,7 +30,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 DELAY = 1.5          # istekler arası bekleme (saniye)
 SOURCE_GAP = 2       # kaynaklar arası bekleme (saniye)
 TIMEOUT = 25
-MAX_PER_SOURCE = 150  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
+MAX_PER_SOURCE = 150
+WORKERS = 8           # aynı anda taranan farklı sunucu sayısı  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
 
 
 # ----------------------------------------------------------------------------- yardımcılar
@@ -112,6 +115,11 @@ def classify(name: str, url: str) -> dict:
         if low.startswith(prefix):
             key = url.split(":", 1)[1].strip()
             return {"name": name or key, "url": key, "kind": kind, "key": key}
+    for host, kind in (("kariyer.garantibbva.com.tr", "garanti"), ("kockariyerim.com", "koc"),
+                       ("ik.isbank.com.tr", "isbank"), ("group.bnpparibas", "bnpp"),
+                       ("amazon.jobs", "amazon")):
+        if host in low:
+            return {"name": name or host, "url": url, "kind": kind}
     if url.lower().startswith("phenom:"):
         base = url.split(":", 1)[1].strip().rstrip("/")
         base = re.sub(r"/search-results.*$", "", base)
@@ -423,8 +431,157 @@ def fetch_greenhouse(http: Http, src: dict) -> list[dict]:
     return out
 
 
+# ----------------------------------------------------------------------------- Türk kurumlarının kendi portalları
+
+def _soup(text: str):
+    from bs4 import BeautifulSoup
+    return BeautifulSoup(text, "html.parser")
+
+
+def _text(node) -> str:
+    return node.get_text("\n", strip=True) if node else ""
+
+
+def fetch_garanti(http: Http, src: dict) -> list[dict]:
+    """kariyer.garantibbva.com.tr — Garanti BBVA ve grup şirketleri (JSON arama servisi)."""
+    root = "https://kariyer.garantibbva.com.tr"
+    seen, items = set(), []
+    for page in range(0, 10):
+        body = {"searchText": None, "locations": [], "companies": [], "jobs": [], "jobAdvertGroups": [],
+                "numberOfRecordsShownOnThePage": 100, "onPageIndex": page, "sortingType": None,
+                "extendedProperties": {"PriorityJobAdverts": []}}
+        data = http.post_json(f"{root}/api/JobAdvert/custom/SearchJobAdverts", body)
+        lst = data.get("searchJobAdvertList") or []
+        new = [x for x in lst if x.get("id") not in seen]
+        for x in new:
+            seen.add(x.get("id"))
+        items += new
+        if data.get("isLastJobPage") or not new:
+            break
+    jobs = []
+    for x in items:
+        loc = ", ".join(x.get("locationList") or [])
+        if not TR_IST.search(loc):
+            continue
+        url = root + (x.get("detailUrl") or "")
+        desc = x.get("description") or ""
+        try:
+            soup = _soup(http.get(url).text)
+            parts = [_text(n) for n in soup.select(".o-section--job-posting-text")]
+            desc = "\n".join(p for p in parts if p) or desc
+        except Exception:
+            pass
+        company = x.get("companyName") or "Garanti BBVA"
+        jobs.append({"id": f"garanti:{x.get('id')}", "company": src["name"],
+                     "title": x.get("name", "") + ("" if company == "Garanti BBVA" else f" ({company})"),
+                     "location": loc + ", Türkiye", "posted": (x.get("publishDate") or "")[:10], "url": url,
+                     "description": desc})
+    return jobs
+
+
+def fetch_koc(http: Http, src: dict) -> list[dict]:
+    """kockariyerim.com — Koç Grubu'nun tüm şirketleri (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)."""
+    root = "https://www.kockariyerim.com"
+    links: list[str] = []
+    for page in range(1, 30):
+        t = http.get(f"{root}/jobAd/list", params={"pageIndex": page}).text
+        found = re.findall(r"/jobAd/[^\"'\s<>]+/[0-9a-f-]{36}", t)
+        new = [l for l in dict.fromkeys(found) if l not in links]
+        if not new:
+            break
+        links += new
+    jobs = []
+    for href in links[:400]:
+        try:
+            soup = _soup(http.get(root + href).text)
+        except Exception:
+            continue
+        g = lambda sel: (soup.select_one(sel).get_text(" ", strip=True) if soup.select_one(sel) else "")
+        loc = g(".job-location")
+        if not TR_IST.search(loc):
+            continue
+        title = re.sub(r"\s*\|\s*Koç Kariyerim\s*$", "", g(".job-title"))
+        title = re.sub(r",\s*[^,]*$", "", title) if "," in title else title
+        company = g(".job-company")
+        sector = "Bankacılık & Finans" if re.search(r"yap[ıi] ?kredi|koç ?finans|koc ?finans", company, re.I) else None
+        jobs.append({"id": f"koc:{href.rsplit('/', 1)[-1]}", "company": src["name"], "sector": sector,
+                     "title": f"{title.strip()} ({company})" if company else title.strip(),
+                     "location": loc, "posted": "", "url": root + href,
+                     "description": "\n".join(_text(n) for n in soup.select(".job-description-raw"))})
+    return jobs
+
+
+def fetch_isbank(http: Http, src: dict) -> list[dict]:
+    """ik.isbank.com.tr — İş Bankası ilanları (sayfa içinde listelenir)."""
+    root = "https://ik.isbank.com.tr"
+    t = http.get(f"{root}/is-ilanlari-listesi").text
+    links = list(dict.fromkeys(re.findall(r"/is-ilani-detayi/[^\"'\s<>#?]+", t)))
+    jobs = []
+    for href in links[:MAX_PER_SOURCE]:
+        try:
+            soup = _soup(http.get(root + href).text)
+        except Exception:
+            continue
+        h = soup.select_one("h1, h2")
+        main = soup.select_one("main") or soup.body
+        desc = _text(main)
+        title = h.get_text(" ", strip=True) if h else href.rsplit("/", 1)[-1].replace("-", " ")
+        cities = TR_CITY.findall(desc)
+        loc = ", ".join(dict.fromkeys(c.title() for c in cities)) if cities else "İstanbul"
+        jobs.append({"id": f"isbank:{href}", "company": src["name"], "title": title, "location": loc + ", Türkiye",
+                     "posted": "", "url": root + href, "description": desc[:20000]})
+    return jobs
+
+
+def fetch_bnpp(http: Http, src: dict) -> list[dict]:
+    """group.bnpparibas — Türkiye ilanları (TEB dahil)."""
+    root = "https://group.bnpparibas"
+    links: list[str] = []
+    for page in range(1, 15):
+        t = http.get(f"{root}/en/careers/all-job-offers/turkey", params={"page": page} if page > 1 else None).text
+        new = [l for l in dict.fromkeys(re.findall(r"/en/careers/job-offer/[^\"'\s<>#?]+", t)) if l not in links]
+        if not new:
+            break
+        links += new
+    jobs = []
+    for href in links[:MAX_PER_SOURCE]:
+        try:
+            soup = _soup(http.get(root + href).text)
+        except Exception:
+            continue
+        h = soup.select_one("h1")
+        main = soup.select_one("main") or soup.body
+        desc = _text(main)
+        m = re.search(r"([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜa-zçğıöşü .]+,\s*[A-ZÇĞİÖŞÜa-zçğıöşü .]+,\s*T(?:Ü|U)RK[İI]YE)", desc, re.I)
+        loc = m.group(1) if m else "Türkiye"
+        jobs.append({"id": f"bnpp:{href}", "company": src["name"], "title": h.get_text(" ", strip=True) if h else href,
+                     "location": loc, "posted": "", "url": root + href, "description": desc[:20000]})
+    return jobs
+
+
+def fetch_amazon(http: Http, src: dict) -> list[dict]:
+    """amazon.jobs — Amazon/AWS İstanbul ilanları (herkese açık JSON)."""
+    data = http.get("https://www.amazon.jobs/en/search.json",
+                    params={"loc_query": "Istanbul, Turkey", "country": "TUR", "result_limit": 100, "offset": 0}).json()
+    jobs = []
+    for p in data.get("jobs") or []:
+        loc = p.get("location") or p.get("normalized_location") or ""
+        if not TR_IST.search(loc + " " + (p.get("city") or "")):
+            continue
+        desc = "\n".join(strip_html(p.get(k) or "") for k in ("description", "basic_qualifications", "preferred_qualifications"))
+        jobs.append({"id": f"amazon:{p.get('id_icims') or p.get('id')}", "company": src["name"], "title": p.get("title", ""),
+                     "location": loc, "posted": p.get("posted_date", ""), "url": "https://www.amazon.jobs" + (p.get("job_path") or ""),
+                     "description": desc})
+    return jobs
+
+
+TR_IST = re.compile(r"istanbul|İstanbul|i̇stanbul|ISTANBUL", re.I)
+TR_CITY = re.compile(r"\b(İstanbul|Ankara|İzmir|Bursa|Kocaeli|Antalya|Adana|Konya|Gaziantep|Kayseri)\b")
+
+
 FETCHERS = {"workday": fetch_workday, "successfactors": fetch_successfactors, "phenom": fetch_phenom,
-            "smartrecruiters": fetch_smartrecruiters, "lever": fetch_lever, "greenhouse": fetch_greenhouse}
+            "smartrecruiters": fetch_smartrecruiters, "lever": fetch_lever, "greenhouse": fetch_greenhouse,
+            "garanti": fetch_garanti, "koc": fetch_koc, "isbank": fetch_isbank, "bnpp": fetch_bnpp, "amazon": fetch_amazon}
 
 
 # ----------------------------------------------------------------------------- "bana uygun" değerlendirmesi
@@ -615,49 +772,58 @@ def main() -> int:
         except Exception:
             prev = {}
 
-    http = Http()
-    jobs, status, carried = [], [], []
+    jobs, status, carried = [], [None] * len(sources), []
     stamp = now_iso()
-    for n, src in enumerate(sources):
-        if n:
-            time.sleep(SOURCE_GAP)
+    lock = threading.Lock()
+
+    def run_one(http: Http, src: dict, retry: bool = False) -> bool:
         st = {"name": src["name"], "url": src["url"], "kind": src["kind"], "sector": src.get("sector", "Diğer"), "checked": stamp}
         fn = FETCHERS.get(src["kind"])
         if not fn:
             st.update(ok=False, count=0, error="Link türü tanınmadı")
-            status.append(st); continue
+            return st, [], []
         try:
             got = fn(http, src)
             st.update(ok=True, count=len(got), error="", url=src["url"])
-            jobs.extend(got)
-            print(f"[ok] {src['name']}: {len(got)}", flush=True)
+            print(f"[ok{'-2' if retry else ''}] {src['name']}: {len(got)}", flush=True)
+            old = []
         except Exception as e:  # kaynak bozuksa diğerleri devam etsin
             msg = f"{type(e).__name__}: {e}"[:200]
-            # Erişilemeyen kaynağın daha önce (ör. tarayıcıyla) eklenmiş ilanlarını koru
+            # Erişilemeyen kaynağın daha önceki ilanlarını koru
             old = [j for j in prev.values() if j.get("company") == src["name"]]
-            carried.extend(old)
+            got = []
             st.update(ok=False, count=len(old), error=msg, kept=bool(old))
             print(f"[hata] {src['name']}: {msg} ({len(old)} eski ilan korundu)", flush=True)
         if src.get("_debug"):
             st["debug"] = " | ".join(src["_debug"])[:600]
-        status.append(st)
+        return st, got, old
 
-    # Workday bazen rastgele 429 veriyor: başarısız olanları tur sonunda bir kez daha dene
-    retry = [i for i, (src, st) in enumerate(zip(sources, status)) if not st["ok"] and src["kind"] == "workday"]
-    if retry:
-        time.sleep(60)
-    for i in retry:
-        src, st = sources[i], status[i]
-        try:
-            got = FETCHERS["workday"](http, src)
-            ids = {j["id"] for j in got}
-            carried[:] = [j for j in carried if j.get("company") != src["name"]]
-            jobs.extend(got)
-            st.update(ok=True, count=len(got), error="", kept=False)
-            print(f"[ok-2] {src['name']}: {len(got)}", flush=True)
-        except Exception:
-            pass
-        time.sleep(SOURCE_GAP)
+    # Aynı sunucuya giden kaynaklar sırayla, farklı sunucular paralel taranır
+    lanes: dict[str, list[int]] = {}
+    for i, src in enumerate(sources):
+        key = src.get("host") or (re.match(r"(?:https?://)?([^/]+)", src["url"]).group(1) if src["kind"] != "unknown" else "x")
+        if src["kind"] in ("smartrecruiters", "lever", "greenhouse"):
+            key = src["kind"]
+        lanes.setdefault(key, []).append(i)
+
+    def run_lane(idx: list[int]) -> None:
+        http = Http()
+        for n, i in enumerate(idx):
+            if n:
+                time.sleep(SOURCE_GAP)
+            st, got, old = run_one(http, sources[i])
+            if not st["ok"] and sources[i]["kind"] == "workday":
+                time.sleep(30)  # Workday bazen rastgele 429 veriyor: bir kez daha dene
+                st2, got2, old2 = run_one(http, sources[i], retry=True)
+                if st2["ok"]:
+                    st, got, old = st2, got2, []
+            with lock:
+                status[i] = st
+                jobs.extend(got)
+                carried.extend(old)
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+        list(ex.map(run_lane, lanes.values()))
 
     sector_of = {src["name"]: src.get("sector", "Diğer") for src in sources}
     seen = set()
@@ -670,7 +836,7 @@ def main() -> int:
         old = prev.get(j["id"], {})
         out.append({
             "id": j["id"], "company": j["company"], "title": j["title"], "location": j["location"],
-            "posted": j["posted"], "url": j["url"], "sector": sector_of.get(j["company"], "Diğer"),
+            "posted": j["posted"], "url": j["url"], "sector": j.get("sector") or sector_of.get(j["company"], "Diğer"),
             "first_seen": old.get("first_seen") or stamp,
             **ev,
         })
