@@ -565,8 +565,17 @@ def evaluate(job: dict, rules: dict) -> dict:
             tag(f"{lang.title()} şartı", "bad"); fail = True
 
     # yüksek lisans
-    if re.search(r"master'?s degree|master degree|msc\b|yüksek lisans", desc, re.I):
-        tag("Yüksek lisans isteniyor", "warn")
+    ms_req = False
+    for snt in sentences(desc):
+        if re.search(r"master'?s degree|master degree|\bmsc\b|\bmba\b|yüksek lisans", snt, re.I):
+            if (re.search(r"bachelor|\bbsc\b|\bbs\b|lisans mezunu|university degree|preferred|plus|advantage|tercih|artı", snt, re.I)
+                    and not re.search(r"required|must|zorunlu", snt, re.I)):
+                continue
+            ms_req = True
+    if ms_req:
+        tag("Yüksek lisans şartı", "bad"); fail = True
+    elif re.search(r"master'?s degree|master degree|\bmsc\b|yüksek lisans", desc, re.I):
+        tag("Yüksek lisans artı", "warn")
 
     # yazılım / PLC
     hits = [p for p in rules["yazilim_sart_kelimeleri"] if re.search(p, desc, re.I)]
@@ -574,8 +583,8 @@ def evaluate(job: dict, rules: dict) -> dict:
         tag("Yazılım/PLC geçiyor", "warn")
 
     # seyahat
-    m = (re.search(r"(\d{2,3})\s*%[^.\n]{0,50}travel", desc, re.I)
-         or re.search(r"travel[^.\n]{0,50}?(\d{2,3})\s*%", desc, re.I))
+    m = (re.search(r"(\d{2,3})\s*%[^.\n]{0,80}travel", desc, re.I)
+         or re.search(r"travel[^.\n]{0,160}?(\d{2,3})\s*%", desc, re.I))
     if m:
         pct = int(m.group(1))
         if pct > rules["en_fazla_seyahat_yuzde"]:
