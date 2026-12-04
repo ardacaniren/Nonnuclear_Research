@@ -27,32 +27,32 @@ Abbott | https://abbott.wd5.myworkdayjobs.com/abbottcareers
 GE HealthCare | phenom:https://careers.gehealthcare.com/global/en
 Siemens Healthineers | phenom:https://careers.siemens-healthineers.com/global/en
 Smith+Nephew | https://smithnephew.wd5.myworkdayjobs.com/External
-Zimmer Biomet | https://zimmerbiomet.wd5.myworkdayjobs.com/External
-Olympus | https://olympus.wd3.myworkdayjobs.com/Olympus
-Hologic | https://hologic.wd1.myworkdayjobs.com/External
-Coloplast | https://coloplast.wd3.myworkdayjobs.com/Coloplast
+Zimmer Biomet | phenom:https://careers.zimmerbiomet.com/us/en
+# (link bulunamadı) Olympus | https://olympus.wd3.myworkdayjobs.com/Olympus
+# (link bulunamadı) Hologic | https://hologic.wd1.myworkdayjobs.com/External
+# (link bulunamadı) Coloplast | https://coloplast.wd3.myworkdayjobs.com/Coloplast
 ResMed | https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers
-Sonova | https://sonova.wd3.myworkdayjobs.com/Sonova_Careers
-Dentsply Sirona | https://dentsplysirona.wd1.myworkdayjobs.com/DS_Careers
+# (link bulunamadı) Sonova | https://sonova.wd3.myworkdayjobs.com/Sonova_Careers
+# (link bulunamadı) Dentsply Sirona | https://dentsplysirona.wd1.myworkdayjobs.com/DS_Careers
 Becton Dickinson (BD) | https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA
-Boston Scientific | https://bostonscientific.wd1.myworkdayjobs.com/BSCI
+Boston Scientific | https://jobs.bostonscientific.com/search/
 Cardinal Health | https://cardinalhealth.wd1.myworkdayjobs.com/EXT
-Bio-Rad | https://bio-rad.wd5.myworkdayjobs.com/External
+# (link bulunamadı) Bio-Rad | https://bio-rad.wd5.myworkdayjobs.com/External
 Agilent | https://agilent.wd5.myworkdayjobs.com/Agilent_Careers
 Illumina | https://illumina.wd1.myworkdayjobs.com/illumina-careers
-Waters | https://waters.wd5.myworkdayjobs.com/Waters_Careers
-Qiagen | https://qiagen.wd3.myworkdayjobs.com/QIAGEN
-Intuitive Surgical | https://intuitive.wd1.myworkdayjobs.com/IntuitiveCareers
+# (link bulunamadı) Waters | https://waters.wd5.myworkdayjobs.com/Waters_Careers
+# (link bulunamadı) Qiagen | https://qiagen.wd3.myworkdayjobs.com/QIAGEN
+# (link bulunamadı) Intuitive Surgical | https://intuitive.wd1.myworkdayjobs.com/IntuitiveCareers
 Elekta | https://elekta.wd3.myworkdayjobs.com/Elekta
-Teleflex | https://teleflex.wd5.myworkdayjobs.com/Teleflex
+# (link bulunamadı) Teleflex | https://teleflex.wd5.myworkdayjobs.com/Teleflex
 Convatec | https://convatec.wd3.myworkdayjobs.com/Convatec
-STERIS | https://steris.wd1.myworkdayjobs.com/STERIS
-Haemonetics | https://haemonetics.wd5.myworkdayjobs.com/Haemonetics
+# (link bulunamadı) STERIS | https://steris.wd1.myworkdayjobs.com/STERIS
+# (link bulunamadı) Haemonetics | https://haemonetics.wd5.myworkdayjobs.com/Haemonetics
 Integra LifeSciences | https://integralife.wd1.myworkdayjobs.com/External
-Bausch + Lomb | https://bauschhealth.wd5.myworkdayjobs.com/BauschLomb
-Fujifilm | https://fujifilm.wd3.myworkdayjobs.com/External
-Werfen | https://werfen.wd3.myworkdayjobs.com/Werfen
-Sysmex | https://sysmex.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Bausch + Lomb | https://bauschhealth.wd5.myworkdayjobs.com/BauschLomb
+# (link bulunamadı) Fujifilm | https://fujifilm.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Werfen | https://werfen.wd3.myworkdayjobs.com/Werfen
+# (link bulunamadı) Sysmex | https://sysmex.wd3.myworkdayjobs.com/External
 
 ## İlaç & Klinik Araştırma
 Roche | https://roche.wd3.myworkdayjobs.com/roche-ext
@@ -62,22 +62,22 @@ AstraZeneca | https://astrazeneca.wd3.myworkdayjobs.com/Careers
 GSK | https://gsk.wd5.myworkdayjobs.com/GSKCareers
 Pfizer | https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
 Sanofi | https://sanofi.wd3.myworkdayjobs.com/SanofiCareers
-Takeda | https://takeda.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Takeda | https://takeda.wd3.myworkdayjobs.com/External
 MSD | https://msd.wd5.myworkdayjobs.com/SearchJobs
-Eli Lilly | https://lilly.wd5.myworkdayjobs.com/LLY
+# (link bulunamadı) Eli Lilly | https://lilly.wd5.myworkdayjobs.com/LLY
 Amgen | https://amgen.wd1.myworkdayjobs.com/Careers
 Bristol Myers Squibb | https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
-AbbVie | https://abbvie.wd1.myworkdayjobs.com/abbvie
-Teva | https://teva.wd3.myworkdayjobs.com/TEVA
-Boehringer Ingelheim | https://boehringer.wd3.myworkdayjobs.com/BI
-Bayer | https://bayer.wd3.myworkdayjobs.com/External
-Haleon | https://haleon.wd3.myworkdayjobs.com/Haleon_Careers
+# (link bulunamadı) AbbVie | https://abbvie.wd1.myworkdayjobs.com/abbvie
+# (link bulunamadı) Teva | https://teva.wd3.myworkdayjobs.com/TEVA
+# (link bulunamadı) Boehringer Ingelheim | https://boehringer.wd3.myworkdayjobs.com/BI
+# (link bulunamadı) Bayer | https://bayer.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Haleon | https://haleon.wd3.myworkdayjobs.com/Haleon_Careers
 IQVIA | https://iqvia.wd1.myworkdayjobs.com/IQVIA
 ICON | https://icon.wd3.myworkdayjobs.com/broadbean_external
 Syneos Health | https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site
 Parexel | https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers
 Fortrea | https://fortrea.wd1.myworkdayjobs.com/Fortrea
-Medpace | https://medpace.wd1.myworkdayjobs.com/Medpace
+# (link bulunamadı) Medpace | https://medpace.wd1.myworkdayjobs.com/Medpace
 
 ## Teknoloji & IT
 HP | https://hp.wd5.myworkdayjobs.com/ExternalCareerSite
@@ -88,127 +88,127 @@ HPE | https://hpe.wd5.myworkdayjobs.com/Jobsathpe
 Kyndryl | https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers
 Red Hat | https://redhat.wd5.myworkdayjobs.com/jobs
 Motorola Solutions | https://motorolasolutions.wd5.myworkdayjobs.com/Careers
-Zebra Technologies | https://zebra.wd1.myworkdayjobs.com/Zebra_Careers
-NXP | https://nxp.wd3.myworkdayjobs.com/careers
+# (link bulunamadı) Zebra Technologies | https://zebra.wd1.myworkdayjobs.com/Zebra_Careers
+# (link bulunamadı) NXP | https://nxp.wd3.myworkdayjobs.com/careers
 Equinix | https://equinix.wd1.myworkdayjobs.com/External
 Bosch | sr:BoschGroup
 ServiceNow | sr:ServiceNow
-Dell | https://dell.wd1.myworkdayjobs.com/External
+# (link bulunamadı) Dell | https://dell.wd1.myworkdayjobs.com/External
 SAP | https://jobs.sap.com/search/
-Ericsson | https://ericsson.wd3.myworkdayjobs.com/Ericsson
-ABB | https://abb.wd3.myworkdayjobs.com/external
-Lenovo | https://lenovo.wd1.myworkdayjobs.com/External
+# (link bulunamadı) Ericsson | https://ericsson.wd3.myworkdayjobs.com/Ericsson
+# (link bulunamadı) ABB | https://abb.wd3.myworkdayjobs.com/external
+# (link bulunamadı) Lenovo | https://lenovo.wd1.myworkdayjobs.com/External
 Workday | https://workday.wd5.myworkdayjobs.com/Workday
 Nvidia | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
 Hitachi | https://hitachi.wd1.myworkdayjobs.com/hitachi
 Siemens (SR) | sr:Siemens
 Turkcell Global (SR) | sr:Turkcell
-Avery Dennison | https://averydennison.wd1.myworkdayjobs.com/AveryDennisonCareers
-TE Connectivity | https://te.wd1.myworkdayjobs.com/TECareers
-Keysight | https://keysight.wd5.myworkdayjobs.com/Keysight
+# (link bulunamadı) Avery Dennison | https://averydennison.wd1.myworkdayjobs.com/AveryDennisonCareers
+# (link bulunamadı) TE Connectivity | https://te.wd1.myworkdayjobs.com/TECareers
+# (link bulunamadı) Keysight | https://keysight.wd5.myworkdayjobs.com/Keysight
 Rockwell Automation | https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation
 Amazon / AWS | https://www.amazon.jobs
 Cisco | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
-Nokia | https://nokia.wd3.myworkdayjobs.com/Nokia_Careers
-Schneider Electric | https://schneiderelectric.wd3.myworkdayjobs.com/External
-Siemens Energy | https://siemensenergy.wd3.myworkdayjobs.com/External
-Vodafone | https://vodafone.wd3.myworkdayjobs.com/External
-NTT Data | https://nttdata.wd3.myworkdayjobs.com/External
-Atos | https://atos.wd3.myworkdayjobs.com/External
-Capgemini | https://capgemini.wd3.myworkdayjobs.com/External
-Kyocera | https://kyocera.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Nokia | https://nokia.wd3.myworkdayjobs.com/Nokia_Careers
+# (link bulunamadı) Schneider Electric | https://schneiderelectric.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Siemens Energy | https://siemensenergy.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Vodafone | https://vodafone.wd3.myworkdayjobs.com/External
+# (link bulunamadı) NTT Data | https://nttdata.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Atos | https://atos.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Capgemini | https://capgemini.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Kyocera | https://kyocera.wd3.myworkdayjobs.com/External
 
 ## Enerji & Endüstri
 3M | https://3m.wd1.myworkdayjobs.com/Search
 Shell | https://shell.wd3.myworkdayjobs.com/ShellCareers
 GE Vernova | https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
 Baker Hughes | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes
-Emerson | https://emerson.wd5.myworkdayjobs.com/External
+# (link bulunamadı) Emerson | https://emerson.wd5.myworkdayjobs.com/External
 Johnson Controls | https://jci.wd5.myworkdayjobs.com/JCI
-Vertiv | https://vertiv.wd1.myworkdayjobs.com/vertiv_careers
+# (link bulunamadı) Vertiv | https://vertiv.wd1.myworkdayjobs.com/vertiv_careers
 Carrier | https://carrier.wd5.myworkdayjobs.com/jobs
-Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
+# (link bulunamadı) Otis | https://otis.wd5.myworkdayjobs.com/REC_Ext_Gateway
 Caterpillar | https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
-Cummins | https://cummins.wd1.myworkdayjobs.com/CumminsCareers
-Eaton | https://eaton.wd1.myworkdayjobs.com/eaton
-Hitachi Energy | https://hitachienergy.wd3.myworkdayjobs.com/External
-Halliburton | https://halliburton.wd5.myworkdayjobs.com/External
-Schlumberger (SLB) | https://slb.wd1.myworkdayjobs.com/SLB
-Trane Technologies | https://tranetechnologies.wd5.myworkdayjobs.com/External
-Alfa Laval | https://alfalaval.wd3.myworkdayjobs.com/External
-Grundfos | https://grundfos.wd3.myworkdayjobs.com/Grundfos
+# (link bulunamadı) Cummins | https://cummins.wd1.myworkdayjobs.com/CumminsCareers
+# (link bulunamadı) Eaton | https://eaton.wd1.myworkdayjobs.com/eaton
+# (link bulunamadı) Hitachi Energy | https://hitachienergy.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Halliburton | https://halliburton.wd5.myworkdayjobs.com/External
+# (link bulunamadı) Schlumberger (SLB) | https://slb.wd1.myworkdayjobs.com/SLB
+# (link bulunamadı) Trane Technologies | https://tranetechnologies.wd5.myworkdayjobs.com/External
+# (link bulunamadı) Alfa Laval | https://alfalaval.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Grundfos | https://grundfos.wd3.myworkdayjobs.com/Grundfos
 Xylem | https://xylem.wd5.myworkdayjobs.com/xylem-careers
-Parker Hannifin | https://parker.wd5.myworkdayjobs.com/Parker
-Honeywell | https://careers.honeywell.com/search/
+# (link bulunamadı) Parker Hannifin | https://parker.wd5.myworkdayjobs.com/Parker
+# (link bulunamadı) Honeywell | https://careers.honeywell.com/search/
 Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...) | https://www.kockariyerim.com
 Air Liquide | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer
-Linde | https://linde.wd3.myworkdayjobs.com/External
-Danfoss | https://danfoss.wd3.myworkdayjobs.com/Danfoss
-Atlas Copco | https://atlascopco.wd3.myworkdayjobs.com/External
-Sandvik | https://sandvik.wd3.myworkdayjobs.com/External
-SKF | https://skf.wd3.myworkdayjobs.com/External
-Signify (Philips Lighting) | https://signify.wd3.myworkdayjobs.com/External
-Wärtsilä | https://wartsila.wd3.myworkdayjobs.com/External
-Mettler-Toledo | https://mt.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Linde | https://linde.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Danfoss | https://danfoss.wd3.myworkdayjobs.com/Danfoss
+# (link bulunamadı) Atlas Copco | https://atlascopco.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Sandvik | https://sandvik.wd3.myworkdayjobs.com/External
+# (link bulunamadı) SKF | https://skf.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Signify (Philips Lighting) | https://signify.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Wärtsilä | https://wartsila.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Mettler-Toledo | https://mt.wd3.myworkdayjobs.com/External
 
 ## Tüketim Ürünleri (FMCG)
 Coca-Cola | https://coke.wd1.myworkdayjobs.com/coca-cola-careers
 Mondelez | https://mdlz.wd3.myworkdayjobs.com/External
-Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
-Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI
-Mars | https://mars.wd3.myworkdayjobs.com/External
-Kimberly-Clark | https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL
-Colgate-Palmolive | https://colgate.wd5.myworkdayjobs.com/Colgate
-Reckitt | https://reckitt.wd3.myworkdayjobs.com/External
-BAT | https://bat.wd3.myworkdayjobs.com/BAT_Careers
-JTI | https://jti.wd3.myworkdayjobs.com/JTI
-Heineken | https://heineken.wd3.myworkdayjobs.com/Heineken
-Carlsberg | https://carlsberg.wd3.myworkdayjobs.com/Carlsberg
-Ferrero | https://ferrero.wd3.myworkdayjobs.com/Ferrero
-Kenvue | https://kenvue.wd1.myworkdayjobs.com/KenvueCareers
+# (link bulunamadı) Kraft Heinz | https://kraftheinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
+# (link bulunamadı) Philip Morris | https://pmi.wd3.myworkdayjobs.com/PMI
+# (link bulunamadı) Mars | https://mars.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Kimberly-Clark | https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL
+# (link bulunamadı) Colgate-Palmolive | https://colgate.wd5.myworkdayjobs.com/Colgate
+# (link bulunamadı) Reckitt | https://reckitt.wd3.myworkdayjobs.com/External
+# (link bulunamadı) BAT | https://bat.wd3.myworkdayjobs.com/BAT_Careers
+# (link bulunamadı) JTI | https://jti.wd3.myworkdayjobs.com/JTI
+# (link bulunamadı) Heineken | https://heineken.wd3.myworkdayjobs.com/Heineken
+# (link bulunamadı) Carlsberg | https://carlsberg.wd3.myworkdayjobs.com/Carlsberg
+# (link bulunamadı) Ferrero | https://ferrero.wd3.myworkdayjobs.com/Ferrero
+# (link bulunamadı) Kenvue | https://kenvue.wd1.myworkdayjobs.com/KenvueCareers
 Unilever | https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals
-Danone | https://danone.wd3.myworkdayjobs.com/Danone
-Cargill | https://cargill.wd5.myworkdayjobs.com/Cargill
-ADM | https://adm.wd5.myworkdayjobs.com/External
+# (link bulunamadı) Danone | https://danone.wd3.myworkdayjobs.com/Danone
+# (link bulunamadı) Cargill | https://cargill.wd5.myworkdayjobs.com/Cargill
+# (link bulunamadı) ADM | https://adm.wd5.myworkdayjobs.com/External
 Procter & Gamble | https://pg.wd5.myworkdayjobs.com/1000
 
 ## Bankacılık & Finans
 Mastercard | https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
 Citi | https://citi.wd5.myworkdayjobs.com/2
 Visa | sr:Visa
-HSBC | https://hsbc.wd3.myworkdayjobs.com/external
+# (link bulunamadı) HSBC | https://hsbc.wd3.myworkdayjobs.com/external
 ING | https://ing.wd3.myworkdayjobs.com/ICSGBLCOR
 Deutsche Bank | https://db.wd3.myworkdayjobs.com/DBWebsite
 MUFG | https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers
 # (site bot korumalı, 403) TEB / BNP Paribas Türkiye | https://group.bnpparibas/en/careers/all-job-offers/turkey
-Standard Chartered | https://scb.wd3.myworkdayjobs.com/External
-Société Générale | https://socgen.wd3.myworkdayjobs.com/SG_External
+# (link bulunamadı) Standard Chartered | https://scb.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Société Générale | https://socgen.wd3.myworkdayjobs.com/SG_External
 State Street | https://statestreet.wd1.myworkdayjobs.com/Global
-BNY | https://bnymellon.wd5.myworkdayjobs.com/BNY_Careers
+# (link bulunamadı) BNY | https://bnymellon.wd5.myworkdayjobs.com/BNY_Careers
 PayPal | https://paypal.wd1.myworkdayjobs.com/jobs
-American Express | https://aexp.wd5.myworkdayjobs.com/Amex
-Western Union | https://westernunion.wd5.myworkdayjobs.com/WesternUnionCareers
-MetLife | https://metlife.wd1.myworkdayjobs.com/External
+# (link bulunamadı) American Express | https://aexp.wd5.myworkdayjobs.com/Amex
+# (link bulunamadı) Western Union | https://westernunion.wd5.myworkdayjobs.com/WesternUnionCareers
+# (link bulunamadı) MetLife | https://metlife.wd1.myworkdayjobs.com/External
 Allianz | sr:Allianz
-Zurich | https://zurich.wd3.myworkdayjobs.com/Zurich
-Moody's | https://moodys.wd5.myworkdayjobs.com/MoodysCareers
+# (link bulunamadı) Zurich | https://zurich.wd3.myworkdayjobs.com/Zurich
+# (link bulunamadı) Moody's | https://moodys.wd5.myworkdayjobs.com/MoodysCareers
 S&P Global | https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
-Fitch | https://fitch.wd1.myworkdayjobs.com/External
+# (link bulunamadı) Fitch | https://fitch.wd1.myworkdayjobs.com/External
 Payoneer | gh:payoneer
-Wise | https://wise.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Wise | https://wise.wd3.myworkdayjobs.com/External
 Garanti BBVA (ve grup şirketleri) | https://kariyer.garantibbva.com.tr
 İş Bankası | https://ik.isbank.com.tr/is-ilanlari-listesi
 PwC | https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
 
 ## Lojistik
 Maersk | https://maersk.wd3.myworkdayjobs.com/Maersk_Careers
-DSV | https://dsv.wd3.myworkdayjobs.com/External
-Kuehne+Nagel | https://kuehne-nagel.wd3.myworkdayjobs.com/KN
-Expeditors | https://expeditors.wd5.myworkdayjobs.com/External
+# (link bulunamadı) DSV | https://dsv.wd3.myworkdayjobs.com/External
+# (link bulunamadı) Kuehne+Nagel | https://kuehne-nagel.wd3.myworkdayjobs.com/KN
+# (link bulunamadı) Expeditors | https://expeditors.wd5.myworkdayjobs.com/External
 C.H. Robinson | https://chrobinson.wd5.myworkdayjobs.com/External
-FedEx | https://fedex.wd1.myworkdayjobs.com/FXE-EU_External_Career_Site
-UPS | https://ups.wd5.myworkdayjobs.com/External
-CEVA Logistics | https://cevalogistics.wd3.myworkdayjobs.com/External
+# (link bulunamadı) FedEx | https://fedex.wd1.myworkdayjobs.com/FXE-EU_External_Career_Site
+# (link bulunamadı) UPS | https://ups.wd5.myworkdayjobs.com/External
+# (link bulunamadı) CEVA Logistics | https://cevalogistics.wd3.myworkdayjobs.com/External
 
 ## Oyun & Dijital
 Dream Games | gh:dreamgames
