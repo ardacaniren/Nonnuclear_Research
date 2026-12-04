@@ -21,6 +21,12 @@ from pathlib import Path
 
 import requests
 
+try:  # Windows sertifika deposunu kullan (eksik ara sertifikalı siteler, ör. İş Bankası)
+    import truststore
+    truststore.inject_into_ssl()
+except Exception:
+    pass
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config"
 DATA = ROOT / "data"
@@ -630,7 +636,7 @@ CV_KEYS = {  # CV'deki deneyim ve becerilerden: anahtar kelime -> ağırlık
     r"troubleshoot|root.cause|arıza|fault": 2, r"medical device|tıbbi cihaz|medikal|medtech": 3, r"hospital|hastane|clinical|klinik": 1,
     r"tender|ihale|proposal|teklif|bid": 3, r"technical (report|documentation)|şartname|specification": 1,
     r"customer|müşteri": 1, r"warranty|garanti|spare part|yedek parça": 2, r"installation|kurulum|maintenance|bakım": 2,
-    r"electrical|electronic|elektrik|elektronik": 2, r"engineer|mühendis": 1, r"network|ağ|vmware|virtuali[sz]ation|data ?center|infrastructure|cloud": 2,
+    r"electrical|electronic|elektrik|elektronik": 2, r"engineer|mühendis": 1,
     r"erp|odoo|crm|ticket": 1, r"english|ingilizce": 1, r"cross.?functional|coordinat|koordin|global team|regional": 1,
     r"operations|operasyon|process improvement|süreç": 1, r"equipment|device|cihaz|hardware|donanım": 1,
 }

@@ -180,7 +180,7 @@ HSBC | https://hsbc.wd3.myworkdayjobs.com/external
 ING | https://ing.wd3.myworkdayjobs.com/ICSGBLCOR
 Deutsche Bank | https://db.wd3.myworkdayjobs.com/DBWebsite
 MUFG | https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers
-TEB / BNP Paribas Türkiye | https://group.bnpparibas/en/careers/all-job-offers/turkey
+# (site bot korumalı, 403) TEB / BNP Paribas Türkiye | https://group.bnpparibas/en/careers/all-job-offers/turkey
 Standard Chartered | https://scb.wd3.myworkdayjobs.com/External
 Société Générale | https://socgen.wd3.myworkdayjobs.com/SG_External
 State Street | https://statestreet.wd1.myworkdayjobs.com/Global
