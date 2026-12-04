@@ -40,7 +40,7 @@ jobs:
           Write-Output "::notice::Python: $py ($v), account: $who"
           & $py -m venv .venv
           if ($LASTEXITCODE -ne 0) { Write-Output "::error::venv failed ($py)"; exit 1 }
-          .\.venv\Scripts\python -m pip install --quiet --disable-pip-version-check requests beautifulsoup4 2>&1 | Tee-Object -Variable pipout
+          .\.venv\Scripts\python -m pip install --quiet --disable-pip-version-check requests beautifulsoup4 truststore 2>&1 | Tee-Object -Variable pipout
           if ($LASTEXITCODE -ne 0) { Write-Output "::error::pip error: $($pipout | Select-Object -Last 3)"; exit 1 }
       - name: Tara
         run: .\.venv\Scripts\python scraper\run.py
