@@ -1,6 +1,628 @@
 {
- "updated": "2026-12-07T06:52:52+00:00",
+ "updated": "2026-12-07T13:34:37+00:00",
  "jobs": [
+  {
+   "id": "amazon:10618811",
+   "company": "Amazon / AWS",
+   "title": "Senior Workplace Health and Safety Specialist, WHS",
+   "location": "TR, Istanbul",
+   "posted": "December  7, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10618811/senior-workplace-health-and-safety-specialist-whs",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "The successful candidate will be an experienced, innovative and hands-on individual who is passionate about Health and Safety in a professional context",
+    "-BS degree in engineering",
+    "-At least 5 years working in H&S in a logistics operations or similar industries",
+    "-Incident investigation and root-cause identification working experience",
+    "-Strong English skills"
+   ],
+   "role": "Diğer",
+   "cv": 33,
+   "eng": true
+  },
+  {
+   "id": "wd:jj:R-114240",
+   "company": "Johnson & Johnson",
+   "title": "Account Manager/Satış Uzmanı - Istanbul",
+   "location": "Istanbul, Turkey",
+   "posted": "2026-12-07",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/Account-Manager-Sat-Uzman---Istanbul_R-114240",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Deneyim ve Gereksinimler",
+    "Üniversite mezunu  (Lisans)",
+    "Tercihen en az 2 yıl göz cerrahi sektörü deneyimi",
+    "Tercihen İngilizce bilmesi",
+    "AI Judgement Integration, Analytical Reasoning, Brand Positioning Strategy, Collaboration, Communication, Competitive Landscape, Customer Centricity, Customer Experience Management, Execution Focus, Market Opportunity As"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:jj:R-114755",
+   "company": "Johnson & Johnson",
+   "title": "HEMAR Intern",
+   "location": "Istanbul, Turkey",
+   "posted": "2026-12-07",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/HEMAR-Intern_R-114755",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Good command of English (both verbal and written)",
+    "Highest degree of ethical standards and conduct all business dealings in accordance with J&J Innovative Medicine Credo"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:abbott:31169156",
+   "company": "Abbott",
+   "title": "Sr. Financial Analyst / Financial Analyst",
+   "location": "Türkiye - İstanbul",
+   "posted": "2026-12-07",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "University degree in Engineering, Economics, Business Administration or related disciplines",
+    "2-4 years’ experience in financial planning and analysis, with general accounting principles knowledge",
+    "Fluency in English, both in verbal and written communication",
+    "TRAVEL:"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:abbott:31169157",
+   "company": "Abbott",
+   "title": "Tıbbi Satış Temsilcisi- Bursa",
+   "location": "Türkiye - Istanbul",
+   "posted": "2026-12-07",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi--Bursa_31169157",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Üniversite veya Yüksekokul mezunu",
+    "Sağlık sektöründe minimum 2 yıl satış tecrübesine sahip",
+    "Minimum 2 yıl aktif sürüş deneyimi olan",
+    "Seyahat engeli bulunmayan",
+    "TRAVEL:"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31169309",
+   "company": "Abbott",
+   "title": "Marketing Trainee (1 Year Contract)",
+   "location": "Türkiye - İstanbul",
+   "posted": "2026-12-07",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Marketing-Trainee--1-Year-Contract-_31169309-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Trainee",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor’s degree",
+    "Excellent command of English both in writing and speaking",
+    "TRAVEL:"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:msd:R430011",
+   "company": "MSD",
+   "title": "Clinical Research Intern",
+   "location": "TUR - Istanbul - Istanbul (Levent) (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/TUR---Istanbul---Istanbul-Levent/Clinical-Research-Intern_R430011",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "assignments and make sure that they gain real world experiences (in the areas of",
+    "4th years students or graduates from Science / Pharmacy Faculties",
+    "Good command of written and spoken English is preferred",
+    "Travel Requirements:"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:carrier:30223865",
+   "company": "Carrier",
+   "title": "IT Support Responsible",
+   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
+   "posted": "2026-12-07",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/IT-Support-Responsible_30223865",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Qualifications & Experience",
+    "University degree or equivalent experience, with a minimum of 5 years of relevant experience, or an advanced degree in a related field with a minimum of 3 years of experience",
+    "Advanced knowledge of infrastructure and cloud environments, gained through education combined with experience",
+    "Fluent in English and Turkish, both written and spoken",
+    "Requires advanced knowledge of work area typically obtained through advanced education combined with experience"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:unilever:R-1191151",
+   "company": "Unilever",
+   "title": "Accounting Manager",
+   "location": "Saray Mahallesi, Turkey (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Saray-Mahallesi-Turkey/Accounting-Manager_R-1191151-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands",
+    "Bachelor's degree in Finance, Accounting, Economics, or a related discipline with 7+ years of experience",
+    "Demonstrated experience leading financial closing processes, balance sheet governance, and audit management",
+    "Experience with shared-service operating models",
+    "Experience within FMCG or a multinational organization"
+   ],
+   "role": "Satış & Presales",
+   "cv": 4,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1567341",
+   "company": "IQVIA",
+   "title": "Contract Negotiator",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Sr-Site-Activation-Coordinator_R1567341-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Languages: Fluent Turkish & English",
+    "IQVIA’s Global Site Activation Team of 2000 employees, drives best in class site and customer experience, with industry leading outcomes",
+    "Bachelor’s Degree in Law, Finance or Engineering",
+    "Minimum 1 year work experience in clinical research will beneficial"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "garanti:0000007612",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Müşteri Danışmanı-İstanbul",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-07",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007694/0000007612/musteri-danismani-istanbul",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "Üniversitelerin en az lisans bölümlerinden mezun olmak",
+    "Finansal ürünler, müşteri ilişkileri ve satış süreçlerinde deneyim sahibi olmak",
+    "Bankacılıkta nakit operasyonları ve satış süreçlerinde en az 2 yıl deneyimli olmak,"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "sr:BoschGroup:744000165695049",
+   "company": "Bosch",
+   "title": "Smart Start Maintenance Engineer",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695049",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Very good command of English"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:ing:REQ-10125793",
+   "company": "ING",
+   "title": "Expert Lead Transformation",
+   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Expert-Lead-Transformation-III_REQ-10125793",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 6,
+   "req": [
+    "We are looking for an experienced transformation leader who combines strategic thinking with strong execution and people's leadership",
+    "A bachelor's degree or equivalent and 6-10 years of relevant professional and managerial experience",
+    "Proven experience in leading complex transformation programs, cross-functional initiatives, and expert teams",
+    "Experience or understanding of Technopark system, Facilities Management, Health & Safety and external stakeholder management is an advantage",
+    "Manage Technopark relations, Facilities Management and Health & Safety to support an effective workplace and positive employee experience"
+   ],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Product-Complaint-Analyst-II-MN-55112/1419183700/",
+   "company": "Boston Scientific",
+   "title": "Product Complaint Analyst II",
+   "location": "Arden Hills, MN, US, 55112",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Product-Complaint-Analyst-II-MN-55112/1419183700/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "1 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 1,
+   "req": [
+    "Bachelor’s degree or equivalent education",
+    "1+ years of experience in medical device complaint processing & reporting",
+    "College Degree focus in Biology, Health Sciences, Biotechnology or Engineering preferred",
+    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Penang-Production-Supervisor-III/1409002500/",
+   "company": "Boston Scientific",
+   "title": "Production Supervisor III",
+   "location": "Penang, MY",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Penang-Production-Supervisor-III/1409002500/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Administration duties which include Time and Attendance system, Holiday planning, Build Plan review Back Order review, Travel planning etc",
+    "Candidate must possess at least Bachelor's degree",
+    "5–7 years of relevant working experience",
+    "As a global medical technology leader for more than 40 years, our mission at Boston Scientific (NYSE: BSX) is to transform lives through innovative medical solutions that improve the health of patients"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Gurgaon-Analyst%2C-CTC-%28Off-Roll%29/1456280800/",
+   "company": "Boston Scientific",
+   "title": "Analyst, CTC (Off Roll)",
+   "location": "Gurgaon, India",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Gurgaon-Analyst%2C-CTC-%28Off-Roll%29/1456280800/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "University Degree in accountancy or equivalent",
+    "3-5 years’experience in business with specialization in finance and operations within a multinational environment",
+    "End to end linkages of previous years score depending on the market conditions, goodwill, etc of the customer",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/WilmingtonFayetteville-Clinical-Specialist-II%2C-SCS-Wilmington%2C-NC-NC-28401/1456308600/",
+   "company": "Boston Scientific",
+   "title": "Clinical Specialist II, SCS - Wilmington, NC",
+   "location": "Wilmington/Fayetteville, NC, US, 28401",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/WilmingtonFayetteville-Clinical-Specialist-II%2C-SCS-Wilmington%2C-NC-NC-28401/1456308600/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "This position requires frequent travel throughout the assigned region, primarily day trips, with some overnight stays depending on business needs",
+    "Bachelor’s degree or an equivalent combination of education and experience",
+    "Minimum of 2 years’ work experience in a sales and/or clinical role",
+    "Medical device sales and/or clinical education experience",
+    "Bachelor’s degree in Nursing, Biology, Kinesiology or other science field"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Winston-Salem-Clinical-Specialist-II%2C-SCS-Winston-Salem%2C-NC-NC-27101/1456307200/",
+   "company": "Boston Scientific",
+   "title": "Clinical Specialist II, SCS - Winston Salem, NC",
+   "location": "Winston Salem, NC, US, 27101",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Winston-Salem-Clinical-Specialist-II%2C-SCS-Winston-Salem%2C-NC-NC-27101/1456307200/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "This position requires frequent travel throughout the assigned region, primarily day trips, with some overnight stays depending on business needs",
+    "Bachelor’s degree or an equivalent combination of education and experience",
+    "Minimum of 2 years’ work experience in a sales and/or clinical role",
+    "Medical device sales and/or clinical education experience",
+    "Bachelor’s degree in Nursing, Biology, Kinesiology or other science field"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": false
+  },
   {
    "id": "wd:maersk:R205711",
    "company": "Maersk",
@@ -23,6 +645,42 @@
     "·       Fluent in English, with excellent written and verbal communication skills"
    ],
    "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10125306",
+   "company": "ING",
+   "title": "Test Automation Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Minimum 3 years of experience in software testing",
+    "Experience in Python and Robot Framework",
+    "Experience in test automation field",
+    "We pay attention to even the smallest details to ensure that your experience is rewarding",
+    "English Language Development Support"
+   ],
+   "role": "Mühendislik & Proje",
    "cv": 30,
    "eng": false
   },
@@ -272,42 +930,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10125306",
-   "company": "ING",
-   "title": "Test Automation Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-04",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Automation Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Minimum 3 years of experience in software testing",
-    "Experience in Python and Robot Framework",
-    "Experience in test automation field",
-    "We pay attention to even the smallest details to ensure that your experience is rewarding",
-    "English Language Development Support"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "ph:https://careers.zimmerbiomet.com/us/en:ZBUZBRUS11496EXTERNALENUS",
    "company": "Zimmer Biomet",
    "title": "Invoice to Cash Specialist",
@@ -338,6 +960,46 @@
    "role": "Diğer",
    "cv": 42,
    "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Senior-Account-Manager%2C-PI-Vascular/1448849100/",
+   "company": "Boston Scientific",
+   "title": "Senior Account Manager, PI Vascular",
+   "location": "Istanbul, TR",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Istanbul-Senior-Account-Manager%2C-PI-Vascular/1448849100/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor's degree in Business, Biomedical Engineering, Life Sciences or a related discipline",
+    "Minimum 5-10 years of sales and account management experience within the Medical Device or Healthcare industry",
+    "Experience in Vascular, Cardiovascular, Peripheral Interventions, Interventional Radiology or related specialties is preferred",
+    "Proven experience managing distributor/channel partners and indirect sales models",
+    "Fluent Turkish and English communication skills"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Regulatory-Affairs-Specialist-Senior-Regulatory-Affairs-Specialist%2C-GEM/1454149400/",
@@ -380,46 +1042,6 @@
     "Fluent written and spoken English"
    ],
    "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Senior-Account-Manager%2C-PI-Vascular/1448849100/",
-   "company": "Boston Scientific",
-   "title": "Senior Account Manager, PI Vascular",
-   "location": "Istanbul, TR",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Istanbul-Senior-Account-Manager%2C-PI-Vascular/1448849100/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Bachelor's degree in Business, Biomedical Engineering, Life Sciences or a related discipline",
-    "Minimum 5-10 years of sales and account management experience within the Medical Device or Healthcare industry",
-    "Experience in Vascular, Cardiovascular, Peripheral Interventions, Interventional Radiology or related specialties is preferred",
-    "Proven experience managing distributor/channel partners and indirect sales models",
-    "Fluent Turkish and English communication skills"
-   ],
-   "role": "Satış & Presales",
    "cv": 40,
    "eng": true
   },
@@ -500,130 +1122,6 @@
    "eng": true
   },
   {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Maple-Grove-Senior-Product-Marketing-Manager%2C-Downstream-HAI-Therapy-MN-55311/1418932600/",
-   "company": "Boston Scientific",
-   "title": "Senior Product Marketing Manager, Downstream HAI Therapy",
-   "location": "Maple Grove, MN, US, 55311",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Maple-Grove-Senior-Product-Marketing-Manager%2C-Downstream-HAI-Therapy-MN-55311/1418932600/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    },
-    {
-     "t": "%20 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "Bachelor’s degree required, preferably in marketing, business, computer science, pharmacy, mechanical engineering, biomedical engineering or a related field",
-    "7-10 years of marketing experience required in the medical device or pharmaceutical industry",
-    "Experience developing downstream marketing strategies for complex, highly clinical therapies or technologies",
-    "Strong analytical and metrics-driven mindset, with experience setting KPIs, tracking performance, and optimizing programs based on results"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/AlbanyPoughkeepsie-Territory-Executive-Urology-Urologic-Cancer-Poughkeepsie%2C-NY-NY-12201/1410781400/",
-   "company": "Boston Scientific",
-   "title": "Territory Executive | Urology - Urologic Cancer | Poughkeepsie, NY",
-   "location": "Albany/Poughkeepsie, NY, US, 12201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/AlbanyPoughkeepsie-Territory-Executive-Urology-Urologic-Cancer-Poughkeepsie%2C-NY-NY-12201/1410781400/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Conduct all sales activities in accordance with Travel & Entertainment (T&E) guidelines, AdvaMed policies, and company integrity standards",
-    "Minimum 5 years of direct sales experience",
-    "Bachelor’s degree",
-    "Willingness to travel 1–2 overnights per week",
-    "Minimum 5 years of medical device sales experience"
-   ],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/San-Jose-GI-Territory-Manager-Endoscopy-Greater-Fresno%2C-CA-CA-95101/1438821400/",
-   "company": "Boston Scientific",
-   "title": "GI Territory Manager - Endoscopy - Greater Fresno, CA",
-   "location": "San Jose, CA, US, 95101",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/San-Jose-GI-Territory-Manager-Endoscopy-Greater-Fresno%2C-CA-CA-95101/1438821400/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Bachelor’s degree",
-    "Minimum of 3 years' experience in B2B sales, or a minimum of 1 year of experience as an Associate Territory Manager (ATM) within BSC Endoscopy, with approval from the appropriate leadership levels",
-    "Experience managing a full-cycle sales process from prospecting through close",
-    "Ability to travel regularly and transport inventory / equipment to various locations within the assigned territory",
-    "Ability to travel occasionally for training and regional or national sales meetings"
-   ],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Product-Builder-I/1438770600/",
    "company": "Boston Scientific",
    "title": "Product Builder I",
@@ -650,85 +1148,6 @@
    "role": "Diğer",
    "cv": 40,
    "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Kuala-Lumpur-Senior-Product-Specialist%2C-Peripheral-Interventions-%28PI%29-14/1414009900/",
-   "company": "Boston Scientific",
-   "title": "Senior Product Specialist, Peripheral Interventions (PI)",
-   "location": "Kuala Lumpur, 14, MY",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Kuala-Lumpur-Senior-Product-Specialist%2C-Peripheral-Interventions-%28PI%29-14/1414009900/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Degree holder preferably in medical-related field",
-    "Minimum 3 years of related working experience in the medical industry, preferably in medical devices",
-    "Must be fluent in English and Malay languages, other languages is an added advantage",
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Maple-Grove-Principal-Systems-Integration-&-Test-Engineer-P5-MN-55311/1448771900/",
-   "company": "Boston Scientific",
-   "title": "Principal Systems Integration & Test Engineer - P5",
-   "location": "Maple Grove, MN, US, 55311",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Maple-Grove-Principal-Systems-Integration-&-Test-Engineer-P5-MN-55311/1448771900/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Principal",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Boston Scientific is seeking a highly motivated and experienced Principal Systems Engineer to provide technical leadership for the development of complex medical device systems within the Interventional Cardiology divisi",
-    "The ideal candidate brings strong systems engineering fundamentals, hands-on integration and troubleshooting experience, and the ability to lead cross-functional engineering teams through complex technical challenges",
-    "Minimum of 10 years' experience with a bachelor's degree in engineering, computer science or a related discipline, or a minimum of 8 years' experience with a master's degree in one of these fields",
-    "Experience defining and/or testing complex multidisciplinary systems integrating hardware, software, electrical, and mechanical components",
-    "Experience defining test strategies and integration test plans for complex electromechanical systems"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": true
   },
   {
    "id": "sf:https://jobs.bostonscientific.com:/job/Maple-Grove-Principal-Systems-Engineer-P5-MN-55311/1448773800/",
@@ -775,60 +1194,12 @@
    "eng": true
   },
   {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-R&D-Manager-MN-55112/1438663600/",
+   "id": "sf:https://jobs.bostonscientific.com:/job/Kuala-Lumpur-Senior-Product-Specialist%2C-Peripheral-Interventions-%28PI%29-14/1414009900/",
    "company": "Boston Scientific",
-   "title": "R&D Manager",
-   "location": "Arden Hills, MN, US, 55112",
+   "title": "Senior Product Specialist, Peripheral Interventions (PI)",
+   "location": "Kuala Lumpur, 14, MY",
    "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-R&D-Manager-MN-55112/1438663600/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "8+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 8,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "Bachelor’s degree in mechanical engineering, biomedical engineering or another engineering discipline with a mechanical focus, minor or equivalent formal concentration",
-    "Minimum of 8 years' technical engineering experience, including experience supporting new product development projects",
-    "Minimum of 2 years' experience in leadership, supervision, project management, people management or engineering team leadership roles",
-    "Mechanical engineering experience in product design and development"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Marlborough-Associate-Senior-Fellow-Clinical-Scientist-MA-01752/1456243200/",
-   "company": "Boston Scientific",
-   "title": "Associate Senior Fellow Clinical Scientist",
-   "location": "Marlborough, MA, US, 01752",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Marlborough-Associate-Senior-Fellow-Clinical-Scientist-MA-01752/1456243200/",
+   "url": "https://jobs.bostonscientific.com/job/Kuala-Lumpur-Senior-Product-Specialist%2C-Peripheral-Interventions-%28PI%29-14/1414009900/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T06:09:55+00:00",
    "fit": false,
@@ -842,19 +1213,58 @@
      "k": "bad"
     },
     {
-     "t": "10+ yıl deneyim",
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Degree holder preferably in medical-related field",
+    "Minimum 3 years of related working experience in the medical industry, preferably in medical devices",
+    "Must be fluent in English and Malay languages, other languages is an added advantage",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/San-Jose-GI-Territory-Manager-Endoscopy-Greater-Fresno%2C-CA-CA-95101/1438821400/",
+   "company": "Boston Scientific",
+   "title": "GI Territory Manager - Endoscopy - Greater Fresno, CA",
+   "location": "San Jose, CA, US, 95101",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/San-Jose-GI-Territory-Manager-Endoscopy-Greater-Fresno%2C-CA-CA-95101/1438821400/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 10,
+   "years": 5,
    "req": [
-    "Interventional cardiologist with MD/DO degree (or accepted international equivalent)",
-    "Minimum 10 years of clinical trial experience, structural heart and/or interventional cardiology preferred",
-    "Advanced degree, (For example - PhD",
-    "Experience in medical device industry preferred",
-    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs"
+    "Bachelor’s degree",
+    "Minimum of 3 years' experience in B2B sales, or a minimum of 1 year of experience as an Associate Territory Manager (ATM) within BSC Endoscopy, with approval from the appropriate leadership levels",
+    "Experience managing a full-cycle sales process from prospecting through close",
+    "Ability to travel regularly and transport inventory / equipment to various locations within the assigned territory",
+    "Ability to travel occasionally for training and regional or national sales meetings"
    ],
-   "role": "Diğer",
+   "role": "Satış & Presales",
    "cv": 30,
    "eng": false
   },
@@ -1656,42 +2066,6 @@
     "You own the end-to-end employee experience across Mile sites, championing a culture of safety, inclusion, and service excellence",
     "The Senior HR Manager operates as a strategic member of the Turkey Operations leadership team, owning the end-to-end people experience across Mile sites in country",
     "- Technology & Innovation — Drive adoption of HR technology and AI-enabled tools to improve data accuracy, decision speed, and associate experience"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "amazon:10494588",
-   "company": "Amazon / AWS",
-   "title": "EU VAT Manager, Indirect Tax Planning",
-   "location": "TR, Istanbul",
-   "posted": "August  6, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10494588/eu-vat-manager-indirect-tax-planning",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "This role is likely to include regular travel across various European and EMEA locations",
-    "The candidate must be able to work in both English and Turkish",
-    "Kindly provide your application in English",
-    "- Demonstrable VAT experience with a global consulting firm, law firm, or blue-chip commercial organisation",
-    "- Prior experience in retail and/or e-commerce is highly desirable"
    ],
    "role": "Operasyon & Tedarik",
    "cv": 36,
@@ -2516,40 +2890,6 @@
    "eng": false
   },
   {
-   "id": "wd:amgen:R-262593",
-   "company": "Amgen",
-   "title": "Accounting Associate",
-   "location": "Turkiye - Istanbul (Türkiye)",
-   "posted": "2026-11-26",
-   "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/Turkiye---Istanbul/Accounting-Associate_R-262593-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Accounting",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Bachelor’s degree in Accounting, Finance, Economics or a related field",
-    "At least 3–4 years of experience in an accounting department",
-    "Good command of English"
-   ],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "wd:ing:REQ-10121377",
    "company": "ING",
    "title": "Chapter Lead – Agentic AI Engineering",
@@ -3213,13 +3553,13 @@
    "eng": false
   },
   {
-   "id": "wd:icon:JR163796",
-   "company": "ICON",
-   "title": "FSP Statistical Programming Opportunities",
-   "location": "Poland, Warsaw, Spain, Madrid, Hungary, Budapest, UK, Reading, Bulgaria, Sofia, Romania, Bucharest, Kenya, Turkey, Istanbul, South Africa, Johannesburg",
-   "posted": "2026-11-04",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Poland-Warsaw/Statistical-Programmer-II_JR163796",
-   "sector": "İlaç & Klinik Araştırma",
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
+   "posted": "2026-11-02",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "fit": false,
    "tags": [
@@ -3228,21 +3568,27 @@
      "k": "ok"
     },
     {
-     "t": "Rol alanı uymuyor",
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": null,
+   "years": 10,
    "req": [
-    "At ICON Strategic Solutions, we’re growing our Statistical Programming teams, with remote opportunities available across various locations throughout EMEA for programmers with a range of experience and technical backgrou",
-    "With opportunities across a variety of clients, we’ll work with you to identify the role that best matches your experience, expertise and career goals",
-    "Your responsibilities will vary depending on your experience and the client program you join, and may include:",
-    "Taking greater ownership of studies and programming activities as your experience progresses, with opportunities to provide technical leadership and support other programmers",
-    "We’re interested in hearing from Statistical Programmers with various levels of experience and technical backgrounds"
+    "Degree in Engineering, Business Administration, Information Technology, or related field",
+    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
+    "Proficiency in both spoken & written English language is required"
    ],
    "role": "Diğer",
-   "cv": 25,
-   "eng": false
+   "cv": 26,
+   "eng": true
   },
   {
    "id": "wd:iqvia:R1574655",
@@ -3283,44 +3629,6 @@
    "role": "Diğer",
    "cv": 25,
    "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
-   "posted": "2026-11-02",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Degree in Engineering, Business Administration, Information Technology, or related field",
-    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
-    "Proficiency in both spoken & written English language is required"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": true
   },
   {
    "id": "wd:pg:R000160885",
@@ -9085,34 +9393,6 @@
    "eng": false
   },
   {
-   "id": "sr:BoschGroup:744000118376502",
-   "company": "Bosch",
-   "title": "Smart Start Production Engineer",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-04-02",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000118376502",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Very good command of English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:hp:3164246",
    "company": "HP",
    "title": "HR Global Services Specialist for Türkiye and Greece",
@@ -10089,50 +10369,6 @@
    "eng": false
   },
   {
-   "id": "wd:mastercard:R-292672",
-   "company": "Mastercard",
-   "title": "Manager, Product Management",
-   "location": "Besiktas, Istanbul Turkey (Türkiye)",
-   "posted": "2026-12-03",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Product-Management_R-292672",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Russian şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Bachelor's degree in Business, Information Technology, Engineering, Computer Science, or a related field",
-    "4+ years of experience in project management, implementation management, business analysis, or a similar client-facing role",
-    "Experience managing technical projects involving APIs, system integrations, or payment-related solutions",
-    "Professional proficiency in English (written and spoken)",
-    "Experience within payments, banking, fintech, card products, loyalty, digital platforms, or related industries"
-   ],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": true
-  },
-  {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050156EXTERNALENGLOBAL",
    "company": "GE HealthCare",
    "title": "Global Customs Classification Specialist",
@@ -10232,40 +10468,6 @@
    ],
    "role": "İhale & Teklif",
    "cv": 31,
-   "eng": false
-  },
-  {
-   "id": "wd:mastercard:R-288602",
-   "company": "Mastercard",
-   "title": "Director, SME",
-   "location": "Besiktas, Istanbul Turkey (Türkiye)",
-   "posted": "2026-12-01",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--SME_R-288602",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Deep knowledge of cards products and services, including small business card and solutions offerings, with experience in market research, client advisory, ecosystem engagement, promotion or regional coordination",
-    "Progressive business experience with a strong track record in the payments industry and a solid understanding of commercial and consumer payments",
-    "Experience in consulting, client advisory or advisory-led client management, with a strong track record of working directly with customers in on-site environments to understand business needs, develop strategic recommend"
-   ],
-   "role": "Diğer",
-   "cv": 13,
    "eng": false
   },
   {
