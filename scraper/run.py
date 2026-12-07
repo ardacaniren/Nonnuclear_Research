@@ -649,19 +649,39 @@ def role_category(title: str) -> str:
     return "Diğer"
 
 
-def cv_match(title: str, desc: str, fit: bool, years: int | None) -> int:
+CV_ROLE = [  # başlık -> rol uyumu (en fazla 45): CV'deki işe ne kadar yakın
+    (45, r"field service|service engineer|technical service|service specialist|servis mühendis|teknik servis|biomedical|biyomedikal|"
+         r"technical support (engineer|specialist)|support engineer|application(s)? (specialist|engineer)|clinical (specialist|application)|"
+         r"product specialist|ürün uzman|uygulama uzman|installation|customer (support|service) engineer|technical specialist|teknik uzman"),
+    (42, r"tender|\bbid\b|ihale|quotation|teklif|contract(s)? specialist|proposal"),
+    (35, r"customer success|technical sales|sales engineer|pre-?sales|solution(s)? (engineer|consultant|specialist)|key account|satış mühendis"),
+    (30, r"customer service|customer care|order management|service (coordinator|operations|planner|admin)|müşteri hizmet"),
+    (25, r"quality|regulatory|ruhsat|registration|compliance specialist|kalite"),
+    (20, r"project|proje|operations|operasyon|supply|planner|planning|logistics|lojistik|coordinator|koordinatör|sales|satış"),
+    (12, r"engineer|mühendis|specialist|uzman|analyst|analist"),
+]
+CV_DOMAIN = {"Medikal Cihaz": 20, "İlaç & Klinik Araştırma": 10, "Teknoloji & IT": 6, "Enerji & Endüstri": 6}
+
+
+def cv_match(title: str, desc: str, fit: bool, years: int | None, eng_ok: bool = False,
+             sector: str = "", warns: int = 0) -> int:
+    """0-100 CV uyumu: rol (45) + alan (25) + şartlar (30) - uyarılar."""
     t, d = title.lower(), desc.lower()
-    score = 0
-    for pat, w in CV_KEYS.items():
-        if re.search(pat, t):
-            score += 6 * w
-        elif re.search(pat, d):
-            score += 2 * w
-    score = min(score, 90)
-    if years is not None and years <= 3:
-        score += 10
+    role = next((pts for pts, pat in CV_ROLE if re.search(pat, t)), 5)
+    domain = CV_DOMAIN.get(sector, 3)
+    if re.search(r"medical device|medtech|tıbbi cihaz|medikal|hospital|hastane|clinical|klinik|healthcare", d + " " + t):
+        domain += 5
+    req = 0
+    if eng_ok or re.search(r"engineering|mühendislik", d):
+        req += 10
+    if re.search(r"electric|electronic|elektrik|elektronik|biomedical|biyomedikal", d):
+        req += 5
+    req += 10 if (years is not None and years <= 3) else (5 if years is None else 0)
+    if re.search(r"english|ingilizce", d):
+        req += 5
+    score = role + min(domain, 25) + min(req, 30) - 4 * warns
     if not fit:
-        score = min(score, 45)
+        score = min(score, 40)
     return max(0, min(100, score))
 
 
@@ -761,7 +781,7 @@ def evaluate(job: dict, rules: dict) -> dict:
     req = [s for s in sentences(desc)
            if re.search(r"experience|years|degree|bachelor|english|travel|deneyim|tecrübe|lisans|mezun|ingilizce|seyahat", s, re.I)]
     return {"fit": not fail, "tags": tags, "years": yrs, "req": [r[:220] for r in req[:5]],
-            "role": role_category(title), "cv": min(100, cv_match(title, desc, not fail, yrs) + (15 if eng_ok and not fail else 0)),
+            "role": role_category(title), "cv": cv_match(title, desc, not fail, yrs, eng_ok, job.get("sector", ""), sum(1 for x in tags if x["k"] == "warn")),
             "eng": eng_ok}
 
 
@@ -838,6 +858,7 @@ def main() -> int:
         if j["id"] in seen:
             continue
         seen.add(j["id"])
+        j["sector"] = j.get("sector") or sector_of.get(j["company"], "Diğer")
         ev = evaluate(j, rules)
         old = prev.get(j["id"], {})
         out.append({

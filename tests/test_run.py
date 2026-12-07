@@ -133,3 +133,11 @@ def test_masters_and_far_travel():
     d2 = "Bachelor's degree in Engineering required; Master's degree is a plus. 2 years of experience."
     ev2 = run.evaluate({"title": "Service Engineer", "location": "Istanbul, Türkiye", "description": d2, "company": "X"}, rules)
     assert "Yüksek lisans şartı" not in {t["t"] for t in ev2["tags"]}
+
+
+def test_cv_score_ranks_core_roles_high():
+    rules = json.loads((run.CONFIG / "filters.json").read_text(encoding="utf-8"))
+    d = "Bachelor's degree in Electrical or Biomedical Engineering. 1-3 years of experience in medical devices. Fluent English."
+    ps = run.evaluate({"title": "Product Specialist", "location": "Istanbul", "description": d, "company": "X", "sector": "Medikal Cihaz"}, rules)
+    po = run.evaluate({"title": "Local Product Owner", "location": "Istanbul", "description": "Degree in Business. English.", "company": "X", "sector": "Teknoloji & IT"}, rules)
+    assert ps["cv"] >= 80 and po["cv"] < 50

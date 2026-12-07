@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - "config/**"            # kaynak/filtre değişince hemen çalış
+      - "scraper/**"           # tarayici/puanlama degisince de calis
 
 permissions:
   contents: write
