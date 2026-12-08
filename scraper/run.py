@@ -12,6 +12,7 @@ from __future__ import annotations
 import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 import threading
@@ -123,7 +124,7 @@ def classify(name: str, url: str) -> dict:
             return {"name": name or key, "url": key, "kind": kind, "key": key}
     for host, kind in (("kariyer.garantibbva.com.tr", "garanti"), ("kockariyerim.com", "koc"),
                        ("ik.isbank.com.tr", "isbank"), ("group.bnpparibas", "bnpp"),
-                       ("amazon.jobs", "amazon")):
+                       ("amazon.jobs", "amazon"), ("jooble.org", "jooble")):
         if host in low:
             return {"name": name or host, "url": url, "kind": kind}
     if url.lower().startswith("phenom:"):
@@ -581,13 +582,44 @@ def fetch_amazon(http: Http, src: dict) -> list[dict]:
     return jobs
 
 
+JOOBLE_QUERIES = ["service engineer", "field service engineer", "application specialist", "product specialist",
+                  "clinical specialist", "technical support engineer", "technical specialist", "biomedical engineer",
+                  "medical device", "tender specialist", "customer success", "teknik servis mühendisi",
+                  "biyomedikal mühendisi", "uygulama uzmanı", "ürün uzmanı", "ihale uzmanı", "teknik destek mühendisi"]
+
+
+def fetch_jooble(http: Http, src: dict) -> list[dict]:
+    """jooble.org resmi API'si: Kariyer.net, LinkedIn, Indeed vb. birçok siteden toplanmış ilanlar.
+    Ücretsiz anahtar gerekir (JOOBLE_KEY ortam değişkeni / GitHub secret)."""
+    key = os.environ.get("JOOBLE_KEY", "").strip()
+    if not key:
+        raise RuntimeError("JOOBLE_KEY tanımlı değil (README'deki adımlarla ücretsiz anahtar eklenebilir)")
+    seen, jobs = set(), []
+    for q in JOOBLE_QUERIES:
+        for page in (1, 2):
+            data = http.post_json(f"https://jooble.org/api/{key}", {"keywords": q, "location": "İstanbul", "page": str(page)})
+            items = data.get("jobs") or []
+            for j in items:
+                jid = str(j.get("id") or j.get("link"))
+                if jid in seen:
+                    continue
+                seen.add(jid)
+                company = (j.get("company") or "").strip() or "?"
+                jobs.append({"id": f"jooble:{jid}", "company": src["name"], "title": f"{j.get('title', '').strip()} ({company})",
+                             "location": (j.get("location") or "İstanbul") + ", Türkiye", "posted": (j.get("updated") or "")[:10],
+                             "url": j.get("link", ""), "description": strip_html(j.get("snippet") or "")})
+            if len(items) < 20:
+                break
+    return jobs
+
+
 TR_IST = re.compile(r"istanbul|İstanbul|i̇stanbul|ISTANBUL", re.I)
 TR_CITY = re.compile(r"\b(İstanbul|Ankara|İzmir|Bursa|Kocaeli|Antalya|Adana|Konya|Gaziantep|Kayseri)\b")
 
 
 FETCHERS = {"workday": fetch_workday, "successfactors": fetch_successfactors, "phenom": fetch_phenom,
             "smartrecruiters": fetch_smartrecruiters, "lever": fetch_lever, "greenhouse": fetch_greenhouse,
-            "garanti": fetch_garanti, "koc": fetch_koc, "isbank": fetch_isbank, "bnpp": fetch_bnpp, "amazon": fetch_amazon}
+            "garanti": fetch_garanti, "koc": fetch_koc, "isbank": fetch_isbank, "bnpp": fetch_bnpp, "amazon": fetch_amazon, "jooble": fetch_jooble}
 
 
 # ----------------------------------------------------------------------------- "bana uygun" değerlendirmesi

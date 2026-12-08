@@ -8,3 +8,10 @@
 - `index.html`, `app.js`, `style.css` — site (GitHub Pages)
 
 Elle çalıştırma: Actions → "İlanları güncelle" → Run workflow.
+
+## Jooble (Kariyer.net, LinkedIn, Indeed ilanlarını toplu getiren resmi API)
+
+1. https://jooble.org/api/about adresinden formu doldurup ücretsiz API anahtarı iste (e-postana gelir).
+2. GitHub'da repo → Settings → Secrets and variables → Actions → **New repository secret**.
+   Name: `JOOBLE_KEY`, Secret: e-postadaki anahtar.
+3. Bir sonraki taramada "Jooble" kaynağı çalışmaya başlar.

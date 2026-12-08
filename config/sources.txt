@@ -28,6 +28,8 @@ GE HealthCare | phenom:https://careers.gehealthcare.com/global/en
 Siemens Healthineers | phenom:https://careers.siemens-healthineers.com/global/en
 Smith+Nephew | https://smithnephew.wd5.myworkdayjobs.com/External
 Zimmer Biomet | phenom:https://careers.zimmerbiomet.com/us/en
+ZEISS | https://zeissgroup.wd3.myworkdayjobs.com/External
+Terumo | https://careers.terumo-europe.com/search/
 # (link bulunamadı) Olympus | https://olympus.wd3.myworkdayjobs.com/Olympus
 # (link bulunamadı) Hologic | https://hologic.wd1.myworkdayjobs.com/External
 # (link bulunamadı) Coloplast | https://coloplast.wd3.myworkdayjobs.com/Coloplast
@@ -119,6 +121,8 @@ Cisco | https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
 # (link bulunamadı) Kyocera | https://kyocera.wd3.myworkdayjobs.com/External
 
 ## Enerji & Endüstri
+Boeing | https://boeing.wd1.myworkdayjobs.com/external_careers
+Solenis | https://solenis.wd1.myworkdayjobs.com/Solenis
 3M | https://3m.wd1.myworkdayjobs.com/Search
 Shell | https://shell.wd3.myworkdayjobs.com/ShellCareers
 GE Vernova | https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
@@ -197,6 +201,7 @@ S&P Global | https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
 Payoneer | gh:payoneer
 # (link bulunamadı) Wise | https://wise.wd3.myworkdayjobs.com/External
 Garanti BBVA (ve grup şirketleri) | https://kariyer.garantibbva.com.tr
+Global Payments | https://tsys.wd1.myworkdayjobs.com/TSYS
 İş Bankası | https://ik.isbank.com.tr/is-ilanlari-listesi
 PwC | https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
 
@@ -215,3 +220,6 @@ Dream Games | gh:dreamgames
 # (link yanlış) Insider | lever:useinsider
 # (link yanlış) Getir | lever:getir
 # (link yanlış) Papara | lever:papara
+
+## Diğer (toplayıcı)
+Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu) | https://jooble.org
