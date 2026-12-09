@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-08T12:55:49+00:00",
+ "updated": "2026-12-09T06:08:22+00:00",
  "jobs": [
+  {
+   "id": "wd:medtronic:R83308",
+   "company": "Medtronic",
+   "title": "Customer Activation & Growth Leader EurAsia",
+   "location": "Warsaw, Mazowieckie, Poland, Singapore, Singapore, Singapore, Istanbul, Istanbul, Türkiye, Prague, Hlavni Mesto Praha, Czech Republic, Bangkok, Bangkok, Thailand, Dubai, Dubai, United Arab Emirates, Mumbai, Maharashtra, India, Riyadh, Riyadh, Saudi Arabia",
+   "posted": "2026-12-08",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Warsaw-Mazowieckie-Poland/Customer-Activation---Growth-Leader-EurAsia_R83308-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-09T06:08:22+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Required Knowledge and Experience:",
+    "Bachelor's degree with a minimum of 10 years of relevant experience, including 7+ years of managerial experience",
+    "or an advanced degree with a minimum of 8 years of relevant experience, including 7+ years of managerial experience",
+    "Strong experience in Customer Marketing, Growth Marketing, Commercial Marketing or Commercial Excellence, ideally in MedTech, healthcare or B2B",
+    "Proven people leadership experience, including building and managing high performing teams, developing talent, coaching and driving performance"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:syneoshealth:25115458",
+   "company": "Syneos Health",
+   "title": "Site Care Partner / Senior CRA II - Single Sponsor - Based in Istanbul or Ankara",
+   "location": "TUR-Istanbul, TUR-Remote (Türkiye)",
+   "posted": "2026-12-08",
+   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Care-Partner---Senior-CRA-II---Single-Sponsor---Based-in-Istanbul-or-Ankara_25115458",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-09T06:08:22+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Our Clinical Solutions team members act with a drug development mindset, applying their years of experience and deep expertise to truly understand customer needs and represent those in the solutions we shape",
+    "Bachelor's degree in a related field or equivalent experience",
+    "Minimum of 3-4 years of experience in clinical research monitoring",
+    "Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000+ Trial patients",
+    "Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:equinix:JR-163293",
+   "company": "Equinix",
+   "title": "Data Center Critical Facilities III",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-12-08",
+   "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Istanbul/Data-Center-Critical-Facilities-III_JR-163293",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-09T06:08:22+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Typical Degree & Years of Experience",
+    "Typically requires a high school diploma and proven years of experience"
+   ],
+   "role": "IT & Altyapı",
+   "cv": 16,
+   "eng": false
+  },
   {
    "id": "amazon:10622985",
    "company": "Amazon / AWS",
@@ -2739,6 +2840,34 @@
    "eng": false
   },
   {
+   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
+   "company": "GE HealthCare",
+   "title": "Global Customs Classification Specialist",
+   "location": "Budapest, Budapest, Hungary",
+   "posted": "2026-12-04",
+   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor’s degree in International Business, Supply Chain, Logistics, or a related field and advanced experience in customs classification",
+    "or extensive professional experience in customs classification",
+    "Experience researching HTS, classification requirements and interpreting technical product specifications and regulatory texts",
+    "Experience maintaining classification data and supporting documentation in trade compliance or enterprise systems",
+    "Experience with customs classification requirements across multiple jurisdictions, such as the U"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "garanti:0000007611",
    "company": "Garanti BBVA (ve grup şirketleri)",
    "title": "Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi (Garanti BBVA Leasing)",
@@ -2772,34 +2901,6 @@
    ],
    "role": "Diğer",
    "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
-   "company": "GE HealthCare",
-   "title": "Global Customs Classification Specialist",
-   "location": "Budapest, Budapest, Hungary",
-   "posted": "2026-12-04",
-   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Bachelor’s degree in International Business, Supply Chain, Logistics, or a related field and advanced experience in customs classification",
-    "or extensive professional experience in customs classification",
-    "Experience researching HTS, classification requirements and interpreting technical product specifications and regulatory texts",
-    "Experience maintaining classification data and supporting documentation in trade compliance or enterprise systems",
-    "Experience with customs classification requirements across multiple jurisdictions, such as the U"
-   ],
-   "role": "Diğer",
-   "cv": 40,
    "eng": false
   },
   {
@@ -3997,46 +4098,6 @@
    ],
    "role": "Kalite & Regülasyon",
    "cv": 48,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR164175",
-   "company": "ICON",
-   "title": "Clinical Trial Manager",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-11-11",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Trial-Manager_JR164175",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "%25 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "You will have solid clinical trial management experience, with the ability to manage competing priorities and develop your team",
-    "Required qualifications and experience:",
-    "University degree in medicine, science, or equivalent combination of education & experience",
-    "Prior monitoring experience is preferred",
-    "Willingness to travel as required (approximately 25%)"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 21,
    "eng": false
   },
   {
@@ -10233,82 +10294,6 @@
    "eng": true
   },
   {
-   "id": "wd:gsk:452058",
-   "company": "GSK",
-   "title": "Selling & Marketing Excellence Manager",
-   "location": "Istanbul River Plaza (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Istanbul-River-Plaza/Selling---Marketing-Excellence-Manager_452058",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-03T14:02:29+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "We are looking for a curious, collaborative professional who combines pharmaceutical industry experience with strong coaching skills, commercial insight and a passion for digital learning",
-    "- Leverage digital learning platforms, AI-enabled solutions and emerging technologies to create engaging, scalable and impactful learning experiences",
-    "- Bachelor’s degree in Business, Marketing, Life Sciences, or related field",
-    "- Minimum 3 years of experience in the pharmaceutical industry in Sales Training, Marketing, Commercial Excellence or a closely related commercial capability role",
-    "- Fluent written and spoken English and Turkish, with the ability to communicate and collaborate confidently in an international environment"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "wd:sanofi:R2879981",
-   "company": "Sanofi",
-   "title": "Head of Legal Türkiye & Rare Diseases Legal Business Partner Eurasia",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Istanbul/Head-of-Legal-Trkiye---Rare-Diseases-Legal-Business-Partner-Eurasia_R2879981-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-03T14:02:29+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Head",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Skills, Experience & Knowledge requirements:",
-    "Law degree from an accredited university in Turkey",
-    "Significant experience in a similar senior legal position, preferably in the pharmaceutical or healthcare industry or in a multinational corporate environment",
-    "Experience working in both local and multi-country legal environments",
-    "Languages: Excellent written, oral, and presentation skills in English and Turkish"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "wd:stryker:R575479",
    "company": "Stryker",
    "title": "Lead Specialist, Logistics Operations",
@@ -12295,46 +12280,6 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 70,
-   "eng": false
-  },
-  {
-   "id": "sf:https://careers.getinge.com:/job/Istanbul-Territory-Manager/1434826633/",
-   "company": "Getinge",
-   "title": "Territory Manager",
-   "location": "Istanbul, TR",
-   "posted": "Dec 4, 2026",
-   "url": "https://careers.getinge.com/job/Istanbul-Territory-Manager/1434826633/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T11:47:11+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Bachelor’s degree preferred, or an equivalent combination of education and experience",
-    "Minimum 3 years of sales and/or marketing experience in Medtech, preferably in capital equipment sales",
-    "Experience in domestic sales and distributor/dealer management is a strong advantage",
-    "Advanced proficiency in English is required",
-    "Valid B-class driving license and willingness to travel frequently within assigned territories"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
    "eng": false
   },
   {
