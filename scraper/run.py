@@ -588,6 +588,20 @@ JOOBLE_QUERIES = ["service engineer", "field service engineer", "application spe
                   "biyomedikal mühendisi", "uygulama uzmanı", "ürün uzmanı", "ihale uzmanı", "teknik destek mühendisi"]
 
 
+# Kendi sitesi okunamayan (Kariyer.net / LinkedIn'de ilan veren) firmalar: Jooble'da firma adıyla aranır,
+# sadece o firmanın ilanları alınır. (arama kelimesi, firma adında geçmesi gereken parça)
+JOOBLE_COMPANIES = [
+    ("Bıçakcılar", "bıçakcılar"), ("KoçMedical", "koç"), ("Tıpsan", "tıpsan"), ("Hipokrat", "hipokrat"),
+    ("Ortopro", "ortopro"), ("Monrol", "monrol"), ("Boz Tıbbi Malzeme", "boz"), ("Teknomar", "teknomar"),
+    ("İncekaralar", "incekaralar"), ("Genomed", "genomed"), ("Medsantek", "medsantek"), ("Kardiosis", "kardiosis"),
+    ("Aselsan Sağlık", "aselsan"), ("Dräger", "dr"), ("Draeger", "draeger"), ("B. Braun", "braun"),
+    ("Canon Medical", "canon"), ("Sysmex", "sysmex"), ("Werfen", "werfen"), ("Fresenius", "fresenius"),
+    ("Olympus", "olympus"), ("Hologic", "hologic"), ("Bio-Rad", "bio-rad"), ("QIAGEN", "qiagen"),
+    ("Cochlear", "cochlear"), ("MED-EL", "med-el"), ("Nihon Kohden", "nihon"), ("Fujifilm", "fujifilm"),
+    ("Varian", "varian"), ("Roche Diagnostik", "roche"),
+]
+
+
 def fetch_jooble(http: Http, src: dict) -> list[dict]:
     """jooble.org resmi API'si: Kariyer.net, LinkedIn, Indeed vb. birçok siteden toplanmış ilanlar.
     Ücretsiz anahtar gerekir (JOOBLE_KEY ortam değişkeni / GitHub secret)."""
@@ -595,7 +609,8 @@ def fetch_jooble(http: Http, src: dict) -> list[dict]:
     if not key:
         raise RuntimeError("JOOBLE_KEY tanımlı değil (README'deki adımlarla ücretsiz anahtar eklenebilir)")
     seen, jobs = set(), []
-    for q in JOOBLE_QUERIES:
+    queries = [(q, None) for q in JOOBLE_QUERIES] + list(JOOBLE_COMPANIES)
+    for q, must in queries:
         for page in (1, 2):
             data = http.post_json(f"https://jooble.org/api/{key}", {"keywords": q, "location": "İstanbul", "page": str(page)})
             items = data.get("jobs") or []
@@ -605,6 +620,8 @@ def fetch_jooble(http: Http, src: dict) -> list[dict]:
                     continue
                 seen.add(jid)
                 company = (j.get("company") or "").strip() or "?"
+                if must and must not in company.lower().replace("ı", "i").replace("İ", "i") and must not in company.lower():
+                    continue
                 jobs.append({"id": f"jooble:{jid}", "company": src["name"], "title": f"{j.get('title', '').strip()} ({company})",
                              "location": (j.get("location") or "İstanbul") + ", Türkiye", "posted": (j.get("updated") or "")[:10],
                              "url": j.get("link", ""), "description": strip_html(j.get("snippet") or "")})

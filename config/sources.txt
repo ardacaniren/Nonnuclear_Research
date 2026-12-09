@@ -29,13 +29,16 @@ Siemens Healthineers | phenom:https://careers.siemens-healthineers.com/global/en
 Smith+Nephew | https://smithnephew.wd5.myworkdayjobs.com/External
 Zimmer Biomet | phenom:https://careers.zimmerbiomet.com/us/en
 ZEISS | https://zeissgroup.wd3.myworkdayjobs.com/External
+STERIS | phenom:https://careers.steris.com/us/en
+Straumann Group | phenom:https://careers.straumann.com/global/en
+Sonova (Phonak, Advanced Bionics) | https://jobs.sonova.com/search/
+KARL STORZ | https://career.karlstorz.com/search/
+Dentsply Sirona | https://careers.dentsplysirona.com/search/
 Terumo | https://careers.terumo-europe.com/search/
 # (link bulunamadı) Olympus | https://olympus.wd3.myworkdayjobs.com/Olympus
 # (link bulunamadı) Hologic | https://hologic.wd1.myworkdayjobs.com/External
 # (link bulunamadı) Coloplast | https://coloplast.wd3.myworkdayjobs.com/Coloplast
 ResMed | https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers
-# (link bulunamadı) Sonova | https://sonova.wd3.myworkdayjobs.com/Sonova_Careers
-# (link bulunamadı) Dentsply Sirona | https://dentsplysirona.wd1.myworkdayjobs.com/DS_Careers
 Becton Dickinson (BD) | https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA
 Boston Scientific | https://jobs.bostonscientific.com/search/
 Cardinal Health | https://cardinalhealth.wd1.myworkdayjobs.com/EXT
@@ -48,7 +51,6 @@ Illumina | https://illumina.wd1.myworkdayjobs.com/illumina-careers
 Elekta | https://elekta.wd3.myworkdayjobs.com/Elekta
 # (link bulunamadı) Teleflex | https://teleflex.wd5.myworkdayjobs.com/Teleflex
 Convatec | https://convatec.wd3.myworkdayjobs.com/Convatec
-# (link bulunamadı) STERIS | https://steris.wd1.myworkdayjobs.com/STERIS
 # (link bulunamadı) Haemonetics | https://haemonetics.wd5.myworkdayjobs.com/Haemonetics
 Integra LifeSciences | https://integralife.wd1.myworkdayjobs.com/External
 # (link bulunamadı) Bausch + Lomb | https://bauschhealth.wd5.myworkdayjobs.com/BauschLomb
@@ -57,6 +59,7 @@ Integra LifeSciences | https://integralife.wd1.myworkdayjobs.com/External
 # (link bulunamadı) Sysmex | https://sysmex.wd3.myworkdayjobs.com/External
 
 ## İlaç & Klinik Araştırma
+Merck KGaA (EMD) | phenom:https://careers.emdgroup.com/us/en
 Roche | https://roche.wd3.myworkdayjobs.com/roche-ext
 Thermo Fisher | https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers
 Novartis | https://novartis.wd3.myworkdayjobs.com/Novartis_Careers
