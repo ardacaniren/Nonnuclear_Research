@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T06:08:22+00:00",
+ "updated": "2026-12-09T11:55:47+00:00",
  "sources": [
   {
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -16,9 +16,9 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -26,7 +26,7 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -36,7 +36,7 @@
    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -46,29 +46,29 @@
    "url": "https://careers.getinge.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 2,
    "error": "",
-   "debug": "http 200, 82486 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
+   "debug": "http 200, 82482 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
   },
   {
    "name": "Mindray",
    "url": "https://mindray.jobs.hr.cloud.sap",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 28326 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
+   "debug": "http 200, 28327 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
   },
   {
    "name": "Johnson & Johnson",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 4,
    "error": ""
@@ -78,7 +78,7 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 4,
    "error": ""
@@ -88,7 +88,7 @@
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -98,7 +98,7 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -108,7 +108,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 8,
    "error": ""
@@ -118,7 +118,7 @@
    "url": "https://careers.gehealthcare.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 5,
    "error": "",
@@ -129,7 +129,7 @@
    "url": "https://careers.siemens-healthineers.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 4,
    "error": "",
@@ -140,7 +140,7 @@
    "url": "https://smithnephew.wd5.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -150,7 +150,7 @@
    "url": "https://careers.zimmerbiomet.com/us/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": "",
@@ -161,28 +161,83 @@
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 3,
    "error": ""
+  },
+  {
+   "name": "STERIS",
+   "url": "https://careers.steris.com/us/en",
+   "kind": "phenom",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-09T11:55:47+00:00",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "debug": "ülke=['Türkiye', 'Turkey'], csrf=var, toplam=0"
+  },
+  {
+   "name": "Straumann Group",
+   "url": "https://careers.straumann.com/global/en",
+   "kind": "phenom",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-09T11:55:47+00:00",
+   "ok": true,
+   "count": 6,
+   "error": "",
+   "debug": "ülke=['Turkey'], csrf=var, toplam=6"
+  },
+  {
+   "name": "Sonova (Phonak, Advanced Bionics)",
+   "url": "https://jobs.sonova.com",
+   "kind": "successfactors",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-09T11:55:47+00:00",
+   "ok": true,
+   "count": 13,
+   "error": "",
+   "debug": "http 200, 43253 bayt, satır=3, başlık=Istanbul - Sonova AG Jobs"
+  },
+  {
+   "name": "KARL STORZ",
+   "url": "https://career.karlstorz.com",
+   "kind": "successfactors",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-09T11:55:47+00:00",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "debug": "http 200, 84200 bayt, satır=0, başlık=Istanbul - KARL STORZ Jobs"
+  },
+  {
+   "name": "Dentsply Sirona",
+   "url": "https://careers.dentsplysirona.com",
+   "kind": "successfactors",
+   "sector": "Medikal Cihaz",
+   "checked": "2026-12-09T11:55:47+00:00",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "debug": "http 200, 92588 bayt, satır=0, başlık=Istanbul - Dentsply Sirona, Inc Jobs"
   },
   {
    "name": "Terumo",
    "url": "https://careers.terumo-europe.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 77883 bayt, satır=0, başlık=Istanbul - terumoeuro Jobs"
+   "debug": "http 200, 77882 bayt, satır=0, başlık=Istanbul - terumoeuro Jobs"
   },
   {
    "name": "ResMed",
    "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -192,7 +247,7 @@
    "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -202,18 +257,18 @@
    "url": "https://jobs.bostonscientific.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": "",
-   "debug": "http 200, 62714 bayt, satır=3, başlık=Istanbul - Boston Scientific Jobs"
+   "debug": "http 200, 62715 bayt, satır=3, başlık=Istanbul - Boston Scientific Jobs"
   },
   {
    "name": "Cardinal Health",
    "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -223,7 +278,7 @@
    "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -233,7 +288,7 @@
    "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -243,7 +298,7 @@
    "url": "https://elekta.wd3.myworkdayjobs.com/Elekta_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": "",
@@ -254,7 +309,7 @@
    "url": "https://convatec.wd1.myworkdayjobs.com/Convatec",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -265,18 +320,29 @@
    "url": "https://integralife.wd1.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": "",
    "debug": "Adres otomatik düzeltildi: https://integralife.wd1.myworkdayjobs.com/Careers"
   },
   {
+   "name": "Merck KGaA (EMD)",
+   "url": "https://careers.emdgroup.com/us/en",
+   "kind": "phenom",
+   "sector": "İlaç & Klinik Araştırma",
+   "checked": "2026-12-09T11:55:47+00:00",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "debug": "ülke=['Türkiye'], csrf=var, toplam=1"
+  },
+  {
    "name": "Roche",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -286,7 +352,7 @@
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -296,7 +362,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 17,
    "error": ""
@@ -306,7 +372,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 10,
    "error": ""
@@ -316,7 +382,7 @@
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -326,7 +392,7 @@
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -336,7 +402,7 @@
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -346,7 +412,7 @@
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -356,7 +422,7 @@
    "url": "https://amgen.wd1.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -366,7 +432,7 @@
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -376,9 +442,9 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 23,
+   "count": 22,
    "error": ""
   },
   {
@@ -386,7 +452,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 7,
    "error": ""
@@ -396,7 +462,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 6,
    "error": ""
@@ -406,7 +472,7 @@
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -416,7 +482,7 @@
    "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -426,9 +492,9 @@
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
@@ -436,7 +502,7 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -446,7 +512,7 @@
    "url": "https://intel.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -456,7 +522,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 19,
    "error": ""
@@ -466,7 +532,7 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -476,7 +542,7 @@
    "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -486,7 +552,7 @@
    "url": "https://redhat.wd5.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -496,7 +562,7 @@
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -506,7 +572,7 @@
    "url": "https://equinix.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -516,9 +582,9 @@
    "url": "BoschGroup",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 35,
+   "count": 36,
    "error": ""
   },
   {
@@ -526,7 +592,7 @@
    "url": "ServiceNow",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -536,18 +602,18 @@
    "url": "https://jobs.sap.com",
    "kind": "successfactors",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 449192 bayt, satır=0, başlık=Jobs | SAP Careers"
+   "debug": "http 200, 450149 bayt, satır=0, başlık=Jobs | SAP Careers"
   },
   {
    "name": "Workday",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -557,7 +623,7 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -567,7 +633,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 13,
    "error": ""
@@ -577,7 +643,7 @@
    "url": "Siemens",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -587,7 +653,7 @@
    "url": "Turkcell",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -597,7 +663,7 @@
    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -607,7 +673,7 @@
    "url": "https://www.amazon.jobs",
    "kind": "amazon",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 22,
    "error": ""
@@ -617,7 +683,7 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -627,7 +693,7 @@
    "url": "https://boeing.wd1.myworkdayjobs.com/external_careers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -637,7 +703,7 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 5,
    "error": ""
@@ -647,7 +713,7 @@
    "url": "https://3m.wd1.myworkdayjobs.com/Search",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -657,7 +723,7 @@
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -667,7 +733,7 @@
    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -677,7 +743,7 @@
    "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -687,7 +753,7 @@
    "url": "https://jci.wd5.myworkdayjobs.com/JCI",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -697,9 +763,9 @@
    "url": "https://carrier.wd5.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": ""
   },
   {
@@ -707,7 +773,7 @@
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -717,7 +783,7 @@
    "url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -727,7 +793,7 @@
    "url": "https://www.kockariyerim.com",
    "kind": "koc",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 21,
    "error": ""
@@ -737,7 +803,7 @@
    "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -747,7 +813,7 @@
    "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -757,9 +823,9 @@
    "url": "https://mdlz.wd3.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -767,7 +833,7 @@
    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -777,7 +843,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 15,
    "error": ""
@@ -787,7 +853,7 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -797,7 +863,7 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -807,7 +873,7 @@
    "url": "Visa",
    "kind": "smartrecruiters",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -817,7 +883,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 31,
    "error": ""
@@ -827,7 +893,7 @@
    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -837,7 +903,7 @@
    "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -847,7 +913,7 @@
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -857,7 +923,7 @@
    "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -867,7 +933,7 @@
    "url": "Allianz",
    "kind": "smartrecruiters",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -877,7 +943,7 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 4,
    "error": ""
@@ -887,7 +953,7 @@
    "url": "payoneer",
    "kind": "greenhouse",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -897,7 +963,7 @@
    "url": "https://kariyer.garantibbva.com.tr",
    "kind": "garanti",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 13,
    "error": ""
@@ -907,7 +973,7 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 4,
    "error": ""
@@ -917,7 +983,7 @@
    "url": "https://ik.isbank.com.tr/is-ilanlari-listesi",
    "kind": "isbank",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -927,7 +993,7 @@
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -937,9 +1003,9 @@
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers",
    "kind": "workday",
    "sector": "Lojistik",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -947,7 +1013,7 @@
    "url": "https://chrobinson.wd5.myworkdayjobs.com/chrobinson",
    "kind": "workday",
    "sector": "Lojistik",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -958,7 +1024,7 @@
    "url": "dreamgames",
    "kind": "greenhouse",
    "sector": "Oyun & Dijital",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -968,7 +1034,7 @@
    "url": "https://jooble.org",
    "kind": "jooble",
    "sector": "Diğer (toplayıcı)",
-   "checked": "2026-12-09T06:08:22+00:00",
+   "checked": "2026-12-09T11:55:47+00:00",
    "ok": false,
    "count": 0,
    "error": "RuntimeError: JOOBLE_KEY tanımlı değil (README'deki adımlarla ücretsiz anahtar eklenebilir)",
