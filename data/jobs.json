@@ -1,6 +1,790 @@
 {
- "updated": "2026-12-09T11:55:47+00:00",
+ "updated": "2026-12-10T06:24:26+00:00",
  "jobs": [
+  {
+   "id": "amazon:10621816",
+   "company": "Amazon / AWS",
+   "title": "Transportation Specialist, Linehaul Operation, Middle Mile- Linehaul",
+   "location": "TR, Istanbul",
+   "posted": "December 10, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10621816/transportation-specialist-linehaul-operation-middle-mile-linehaul",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "- Speak, write, and read fluently in English",
+    "- Experience solving analytical problems, either in professional experience (data analysis) or education"
+   ],
+   "role": "Diğer",
+   "cv": 28,
+   "eng": false
+  },
+  {
+   "id": "amazon:10624427",
+   "company": "Amazon / AWS",
+   "title": "Sr Process Engineer, Business Performance Team (BPT)",
+   "location": "TR, Istanbul",
+   "posted": "December  9, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10624427/sr-process-engineer-business-performance-team-bpt",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "- Speak, write, and read fluently in English",
+    "- Experience solving analytical problems, either in professional experience (data analysis) or education",
+    "- Bachelor's degree",
+    "- Bachelor's degree or above in engineering, project management, operations, logistics, supply chain or related field",
+    "- 5+ years of relevant experience"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 33,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/GMO-China/1447144133/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "China",
+   "location": "GMO, China",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/GMO-China/1447144133/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Terrace-Customer-Care-Representative-Terrace%2C-BC-ON/1456577933/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Customer Care Representative-Terrace, BC",
+   "location": "Terrace, Canada",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Terrace-Customer-Care-Representative-Terrace%2C-BC-ON/1456577933/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "This role offers an hourly wage of $20–$23, based on experience",
+    "You have experience or would enjoy working on and reconciling accounts receivable",
+    "You are available to travel to other clinics as well"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/GMO-China/1447141233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "China",
+   "location": "GMO, China",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/GMO-China/1447141233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Warszawa-Senior-Manager-Commercial-PMO%2C-EMEA-LATAM/1455036633/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior Manager Commercial PMO, EMEA-LATAM",
+   "location": "Warszawa, Poland",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Warszawa-Senior-Manager-Commercial-PMO%2C-EMEA-LATAM/1455036633/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor’s degree in Business, Economics, Finance, Strategy or a related field",
+    "7+ years’ experience in PMO, portfolio/program management, transformation, commercial excellence, consulting or similar roles",
+    "Advanced PowerPoint and Excel skills and experience with tools such as Smartsheet, Microsoft Project, Planner, Jira or similar",
+    "Fluent English and confidence working with senior stakeholders in an international, matrix environment"
+   ],
+   "role": "Satış & Presales",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Kitchener-%28ON%29-Embedded-Software-Developer-DSP-Applications-%28Hybrid%29-ON/1456633233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Embedded Software Developer DSP Applications (Hybrid)",
+   "location": "Kitchener (ON), Canada",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-Embedded-Software-Developer-DSP-Applications-%28Hybrid%29-ON/1456633233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Software",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor's degree or equivalent education in a relevant engineering field",
+    "master's degree preferred",
+    "3+ years of professional and/or postgraduate academic experience in embedded software development for real-time signal processing",
+    "Practical experience with MATLAB and Simulink"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Washington-Regional-Director-Hearing-Care-Seattle%2C-Washington/1447165133/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Regional Director Hearing Care - Seattle, Washington",
+   "location": "Washington, United States",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Washington-Regional-Director-Hearing-Care-Seattle%2C-Washington/1447165133/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "The Regional Director will lead the team to provide an exceptional customer experience through the highest standards of care by following Pinnacle Audio Care",
+    "Experience in transition and integration of new clinics and employees through acquisition or greenfield",
+    "Bachelor's Degree or equivalent experience required",
+    "Willing to travel up to 50–60%"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Mississauga-Pro-&-Go-Technician-ON/1456636933/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Pro & Go Technician",
+   "location": "Mississauga, Canada",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Mississauga-Pro-&-Go-Technician-ON/1456636933/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Entry-level role with no prior experience required",
+    "experience in hearing aid ANSI testing is an asset"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Singapore-Senior-Industrial-Engineer/1446946833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior Industrial Engineer",
+   "location": "Singapore, Singapore",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Singapore-Senior-Industrial-Engineer/1446946833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Diploma/Bachelor's degree in Industrial, Mechanical, Manufacturing Engineering, or a related discipline",
+    "3-5 years of relevant industrial, manufacturing, or process engineering experience",
+    "Experience in electronics manufacturing will be beneficial",
+    "Hands-on ERP experience with direct responsibility for BOM creation and maintenance, manufacturing routings, work centers, and cycle-time data"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Staefa-Geb%C3%A4udetechniker-HLK-%28mwd%29/1447168233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Gebäudetechniker HLK (m/w/d)",
+   "location": "Staefa, Switzerland",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Staefa-Geb%C3%A4udetechniker-HLK-%28mwd%29/1447168233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "Deutsch şartı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Remote-Store-Compliance-Auditor/1447168833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Store Compliance Auditor",
+   "location": "Remote, United States",
+   "posted": "Dec 10, 2026",
+   "url": "https://jobs.sonova.com/job/Remote-Store-Compliance-Auditor/1447168833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "United States (Travel Required)",
+    "This position offers the opportunity to work closely with Finance, Operations, and Store Leadership teams to strengthen controls, enhance performance, and improve the customer experience across the organization",
+    "Bachelor's degree in Finance, Accounting, Economics, Business Administration, or a related field",
+    "2-5 years of experience in auditing, finance, accounting, compliance, retail operations, healthcare operations, or a related field",
+    "Experience with operational audits, internal controls, compliance programs, or multi-site business environments preferred"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:sanofi:R2879981",
+   "company": "Sanofi",
+   "title": "Head of Legal Türkiye & Rare Diseases Legal Business Partner Eurasia",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Istanbul/Head-of-Legal-Trkiye---Rare-Diseases-Legal-Business-Partner-Eurasia_R2879981-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Head",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Skills, Experience & Knowledge requirements:",
+    "Law degree from an accredited university in Turkey",
+    "Significant experience in a similar senior legal position, preferably in the pharmaceutical or healthcare industry or in a multinational corporate environment",
+    "Experience working in both local and multi-country legal environments",
+    "Languages: Excellent written, oral, and presentation skills in English and Turkish"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:pfizer:4969222",
+   "company": "Pfizer",
+   "title": "Senior Manager, Internal Medicine Real-World Evidence Scientist / Epidemiologist",
+   "location": "Poland - Warsaw, Mexico - Mexico City, Japan - Tokyo, Greece - Thessaloniki Pylaia, Greece-Thessaloniki Chortiatis, Denmark - Ballerup, Czech Republic - Prague, Croatia - Zagreb, Turkey - Istanbul, Greece - Athens - N. Psychiko, Costa Rica - San Jose, Brazil - São Paulo, Germany - Berlin, Peru - Lima, South Africa - Johannesburg, China - Shanghai - Shanghai, Romania - Bucharest, Argentina - Buenos Aires, Lithuania - Lithuania, Portugal - Lisbon, Slovakia - Bratislava, Korea, Republic of - Seoul, Serbia - Belgrade, Netherlands - Capelle Ad Ijssel, Australia - New South Wales - Sydney, Spain - Madrid",
+   "posted": "2026-12-09",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Internal-Medicine-Real-World-Evidence-Scientist---Epidemiologist_4969222",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 6,
+   "req": [
+    "Skill and experience identifying, designing and supporting or leading real-world evidence studies of disease epidemiology, treatment patterns, effectiveness, safety outcomes and evidence gaps as part of the global cross-",
+    "PhD in Epidemiology, Statistics/Biostatistics, Health Outcomes Research, Quantitative Methods, Public Health, Health Economics, or Other Biological Science fields with a substantial quantitative component and 2+ years of",
+    "or, MPH or another relevant Master’s degree and 6+ years of experience in the pharmaceutical, academic and/or medical environment, at least 1 of which were in the pharmaceutical industry",
+    "Experience using common AI tools, including generative technologies such as ChatGPT or Microsoft Copilot, to support problem solving and enhance productivity",
+    "Experience working with real-world data (RWD) including Electronic Medical Records (EMR), claims, and surveys"
+   ],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:pfizer:4969187",
+   "company": "Pfizer",
+   "title": "Senior Manager, I&I Real-World Evidence Scientist/Epidemiologist ",
+   "location": "Poland - Warsaw, Mexico - Mexico City, Japan - Tokyo, Greece - Thessaloniki Pylaia, Greece-Thessaloniki Chortiatis, Denmark - Ballerup, Czech Republic - Prague, Croatia - Zagreb, Turkey - Istanbul, Greece - Athens - N. Psychiko, Brazil - São Paulo, Costa Rica - San Jose, Germany - Berlin, Peru - Lima, China - Shanghai - Shanghai, South Africa - Johannesburg, Lithuania - Lithuania, Argentina - Buenos Aires, Romania - Bucharest, Colombia - Bogota, Slovakia - Bratislava, Portugal - Lisbon, Korea, Republic of - Seoul, Serbia - Belgrade, Netherlands - Capelle Ad Ijssel, Australia - New South Wales - Sydney, Spain - Madrid",
+   "posted": "2026-12-09",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--I-I-Real-World-Evidence-Scientist-Epidemiologist-_4969187",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 6,
+   "req": [
+    "Skill and experience identifying, designing and supporting or leading real-world evidence studies of disease epidemiology, treatment patterns, effectiveness, safety outcomes and evidence gaps as part of the global cross-",
+    "PhD in Epidemiology, Statistics/Biostatistics, Health Outcomes Research, Quantitative Methods, Public Health, Health Economics, or Other Biological Science fields with a substantial quantitative component and 2+ years of",
+    "or, MPH or another relevant Master’s degree and 6+ years of experience in the pharmaceutical, academic and/or medical environment, at least 1 of which were in the pharmaceutical industry",
+    "Experience using common AI tools, including generative technologies such as ChatGPT or Microsoft Copilot, to support problem solving and enhance productivity",
+    "Experience working with real-world data (RWD) including Electronic Medical Records (EMR), claims, and surveys"
+   ],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR166049",
+   "company": "ICON",
+   "title": "Contract Analyst 1",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Contract-Analyst-1_JR166049",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Bachelor's degree in Finance, Accounting, Business Administration, or related field",
+    "Experience in commercial contracting, contract management or complex B2B agreements",
+    "Experience coordinating legal, finance, operational and commercial stakeholder input",
+    "Experience identifying contractual, pricing and delivery risks and resolving or escalating them"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1585140",
+   "company": "IQVIA",
+   "title": "Global Site Feasibility Specialist",
+   "location": "Madrid, Spain, Belgrade, Serbia, Lisbon, Portugal, Vienna, Austria, Budapest, Hungary, Prague, Czech Republic, Sofia, Bulgaria, Istanbul, Turkey",
+   "posted": "2026-12-09",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Madrid-Spain/Global-Site-Feasibility-Specialist_R1585140",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Our professionals support studies across all phases of development and a broad range of therapeutic areas, gaining valuable experience in diverse and dynamic research environments",
+    "Backed by IQVIA's global infrastructure, you will gain valuable sponsor-facing exposure, cross-functional collaboration experience, and opportunities for long-term career growth within clinical research",
+    "Experience with platforms like goBalto, or Veeva Feasibility",
+    "Experience improving feasibility processes",
+    "2 years or more of experience collected on Feasibility/Recruitment"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "wd:coke:R-150033",
+   "company": "Coca-Cola",
+   "title": "Senior Director, Channel Development",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Director--Channel-Development_R-150033",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Experience & Capabilities",
+    "·   10+ years in commercial strategy, channel development, shopper marketing or commercial execution",
+    "·   Experience influencing cross-functional teams, franchise operations and bottling partners in complex organizations",
+    "Travel Required:",
+    "We believe that our culture is one of the reasons our company continues to thrive after 130+ years"
+   ],
+   "role": "Diğer",
+   "cv": 8,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Office-Services-Support-T%C3%BCrkiye/1457096100/",
+   "company": "Boston Scientific",
+   "title": "Office Services Support - Türkiye",
+   "location": "Istanbul, TR",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Istanbul-Office-Services-Support-T%C3%BCrkiye/1457096100/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "15 on the Top 100 list, reflecting the culture our employees experience every day",
+    "As our Office Services Support for Türkiye, you'll play an important role in creating an outstanding workplace experience for our employees",
+    "You'll support facilities operations, workplace initiatives, employee experience, vendor management, budgeting, and Environment, Health & Safety activities, helping maintain a safe, efficient and collaborative working en",
+    "Employee experience",
+    "Bachelor's degree or equivalent experience"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 45,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Kuala-Lumpur-Supp-Chain-Manager/1457454600/",
+   "company": "Boston Scientific",
+   "title": "Supp Chain Manager",
+   "location": "Kuala Lumpur, MY",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Kuala-Lumpur-Supp-Chain-Manager/1457454600/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "At least 7 years of working experience in supply chain management preferably in FMCG / Medical equipment / Pharmaceuticals company and experienced in leadership position",
+    "Experience in using SAP will be added advantage",
+    "At least Bachelor’s Degree in supply chain management / Logistics or any relevant degree",
+    "Speaks and understands English on a Business level",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Gurgaon-Analyst-II%2C-ATR-HR/1457455500/",
+   "company": "Boston Scientific",
+   "title": "Analyst II, ATR",
+   "location": "Gurgaon, HR, IN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Gurgaon-Analyst-II%2C-ATR-HR/1457455500/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "The role requires strong accounting expertise, stakeholder management, and experience in a shared services environment, with proficiency in MS Office and preferably SAP",
+    "3-4 years’ experience in similar roles or shared service environment",
+    "Experience in end-to-end ATR process",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Pune-Engineer-III%2C-Software-Verification-MH/1457456700/",
+   "company": "Boston Scientific",
+   "title": "Engineer III, Software Verification",
+   "location": "Pune, MH, IN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Pune-Engineer-III%2C-Software-Verification-MH/1457456700/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Software",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "We are seeking a highly skilled and experienced",
+    ", along with hands-on experience testing complex C++/Qt-based applications",
+    "Education & Experience:",
+    "Bachelor's or Master's degree in Computer Science, Information Technology, Biomedical Engineering, Data Science, or equivalent engineering discipline",
+    "7+ years of hands-on experience"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": true
+  },
   {
    "id": "sf:https://jobs.sonova.com:/job/Istanbul-Regional-Sales-Executive-Aegean/1444031333/",
    "company": "Sonova (Phonak, Advanced Bionics)",
@@ -102,356 +886,6 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 75,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Staefa-Automation-Engineer-%28mfd%29/1455876333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Automation Engineer (m/f/d)",
-   "location": "Staefa, Switzerland",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Staefa-Automation-Engineer-%28mfd%29/1455876333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Automation Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "German şartı",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Degree in Automation Engineering, Mechanical Engineering or a related technical discipline (MSc, BSc, FH, HF or equivalent)",
-    "At least 3 years of relevant professional experience in industrial automation and manufacturing equipment, ideally within medtech, life sciences, micromechanics, microelectronics, precision manufacturing, electronic cons",
-    "Experience taking responsibility for equipment or automation projects, or significant project workstreams, from technical evaluation toward implementation",
-    "Fluent English and at least B2-level German"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Staefa-Automation-Engineer-%28mfd%29/1455876433/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Automation Engineer (m/f/d)",
-   "location": "Staefa, Schweiz",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Staefa-Automation-Engineer-%28mfd%29/1455876433/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Automation Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/W%C3%BCrzburg-Gebietsleiter-Au%C3%9Fendienst-Phonak-%28mwd%29/1456096833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Gebietsleiter Außendienst Phonak (m/w/d)",
-   "location": "Würzburg, Deutschland",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/W%C3%BCrzburg-Gebietsleiter-Au%C3%9Fendienst-Phonak-%28mwd%29/1456096833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Frankfurt-Zentrum-Fa-Regionalvertriebsleiter-%28mwd%29-Phonak/1455908633/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Regionalvertriebsleiter (m/w/d) - Phonak",
-   "location": "Frankfurt-Zentrum Fa, Germany",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Frankfurt-Zentrum-Fa-Regionalvertriebsleiter-%28mwd%29-Phonak/1455908633/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Frankfurt-Zentrum-Fa-Regionalvertriebsleiter-%28mwd%29-Phonak/1455913833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Regionalvertriebsleiter (m/w/d) - Phonak",
-   "location": "Frankfurt-Zentrum Fa, Deutschland",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Frankfurt-Zentrum-Fa-Regionalvertriebsleiter-%28mwd%29-Phonak/1455913833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Groot-Bijgaarden-Audicien-Audioloog-Lapperre-Tienen/1456044733/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audicien - Audioloog | Lapperre Tienen",
-   "location": "Groot-Bijgaarden, België",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Groot-Bijgaarden-Audicien-Audioloog-Lapperre-Tienen/1456044733/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Groot-Bijgaarden-Audicien-Audioloog-Lapperre-Tienen/1456044933/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audicien - Audioloog | Lapperre Tienen",
-   "location": "Groot-Bijgaarden, Belgium",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Groot-Bijgaarden-Audicien-Audioloog-Lapperre-Tienen/1456044933/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/W%C3%BCrzburg-Gebietsleiter-Au%C3%9Fendienst-Phonak-%28mwd%29/1456095733/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Gebietsleiter Außendienst Phonak (m/w/d)",
-   "location": "Würzburg, Germany",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/W%C3%BCrzburg-Gebietsleiter-Au%C3%9Fendienst-Phonak-%28mwd%29/1456095733/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Barcelona-Senior-Manager-Finance-Transformation-and-Strategic-Initiatives/1456118033/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Senior Manager Finance Transformation and Strategic Initiatives",
-   "location": "Barcelona, Spain",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Barcelona-Senior-Manager-Finance-Transformation-and-Strategic-Initiatives/1456118033/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "You have a university degree in Finance, Accounting, Economics, Business Administration, Engineering or a related discipline",
-    "You bring 5+ years of relevant experience in Strategic Finance, Finance Transformation, FP&A or corporate transformation, with a strong track record of independently solving complex business problems",
-    "Management consulting experience, particularly in Finance Transformation or operating-model design, is a strong advantage",
-    "You combine strong financial and analytical capabilities with hands-on experience in financial modelling, scenario analysis, business-case development, value tracking and executive-level synthesis"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Cahors-Audioproth%C3%A9siste-HF-DRAVEIL-%2891%29/1455908533/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audioprothésiste H/F DRAVEIL (91)",
-   "location": "Cahors, France",
-   "posted": "Dec 9, 2026",
-   "url": "https://jobs.sonova.com/job/Cahors-Audioproth%C3%A9siste-HF-DRAVEIL-%2891%29/1455908533/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:danaher:R1324418",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Senior Commercial Manager AQURE, EEATR & APAC",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-12-09",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Senior-Commercial-Manager-AQURE--EEATR---APAC_R1324418",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "%50 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Travel, Motor Vehicle Record & Physical/Environment Requirements: if applicable for role",
-    "Ability to travel: 40 -50%",
-    "It would be a plus if you also possess previous experience in:",
-    "Experience with AQURE, POC IT, LIS/HIS connectivity, middleware, quality control, user management, or data insight solutions",
-    "Experience in emerging markets and tender-driven healthcare environments"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
    "eng": false
   },
   {
@@ -1095,118 +1529,6 @@
    "eng": true
   },
   {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Technical-Sales-Support-Specialist-II-MN-55112/1449542000/",
-   "company": "Boston Scientific",
-   "title": "Technical Sales Support Specialist II",
-   "location": "Arden Hills, MN, US, 55112",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Technical-Sales-Support-Specialist-II-MN-55112/1449542000/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Spanish şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "2+ years of customer service or call center experience",
-    "English speaking and writing skills",
-    "Medical device customer support experience",
-    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs",
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Dallas-Hepatic-Artery-Associate-Sales-Representative-Texas-TX-75201/1449426200/",
-   "company": "Boston Scientific",
-   "title": "Hepatic Artery Associate Sales Representative - Texas",
-   "location": "Dallas, TX, US, 75201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Dallas-Hepatic-Artery-Associate-Sales-Representative-Texas-TX-75201/1449426200/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%75 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Travel will be 50-75%",
-    "Conduct all sales activities according to Travel & Entertainment (T&E) and compliance guidelines",
-    "Occasional weekends, trade shows, internal meetings, and/or meeting participation, committed travel 50%-75%",
-    "BA/BS degree, associate’s degree or relevant clinical certifications and training combined with work experience",
-    "Minimum of 3+ years clinical, medical device or related experience in a hospital environment"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Los-Angeles-Territory-Manager%2C-IVS-Downtown-Los-Angeles%2C-CA-CA-90001/1449483300/",
-   "company": "Boston Scientific",
-   "title": "Territory Manager, IVS - Downtown Los Angeles, CA",
-   "location": "Los Angeles, CA, US, 90001",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Los-Angeles-Territory-Manager%2C-IVS-Downtown-Los-Angeles%2C-CA-CA-90001/1449483300/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Bachelor’s degree required",
-    "Minimum of 5 years of outside sales / sales management experience, minimum of 2+ years of medical device quota-based sales experience",
-    "Experience calling on hospital and ambulatory surgery centers (ASC)",
-    "Experience working in a challenging reimbursement environment",
-    "Experience in an Operating Room (surgery, surgical procedure exposure)"
-   ],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "wd:medtronic:R83308",
    "company": "Medtronic",
    "title": "Customer Activation & Growth Leader EurAsia",
@@ -1380,6 +1702,46 @@
    "eng": false
   },
   {
+   "id": "wd:hitachi:R0154528",
+   "company": "Hitachi",
+   "title": "Testing Engineer ",
+   "location": "Istanbul, Marmara, Turkey (Türkiye)",
+   "posted": "2026-12-08",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Testing-Engineer-_R0154528",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-08T12:55:49+00:00",
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Knowledge and experience about ISO/IEC 17025:2017 Laboratory Management System to support and ensure management system requirements",
+    "Bachelor's degree in Electrical Engineering, MSc degree in engineering is preferred",
+    "2 years of experience in Transformer testing engineering fields",
+    "Having experience in Quality & Laboratory Management Systems and having experience in measuring equipment and calibration",
+    "Fluency in both written and spoken Turkish and English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 49,
+   "eng": true
+  },
+  {
    "id": "wd:carrier:30223761",
    "company": "Carrier",
    "title": "Sales Support Specialist",
@@ -1430,46 +1792,6 @@
    "role": "Teknik Servis & Destek",
    "cv": 40,
    "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0154528",
-   "company": "Hitachi",
-   "title": "Testing Engineer ",
-   "location": "Istanbul, Marmara, Turkey (Türkiye)",
-   "posted": "2026-12-08",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Testing-Engineer-_R0154528",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Knowledge and experience about ISO/IEC 17025:2017 Laboratory Management System to support and ensure management system requirements",
-    "Bachelor's degree in Electrical Engineering, MSc degree in engineering is preferred",
-    "2 years of experience in Transformer testing engineering fields",
-    "Having experience in Quality & Laboratory Management Systems and having experience in measuring equipment and calibration",
-    "Fluency in both written and spoken Turkish and English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 49,
-   "eng": true
   },
   {
    "id": "wd:solenis:R0034693",
@@ -3646,6 +3968,74 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR165552",
+   "company": "ICON",
+   "title": "Senior Clinical Associate",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Associate_JR165552",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Bachelor's degree in a relevant scientific discipline or healthcare-related field",
+    "Significant experience in clinical trial management, with a strong understanding of clinical trial processes and regulatory requirements",
+    "Clinical research, life sciences, healthcare or relevant coordination experience",
+    "Experience coordinating study documents, trackers, meetings and operational requests"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR158356",
+   "company": "ICON",
+   "title": "Clinical Research Associate",
+   "location": "Turkey, Ankara, Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "You will bring relevant clinical trial monitoring experience, along with the following qualifications and skills",
+    "Required qualifications and experience:",
+    "Bachelor's degree in a scientific or healthcare-related field",
+    "Minimum of 2 years of experience as a Clinical Research Associate",
+    "Willingness to travel as required (approximately 60%)"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 30,
+   "eng": false
+  },
+  {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
    "company": "GE HealthCare",
    "title": "Global Customs Classification Specialist",
@@ -3986,45 +4376,6 @@
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0153732",
-   "company": "Hitachi",
-   "title": "Training & Development Lead Türkiye",
-   "location": "Istanbul, Marmara, Turkey (Türkiye)",
-   "posted": "2026-12-01",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Training---Development-Lead-Trkiye_R0153732",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "Bachelor’s degree in related training or engineering departments",
-    "7+ years of experience in training leadership, program design, and learning and development with understanding of industry",
-    "Fluency in both written and spoken Turkish and English",
-    "For this role, depending on grade and experience, we offer the following employee benefits"
-   ],
-   "role": "Diğer",
-   "cv": 36,
-   "eng": true
-  },
-  {
    "id": "garanti:0000007585",
    "company": "Garanti BBVA (ve grup şirketleri)",
    "title": "Portföy Yöneticisi - Mutlak Getirili Ürünler (Garanti BBVA Portföy)",
@@ -4126,90 +4477,12 @@
     {
      "t": "Başlık: Siber",
      "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "Güvenlik zafiyeti yönetimi ve güvenlik testleri alanında 5 yılı aşkın deneyime sahip olmak",
-    ") konusunda deneyimli olmak",
-    "Linux ve Windows işletim sistemleri ile Active Directory konusunda bilgi ve/veya deneyim sahibi olmak"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 15,
-   "eng": false
-  },
-  {
-   "id": "garanti:0000007581",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Mobil Grup Asistanı",
-   "location": "Bursa, Gaziantep, İstanbul, İzmir, Konya, Türkiye",
-   "posted": "2026-11-30",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007663/0000007581/mobil-grup-asistani",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
     }
    ],
    "years": null,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "En az lise mezunu, ön lisans/lisans mezunu olmak",
-    "Büyük araç ve zırhlı araç kullanımı konusunda tecrübeli olmak",
-    "Ağır yükleri taşıma konusunda deneyimli olmak"
-   ],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "garanti:0000007582",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Saha Destek Asistanı",
-   "location": "İstanbul, İzmir, Kocaeli, Türkiye",
-   "posted": "2026-11-30",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007664/0000007582/saha-destek-asistani",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "En az mesleki ve teknik lise mezunu, ön lisans/lisans mezunu olmak",
-    "Bilgisayar sistemleri, Network altyapıları, elektronik-kamera gibi güvenlik sistemleri ve ATM teknik desteği/kurulumu/bakımı konusunda deneyimli olmak",
-    "Seyahat etme ve araç kullanma engeli bulunmamak"
-   ],
+   "req": [],
    "role": "Teknik Servis & Destek",
-   "cv": 14,
+   "cv": 20,
    "eng": false
   },
   {
@@ -4230,90 +4503,12 @@
     {
      "t": "Başlık: Bulut",
      "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
     }
    ],
-   "years": 3,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "Bilgisayar, Yazılım, Elektrik-Elektronik, Haberleşme Mühendisliği veya ilgili bölümlerden mezun, BT altyapı yönetimi alanında en az 3 yıl deneyim sahibi olmak",
-    "Microsoft Windows Server, Active Directory, DNS ve temel Microsoft altyapı servislerinin yönetiminde deneyimli olmak",
-    "Cloud teknolojileri ve hibrit kimlik yönetimi (On-Prem AD / Cloud Identity) mimarileri hakkında bilgi ve deneyim sahibi olmak"
-   ],
+   "years": null,
+   "req": [],
    "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:icon:JR165552",
-   "company": "ICON",
-   "title": "Senior Clinical Associate",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Associate_JR165552",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Required qualifications and experience",
-    "Bachelor's degree in a relevant scientific discipline or healthcare-related field",
-    "Significant experience in clinical trial management, with a strong understanding of clinical trial processes and regulatory requirements",
-    "Clinical research, life sciences, healthcare or relevant coordination experience",
-    "Experience coordinating study documents, trackers, meetings and operational requests"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR165501",
-   "company": "ICON",
-   "title": "Clinical Trial Associate",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Trial-Associate_JR165501-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Required qualifications and experience",
-    "Bachelor's degree in a scientific or healthcare-related field",
-    "Prior experience or strong interest in clinical research",
-    "Clinical research, life sciences, healthcare or relevant coordination experience",
-    "Experience coordinating study documents, trackers, meetings and operational requests"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 26,
+   "cv": 20,
    "eng": false
   },
   {
@@ -4494,50 +4689,6 @@
    "role": "Diğer",
    "cv": 30,
    "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0122007",
-   "company": "Hitachi",
-   "title": "Global Product Manager - Transformer Accessories",
-   "location": "Bad Honnef, North Rhine-Westphalia, Germany, Monselice, Padova, Italy, Alamo, Tennessee, United States of America, Hefei, Anhui, China, Lodz, Lodz, Poland, Seoul, Seoul, South Korea, Guarulhos, São Paulo, Brazil, Istanbul, Marmara, Turkey",
-   "posted": "2026-11-25",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bad-Honnef-North-Rhine-Westphalia-Germany/Global-Product-Manager---Transformer-Accessories_R0122007",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%30 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "With our global expansion and portfolio strategy, we have laid the foundation for further innovation and growth for the coming years",
-    "Ensure adequate product and service support to deliver outstanding customer experience",
-    "University degree in Electrical or Mechanical Engineering, additional business degree would be a plus",
-    "More than 7 years of experience in Sales & Marketing, Product Management, Project Management, Engineering or Service in an international/global environment",
-    "Work experience with different countries and cultures"
-   ],
-   "role": "Diğer",
-   "cv": 22,
-   "eng": true
   },
   {
    "id": "wd:ing:REQ-10117420",
@@ -5015,6 +5166,44 @@
    "eng": false
   },
   {
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
+   "posted": "2026-11-02",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Degree in Engineering, Business Administration, Information Technology, or related field",
+    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
+    "Proficiency in both spoken & written English language is required"
+   ],
+   "role": "Diğer",
+   "cv": 26,
+   "eng": true
+  },
+  {
    "id": "wd:iqvia:R1574655",
    "company": "IQVIA",
    "title": "Experienced Local Trial Manager - Sponsor Dedicated",
@@ -5053,44 +5242,6 @@
    "role": "Diğer",
    "cv": 25,
    "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
-   "posted": "2026-11-02",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Degree in Engineering, Business Administration, Information Technology, or related field",
-    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
-    "Proficiency in both spoken & written English language is required"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": true
   },
   {
    "id": "wd:pg:R000160885",
@@ -6213,42 +6364,6 @@
    "role": "Mühendislik & Proje",
    "cv": 26,
    "eng": true
-  },
-  {
-   "id": "wd:icon:JR158356",
-   "company": "ICON",
-   "title": "Clinical Research Associate",
-   "location": "Turkey, Ankara, Turkey, Istanbul (Türkiye)",
-   "posted": "2026-08-19",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%60 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "You will bring relevant clinical trial monitoring experience, along with the following qualifications and skills",
-    "Required qualifications and experience:",
-    "Bachelor's degree in a scientific or healthcare-related field",
-    "Minimum of 2 years of experience as a Clinical Research Associate",
-    "Willingness to travel as required (approximately 60%)"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 30,
-   "eng": false
   },
   {
    "id": "wd:ing:REQ-10119910",
@@ -8500,37 +8615,6 @@
    "eng": true
   },
   {
-   "id": "wd:maersk:R205048",
-   "company": "Maersk",
-   "title": "Customer Experience Intern (6 months)",
-   "location": "Turkey, Istanbul, 34768 (Türkiye)",
-   "posted": "2026-12-01",
-   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Customer-Experience-Intern--6-months-_R205048",
-   "sector": "Lojistik",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Customer Experience Intern (6 months)",
-    "Supports Customer Experience team’s delivery of a positive customer experience",
-    "New grads open to internship opportunities / 4th year Undergraduate degree students available  5 days a week  for a duration of  6 months",
-    "Fluency in Turkish and English"
-   ],
-   "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
    "id": "wd:maersk:R203174",
    "company": "Maersk",
    "title": "Customer Success Partner",
@@ -9990,35 +10074,6 @@
    "role": "Mühendislik & Proje",
    "cv": 33,
    "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000154587099",
-   "company": "Bosch",
-   "title": "Operational Excellence Smart Start",
-   "location": "Manisa, tr (Türkiye)",
-   "posted": "2026-10-09",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154587099",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
-    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": false
   },
   {
    "id": "sr:BoschGroup:744000154037659",
@@ -12662,42 +12717,6 @@
    "role": "Diğer",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:danaher:R1319679",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Financial Controller",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-11-16",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Financial-Controller_R1319679",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "At first glance, you’ll see that for more than 80 years we’ve been dedicated to advancing and optimizing the laboratory to move science and healthcare forward",
-    "We’re building a culture that celebrates backgrounds, experiences, and perspectives of all our associates",
-    "Degree in Finance / Accounting /business administration or similar with min",
-    "7 years of related experience required",
-    "financial audit experience is preferable"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
   },
   {
    "id": "wd:danaher:R1320869",
