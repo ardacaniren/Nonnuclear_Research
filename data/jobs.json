@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-11T06:11:45+00:00",
+ "updated": "2026-12-11T07:43:25+00:00",
  "jobs": [
+  {
+   "id": "wd:hitachi:R0153958",
+   "company": "Hitachi",
+   "title": "Electrical Design Engineer",
+   "location": "Istanbul, Marmara, Turkey (Türkiye)",
+   "posted": "2026-12-11",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Electrical-Design-Engineer_R0153958",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-11T07:43:25+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor’s degree in Electrical Engineering or Electrical and Electronics Engineering",
+    "Min 5+ years of related work experience in transformer business",
+    "Fluency in both written and spoken Turkish and English",
+    "Availability for international travels",
+    "For this role, depending on grade and experience, we offer the following employee benefits"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:mastercard:R-294167",
+   "company": "Mastercard",
+   "title": "Director, B2B Services Development",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-11",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-11T07:43:25+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Consulting experience from a top-rated consulting firm and/or business development experience in data-driven solutions",
+    "B2B Payments/banking expertise and experience supporting strategic discussions, market analysis, and knowledge-sharing initiatives involving financial institutions and executive stakeholders",
+    "Excellent verbal and written communication skills in English and/or Turkish"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "garanti:0000007629",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Müşteri Danışmanı-İstanbul",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-11",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007711/0000007629/musteri-danismani-istanbul",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-11T07:43:25+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "Üniversitelerin en az lisans bölümlerinden mezun olmak",
+    "Finansal ürünler, müşteri ilişkileri ve satış süreçlerinde deneyim sahibi olmak",
+    "Bankacılıkta nakit operasyonları ve satış süreçlerinde en az 2 yıl deneyimli olmak,"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "koc:8a14806e-2674-4472-b040-88649e6fbb80",
+   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
+   "title": "Bütçe ve Raporlama Yöneticisi (Koç Üniversitesi)",
+   "location": "İstanbul, Türkiye",
+   "posted": "",
+   "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-bUtCe-ve-raporlama-yOneticisi/8a14806e-2674-4472-b040-88649e6fbb80",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-11T07:43:25+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Üniversitelerin İşletme, İktisat, Maliye, Finans, Endüstri Mühendisliği veya ilgili bölümlerinden mezun",
+    "tercihen yüksek lisans sahibi",
+    "Bütçe, finansal planlama ve analiz (FP&A) veya yönetim raporlaması alanlarında en az 10 yıl deneyimli",
+    "Ekip yönetimi deneyimine sahip",
+    "SAP finans modülleri (FI/CO) ile çalışma deneyimine sahip"
+   ],
+   "role": "Diğer",
+   "cv": 17,
+   "eng": true
+  },
   {
    "id": "sf:https://jobs.sonova.com:/job/Mount-Pleasant-%28MI%29-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1457027033/",
    "company": "Sonova (Phonak, Advanced Bionics)",
@@ -10,42 +160,7 @@
    "url": "https://jobs.sonova.com/job/Mount-Pleasant-%28MI%29-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1457027033/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Trainee",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Do you know how to build trust, understand customer needs, and create positive experiences?",
-    "Through our paid Hearing Care Professional Trainee (HCPT) program, you'll receive comprehensive training, hands-on experience, and the support needed to pursue licensure as a Hearing Care Professional",
-    "In this role, you’ll work closely with experienced clinicians to gain real-world experience in patient care and hearing technology",
-    "Build trust with patients, listen to their needs, and deliver an exceptional customer experience"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Sturgis-%28MI%29-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1457024333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Hearing Care Professional Trainee (Sales & Career Growth)",
-   "location": "Sturgis (MI), United States",
-   "posted": "Dec 11, 2026",
-   "url": "https://jobs.sonova.com/job/Sturgis-%28MI%29-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1457024333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -82,6 +197,7 @@
    "url": "https://jobs.sonova.com/job/Aurora-%28IL%29-Marketing-Specialist-Phonak-Performance-Marketing/1447815733/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -118,6 +234,7 @@
    "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-Sr-Product-Manager-Digital-Solutions-ON/1456984933/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -154,6 +271,7 @@
    "url": "https://jobs.sonova.com/job/Singapore-Manager%2C-Value-Engineering/1456733133/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -194,6 +312,7 @@
    "url": "https://jobs.sonova.com/job/Barcelona-Finance-Administration-Specialist/1456729633/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -230,6 +349,7 @@
    "url": "https://jobs.sonova.com/job/Cahors-Audioproth%C3%A9siste-volant-HF/1282584401/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -258,6 +378,7 @@
    "url": "https://jobs.sonova.com/job/Florida-Regional-Director-Hearing-Care-Florida/1437294633/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -302,32 +423,7 @@
    "url": "https://jobs.sonova.com/job/Direct-Sales%2C-Service-&-Channe-China/1447396233/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Marketing-China/1447398733/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "China",
-   "location": "Marketing, China",
-   "posted": "Dec 11, 2026",
-   "url": "https://jobs.sonova.com/job/Marketing-China/1447398733/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -354,6 +450,7 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Kitroom-Specialist_R579117",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -386,6 +483,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/LOCAL-CASE-INTAKE-ADVISOR_R-266122-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -418,6 +516,7 @@
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/TUR---Istanbul-Turkey/Payroll-Specialist_JR2026524084-1",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -454,6 +553,7 @@
    "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Logistics-Team-Leader_30223850",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -490,11 +590,16 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007710/0000007628/avrupa-2-bolge-kobi-bankaciligi-musteri-iliskileri-yoneticisi-yonetmen",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Yönetmen",
+     "k": "bad"
     },
     {
      "t": "Rol alanı uymuyor",
@@ -526,6 +631,7 @@
    "url": "https://jobs.bostonscientific.com/job/Istanbul-Business-Support-Specialist-GEM/1457506400/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -558,6 +664,7 @@
    "url": "https://jobs.bostonscientific.com/job/San-Antonio-Peripheral-Vascular-Consultant-San-Antonio-TX-78201/1457827400/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -590,6 +697,7 @@
    "url": "https://jobs.bostonscientific.com/job/Los-Angeles-Endobariatric-Clinical-Liaison-Community-Liaison-Southern-California-CA-90001/1457836700/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -626,6 +734,7 @@
    "url": "https://jobs.bostonscientific.com/job/Maple-Grove-Principal-Digital-Marketing-Manager-MN-55311/1457841600/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -666,6 +775,7 @@
    "url": "https://jobs.bostonscientific.com/job/Benito-Ju%C3%A1rez%2C-DF-Strategic-Accounts-Senior-Manager-Private-Accounts-Mexico-City-CMX/1430719800/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -706,6 +816,7 @@
    "url": "https://jobs.bostonscientific.com/job/Warsaw-Senior-Payroll-Analyst-with-German-MZ/1439398400/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -746,6 +857,7 @@
    "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Electrical-Tech-II-2nd-shift-MN-55112/1439579700/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -786,6 +898,7 @@
    "url": "https://jobs.bostonscientific.com/job/Plaza-Roble%2C-Escaz%C3%BA-Marketing-Intern-Costa-Rica/1439653300/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -819,6 +932,7 @@
    "url": "https://jobs.bostonscientific.com/job/Penang-Senior-Indirect-Sourcing-Manager/1449694200/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -863,6 +977,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10607859/selling-partner-associate-english-and-turkish-vendor-sp-support",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-10T09:59:33+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -891,6 +1006,7 @@
    "url": "https://jobs.bostonscientific.com/job/Prague-Senior-Field-Clinical-Research-Engineer-1/1366907400/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-10T09:59:33+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -931,6 +1047,7 @@
    "url": "https://jobs.bostonscientific.com/job/Milwaukee-Territory-Executive-Urology-Endourology-Milwaukee%2C-WI-WI-53201/1439540800/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-10T09:59:33+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -967,6 +1084,7 @@
    "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-compensation-benefits-team-leader/4c8cb973-e063-4b82-b7c8-5a5b5fa76efd",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-10T09:59:33+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1001,6 +1119,7 @@
    "url": "https://www.kockariyerim.com/jobAd/aygaz-a-S-information-security-specialist/e9c793d1-3269-401b-acdf-b68073bf82b1",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-10T09:59:33+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -1037,6 +1156,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10621816/transportation-specialist-linehaul-operation-middle-mile-linehaul",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -1062,6 +1182,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10624427/sr-process-engineer-business-performance-team-bpt",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1106,6 +1227,7 @@
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Istanbul/Head-of-Legal-Trkiye---Rare-Diseases-Legal-Business-Partner-Eurasia_R2879981-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1142,6 +1264,7 @@
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Internal-Medicine-Real-World-Evidence-Scientist---Epidemiologist_4969222",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1182,6 +1305,7 @@
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--I-I-Real-World-Evidence-Scientist-Epidemiologist-_4969187",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1222,6 +1346,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Contract-Analyst-1_JR166049",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -1250,6 +1375,7 @@
    "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Director--Channel-Development_R-150033",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1290,6 +1416,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Madrid-Spain/Global-Site-Feasibility-Specialist_R1585140",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -1322,6 +1449,7 @@
    "url": "https://jobs.bostonscientific.com/job/Istanbul-Office-Services-Support-T%C3%BCrkiye/1457096100/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -1354,6 +1482,7 @@
    "url": "https://jobs.sonova.com/job/Istanbul-Regional-Sales-Executive-Aegean/1444031333/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1390,6 +1519,7 @@
    "url": "https://jobs.sonova.com/job/Istanbul-Regional-Sales-Executive-Marmara-%28West%29/1444035133/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1426,6 +1556,7 @@
    "url": "https://jobs.sonova.com/job/Istanbul-Technical-Service-Operation-Support/1437230933/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -1457,6 +1588,7 @@
    "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/AC-Trainer_30223838",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1489,6 +1621,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Warsaw-Poland/o9-Change-Readiness-Lead_R-168885-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1529,6 +1662,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166151099",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1563,6 +1697,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166147919",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1593,6 +1728,7 @@
    "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL20380EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1629,6 +1765,7 @@
    "url": "https://careers.emdgroup.com/us/en/job/MQAEGZUS306065EXTERNALENUS",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1661,6 +1798,7 @@
    "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL22544EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1693,41 +1831,6 @@
    "eng": false
   },
   {
-   "id": "ph:https://careers.straumann.com/global/en:STGRGLOBAL22214EXTERNALENGLOBAL",
-   "company": "Straumann Group",
-   "title": "Sales Representative - Dental Implants",
-   "location": "Istanbul, Türkiye",
-   "posted": "2026-11-04",
-   "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL22214EXTERNALENGLOBAL",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-09T11:55:47+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "1 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 1,
-   "req": [
-    "Bachelor’s degree in a relevant field (Dentistry, Biomedical Engineering, Health Sciences, or Business preferred)",
-    "Minimum 1–3 years of experience in dental, medical device, or pharmaceutical sales",
-    "English is a plus",
-    "Valid driver’s license and flexibility to travel within the assigned region"
-   ],
-   "role": "Satış & Presales",
-   "cv": 75,
-   "eng": true
-  },
-  {
    "id": "ph:https://careers.straumann.com/global/en:STGRGLOBAL22389EXTERNALENGLOBAL",
    "company": "Straumann Group",
    "title": "Sales Manager - Implants",
@@ -1736,6 +1839,7 @@
    "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL22389EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1772,6 +1876,7 @@
    "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL22215EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1807,6 +1912,7 @@
    "url": "https://careers.straumann.com/global/en/job/STGRGLOBAL21627EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1843,6 +1949,7 @@
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Warsaw-Mazowieckie-Poland/Customer-Activation---Growth-Leader-EurAsia_R83308-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T06:08:22+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1875,11 +1982,12 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Care-Partner---Senior-CRA-II---Single-Sponsor---Based-in-Istanbul-or-Ankara_25115458",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-09T06:08:22+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Senior",
@@ -1915,6 +2023,7 @@
    "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Istanbul/Data-Center-Critical-Facilities-III_JR-163293",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-09T06:08:22+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1944,6 +2053,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10622985/2027-financial-analyst-intern",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -1984,11 +2094,16 @@
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/TUR---Istanbul---Istanbul-Levent/Kdemli-rn-Uzman-Ruminant--Diyarbakr_R431170-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-08T12:55:49+00:00",
-   "fit": true,
+   "applied": false,
+   "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Kıdemli",
+     "k": "bad"
     },
     {
      "t": "2 yıl deneyim",
@@ -2004,7 +2119,34 @@
     "Travel Requirements:"
    ],
    "role": "Uygulama & Ürün Uzmanı",
-   "cv": 65,
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:carrier:30223761",
+   "company": "Carrier",
+   "title": "Sales Support Specialist",
+   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
+   "posted": "2026-12-08",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Sales-Support-Specialist_30223761-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Eğitim ve Deneyim",
+    "Üniversitelerin 4 yıllık lisans bölümlerinden mezun olmak",
+    "Tercihen İngilizce bilmek"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
    "eng": false
   },
   {
@@ -2016,6 +2158,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Testing-Engineer-_R0154528",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -2048,58 +2191,6 @@
    "eng": true
   },
   {
-   "id": "wd:carrier:30223761",
-   "company": "Carrier",
-   "title": "Sales Support Specialist",
-   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
-   "posted": "2026-12-08",
-   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Sales-Support-Specialist_30223761-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Eğitim ve Deneyim",
-    "Üniversitelerin 4 yıllık lisans bölümlerinden mezun olmak",
-    "Tercihen İngilizce bilmek"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:carrier:30223759",
-   "company": "Carrier",
-   "title": "Sales Support Specialist",
-   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
-   "posted": "2026-12-08",
-   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Sales-Support-Specialist_30223759",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Eğitim ve Deneyim",
-    "Üniversitelerin 4 yıllık lisans bölümlerinden mezun olmak",
-    "Tercihen İngilizce bilmek"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:solenis:R0034693",
    "company": "Solenis",
    "title": "Su Şartlandırma ve Arıtma Kimyasalları Satış Müdürü (F&B) – Marmara/İzmir",
@@ -2108,11 +2199,12 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Bursa-Trkiye/Su-artlandrma-ve-Artma-Kimyasallar-Sat-Mdr--F-B----Marmara-zmir_R0034693",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Müdür",
@@ -2147,11 +2239,12 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Istanbul-Trkiye/Export-Operations-Specialist---Atasehir_R0034834",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-08T12:55:49+00:00",
-   "fit": true,
+   "applied": false,
+   "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Anadolu yakası",
+     "k": "bad"
     },
     {
      "t": "2 yıl deneyim",
@@ -2165,7 +2258,7 @@
     "Good command of English (written and spoken)"
    ],
    "role": "Operasyon & Tedarik",
-   "cv": 41,
+   "cv": 40,
    "eng": false
   },
   {
@@ -2177,6 +2270,7 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/QA-Engineer_R0075897",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2213,6 +2307,7 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Mobile-Android-Developer_R0075893",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2257,6 +2352,7 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Senior-Java-Developer_R0075891",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2301,6 +2397,7 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Scrum-Master_R0075885",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2336,6 +2433,7 @@
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Field-Service-Specialist_JR_1054967",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": true,
    "fit": true,
    "tags": [
     {
@@ -2376,6 +2474,7 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Istanbul-Trkiye/Sales-Representative-Industrial-Water-Treatment--Istanbul-_R0032421",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -2412,6 +2511,7 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Gebze-Trkiye/Uzman-Likit-Dolum-Operatr---Gebze_R0033729",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2438,6 +2538,7 @@
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Application-Specialist_JR_1052813",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": true,
    "fit": true,
    "tags": [
     {
@@ -2470,6 +2571,7 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Gebze-Trkiye/Likit-Dolum-Personeli---Gebze_R0031635",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2492,46 +2594,6 @@
    "eng": false
   },
   {
-   "id": "wd:zeissgroup:JR_1051848",
-   "company": "ZEISS",
-   "title": "Field Service Specialist",
-   "location": "Istanbul, Ankara (Türkiye)",
-   "posted": "2026-08-13",
-   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Field-Service-Specialist_JR_1051848",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "1 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": 1,
-   "req": [
-    "We’re looking for a Field Service Specialist to join us in Istanbul or Ankara, Türkiye, with frequent travel to customer sites",
-    "Your Experience",
-    "Bachelor’s degree in Electrical & Electronics Engineering, Electronics Engineering, Mechatronics Engineering, Physics, Physics Engineering or a related technical discipline",
-    "1–3 years of experience in a technical service, field service or similar engineering role, preferably within an international organisation",
-    "Good command of written and spoken English, with the ability to communicate effectively with international technical teams"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 96,
-   "eng": true
-  },
-  {
    "id": "amazon:10617578",
    "company": "Amazon / AWS",
    "title": "Senior Workplace Health and Safety Manager, WHS",
@@ -2540,6 +2602,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10617578/senior-workplace-health-and-safety-manager-whs",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-08T05:58:33+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2576,11 +2639,16 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007698/0000007616/finansal-raporlama-yonetmeni",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-08T05:58:33+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Yönetmen",
+     "k": "bad"
     },
     {
      "t": "Mühendislik mezunu kabul",
@@ -2612,6 +2680,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10618811/senior-workplace-health-and-safety-specialist-whs",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2652,6 +2721,7 @@
    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/HEMAR-Intern_R-114755",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2685,6 +2755,7 @@
    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/Account-Manager-Sat-Uzman---Istanbul_R-114240",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2721,6 +2792,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2760,11 +2832,12 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi--Bursa_31169157",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Rol alanı uymuyor",
@@ -2796,6 +2869,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Marketing-Trainee--1-Year-Contract-_31169309-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2830,6 +2904,7 @@
    "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/IT-Support-Responsible_30223865",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2862,6 +2937,7 @@
    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Saray-Mahallesi-Turkey/Accounting-Manager_R-1191151-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2902,6 +2978,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695049",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2930,6 +3007,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Expert-Lead-Transformation-III_REQ-10125793",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -2970,6 +3048,7 @@
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Air-Freight-Specialist_R205711",
    "sector": "Lojistik",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -2995,6 +3074,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3031,6 +3111,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Activation-Specialist-II---FSP---Based-in-Istanbul---Hybrid_25114679",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -3058,6 +3139,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Elektrik-Elektronik-Bakm-Teknisyeni_REQ-10094517",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3092,6 +3174,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Elektrik-Bakm-Teknisyeni---Yardmc-letme-Sistemleri_REQ-10094519",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3122,6 +3205,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Contract-Negotiator---FSP---Turkey_R1583957",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3157,6 +3241,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Istanbul-Turkey/Commercial-Finance-Manager_R-183031-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3192,6 +3277,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3232,6 +3318,7 @@
    "url": "https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS11496EXTERNALENUS",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -3264,6 +3351,7 @@
    "url": "https://jobs.bostonscientific.com/job/Istanbul-Senior-Account-Manager%2C-PI-Vascular/1448849100/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3304,6 +3392,7 @@
    "url": "https://jobs.bostonscientific.com/job/Istanbul-Regulatory-Affairs-Specialist-Senior-Regulatory-Affairs-Specialist%2C-GEM/1454149400/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3348,6 +3437,7 @@
    "url": "https://jobs.bostonscientific.com/job/Istanbul-Senior-Account-Manager-Rhythm-Management-34/1443969800/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3388,6 +3478,7 @@
    "url": "https://ik.isbank.com.tr/is-ilani-detayi/masterclass-dijital-gelisim-programi-2027-2026MCDGP1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3424,6 +3515,7 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Senior-Specialist-Sales---Digital-Payments_R-275588",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T08:45:06+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3455,6 +3547,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10553355/senior-technical-account-manager-turkey-istanbul-unified-operations",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3499,6 +3592,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10533880/solutions-architect-cs-menat",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3535,6 +3629,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10584871/last-mile-dsp-process-excellence-senior-manager-meat",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3579,6 +3674,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10579683/business-intelligence-engineer-internship-turkey",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3617,6 +3713,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10576765/logistics-account-executive-turkey-dsp-meatr-dsp",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3653,6 +3750,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10575823/snr-product-manager-pricing-pricing",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3689,6 +3787,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10566501/rme-automation-engineer-reliability-maintenance-engineering",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3733,6 +3832,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10611218/senior-solutions-architect-menat",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3773,6 +3873,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10609478/senior-business-development-manager-prime-video-channels-prime-video",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3813,6 +3914,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10607848/last-mile-ops-manager",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3853,6 +3955,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10602205/change-operations-manager-turkey-fulfilment-center-operations",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3893,6 +3996,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10596365/area-manager-ii-fulfilment-center-operations",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3925,6 +4029,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10591031/operations-manager-turkey-fulfilment-center-operations-turkey-fulfilment-center-operations",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3965,6 +4070,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10594595/principal-public-policy-public-policy-menat",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -3999,6 +4105,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10591054/rme-technician-mechanical-reliability-maintenance-engineering",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4034,6 +4141,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10591051/rme-automation-technician-reliability-maintenance-engineering",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4072,6 +4180,7 @@
    "url": "https://www.amazon.jobs/en/jobs/SF250119781/title-here",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4098,6 +4207,7 @@
    "url": "https://careers.getinge.com/job/Istanbul-Regulatory-Affairs-Specialist/1463268233/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": true,
    "fit": true,
    "tags": [
     {
@@ -4130,6 +4240,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10504902/senior-hr-manager-tr-ops-senior-hr-manager-tr-operations",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4166,6 +4277,7 @@
    "url": "https://www.amazon.jobs/en/jobs/10491357/senior-account-manager-aws-turkiye-public-sector-team",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4202,6 +4314,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4242,6 +4355,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Associate_JR165552",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4274,6 +4388,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4310,6 +4425,7 @@
    "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4338,6 +4454,7 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007693/0000007611/musteri-iliskileri-yoneticisi---beylikduzu-subesi",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4374,6 +4491,7 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Account-Executive---Portfolio---Istanbul_2032287-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4410,6 +4528,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165059800",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4441,6 +4560,7 @@
    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Saray-Mahallesi-Turkey/Assistant-Manager---Accounting_R-1191310",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4474,6 +4594,7 @@
    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Saray-Mahallesi-Turkey/Assistant-Manager-Treasury_R-1191297-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4507,6 +4628,7 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007683/0000007601/leasing-musteri-yoneticisi---taksim-subesi",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4543,6 +4665,7 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007681/0000007599/musteri-analitigi-veri-bilimi---lead-sr-lead-functional-lead",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4583,6 +4706,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4615,6 +4739,7 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007679/0000007597/sistem-muhendisi---bulut-platform-teknolojileri",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4659,6 +4784,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4699,6 +4825,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Business-Analyst_REQ-10121914-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -4730,6 +4857,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Functional-App-Manager_REQ-10124196",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4770,6 +4898,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Chapter-Lead---Agentic-AI-Engineering_REQ-10121377",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4802,6 +4931,7 @@
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Istanbul---TR/Medical-Science-Liaison_R1608893",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4838,6 +4968,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Chapter-Lead-Solution-Architect_REQ-10117420",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4882,6 +5013,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Chapter-Lead--Collection-_REQ-10124461",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4926,6 +5058,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Blockchain-Customer-Journey-Expert_REQ-10121535-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -4958,6 +5091,7 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007646/0000007564/birikim-ve-guvence-uzmani---istanbul",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -4986,6 +5120,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/XMLNAME--Blockchain-Backend-Chapter-Lead_REQ-10124458-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5030,6 +5165,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer_REQ-10124462",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5074,6 +5210,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5095,50 +5232,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10121529",
-   "company": "ING",
-   "title": "Backend Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-11-17",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer_REQ-10121529",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Backend",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "While prior blockchain experience is welcome, it is not required",
-    "5+ years of experience in software engineering, solution design, or architecture roles",
-    "Strong stakeholder management experience across business and technology domains",
-    "Experience working in Agile organizations",
-    "Bachelor's degree in Computer Engineering, Software Engineering, or a related discipline"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 26,
-   "eng": true
-  },
-  {
    "id": "wd:cisco:2030083",
    "company": "Cisco",
    "title": "Solutions Engineer",
@@ -5147,6 +5240,7 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Solutions-Engineer_2030083-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5177,6 +5271,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Digital-Assets-Compliance-Engineer_REQ-10120013",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -5205,6 +5300,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/DevOps-Engineer_REQ-10121531",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5241,6 +5337,7 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Commercial-Manager---New-Business--Financial-Services_332512-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -5277,6 +5374,7 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Commercial-Manager--Financial-Services_332511-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -5305,44 +5403,6 @@
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
-   "posted": "2026-11-02",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Degree in Engineering, Business Administration, Information Technology, or related field",
-    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
-    "Proficiency in both spoken & written English language is required"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": true
-  },
-  {
    "id": "wd:iqvia:R1574655",
    "company": "IQVIA",
    "title": "Experienced Local Trial Manager - Sponsor Dedicated",
@@ -5351,6 +5411,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Local-Trial-Manager---Sponsor-Dedicated_R1574655",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5383,6 +5444,45 @@
    "eng": false
   },
   {
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
+   "posted": "2026-11-02",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Degree in Engineering, Business Administration, Information Technology, or related field",
+    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
+    "Proficiency in both spoken & written English language is required"
+   ],
+   "role": "Diğer",
+   "cv": 26,
+   "eng": true
+  },
+  {
    "id": "wd:pg:R000160885",
    "company": "Procter & Gamble",
    "title": "New Graduates 2027: Commercial Sales Manager",
@@ -5391,6 +5491,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Commercial-Sales-Manager_R000160885",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5425,6 +5526,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Purchases-Manager_R000160917",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5458,6 +5560,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Finance---Accounting_R000160911",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5492,6 +5595,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Supply-Chain-Manager_R000160887",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5525,6 +5629,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Finance-Manager_R000160912",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5558,6 +5663,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Human-Resources-Manager_R000160914",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5591,6 +5697,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Purchases_R000160920",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5624,6 +5731,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Information-Technology_R000160927",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5659,6 +5767,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Brand-Manager_R000160876",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5694,6 +5803,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/New-Graduates-2027--Information-Technology-Manager_R000161487",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5727,6 +5837,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Brand-Management_R000160877",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5761,6 +5872,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Sales_R000160880",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5794,6 +5906,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Supply-Chain_R000160888",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5827,6 +5940,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Human-Resources_R000160916",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5860,6 +5974,7 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Summer-Internship-2027--Analytics---Insights_R000160926",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5894,6 +6009,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-E2E-Test-Engineer_REQ-10123616-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5934,6 +6050,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -5974,6 +6091,7 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Customer-Success-Manager_332205-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6018,6 +6136,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Data-Analyst--GenAI-_REQ-10122952",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6058,6 +6177,7 @@
    "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007457/0000007374/veri-bilimi---senior-lead",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6098,6 +6218,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Customer-Journey-Expert---Payments_REQ-10122783",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -6130,6 +6251,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Customer-Journey-Expert---Channels_REQ-10122776",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6162,6 +6284,7 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Principal-Analyst---Metals-and-Mining-Research_331843-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6194,6 +6317,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Job-Posting-Title-Senior-AI-LLM-Data-Scientist-in-Agentic-AI_REQ-10122273",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6234,6 +6358,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer-with-Security-knowhow_REQ-10121530",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6274,6 +6399,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Blockchain-Ops-Engineer_REQ-10121532",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6314,6 +6440,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Data-Science-Chapter-Lead--Wholesale-Banking-_REQ-10112768-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6350,6 +6477,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Madrid-Spain/Senior-Clinical-Project-Manager--Oncology---IQVIA-Biotech_R1532843",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6390,6 +6518,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Centurion-South-Africa/Clinical-Project-Manager---IQVIA-Biotech---Oncology_R1491925",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6429,6 +6558,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Agentic-AI-Engineer_REQ-10121379",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6473,6 +6603,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Engel-Tanmayan-Kariyer---e-Alm-Operasyonlar-Uzman_REQ-10119910",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -6500,6 +6631,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR157520",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6540,6 +6672,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Agentic-AI-Data-Scientist--Wholesale-Banking-_REQ-10112451",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6584,6 +6717,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1537437",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -6612,6 +6746,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-NLP-Data-Scientist_REQ-10104971-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6652,6 +6787,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6688,6 +6824,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/XMLNAME--Senior--Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1538810",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6724,6 +6861,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/SRE-Engineer_REQ-10117175",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6750,6 +6888,7 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6778,46 +6917,6 @@
    "eng": false
   },
   {
-   "id": "wd:icon:JR154100",
-   "company": "ICON",
-   "title": "Senior Clinical Research Associate",
-   "location": "Turkey, Istanbul, Turkey, Ankara (Türkiye)",
-   "posted": "2026-06-18",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR154100",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    },
-    {
-     "t": "%60 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "You will have a strong foundation in clinical trial monitoring, with the experience to work independently and guide others",
-    "Required qualifications and experience:",
-    "Bachelor's degree in a relevant scientific discipline or healthcare-related field",
-    "Extensive experience as a Clinical Research Associate, with a strong understanding of clinical trial processes and regulatory requirements",
-    "Willingness to travel as required (approximately 60%)"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 21,
-   "eng": false
-  },
-  {
    "id": "wd:elekta:R2026-0924",
    "company": "Elekta",
    "title": "Service Operations Intern",
@@ -6826,6 +6925,7 @@
    "url": "https://elekta.wd3.myworkdayjobs.com/Elekta_Careers/job/Istanbul/Service-Operations-Intern_R2026-0924",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6859,6 +6959,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/R-D-Transformers-Domain-Expert_R0132977",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6899,6 +7000,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Order-Management-Specialist--Disability-role-_R0127401",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6931,6 +7033,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Data---AI-Chapter-Lead-Engineer_REQ-10115980-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -6963,6 +7066,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----Oncology-Studies--6--Months----Sponsor-dedicated---Trkiye_R1538814",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -6991,6 +7095,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/CTM---Future-Roles--Turkey-_25107015",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7021,6 +7126,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/CRA---Future-Roles--Turkey-_25107014",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7057,6 +7163,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Activation---Future-Roles--Turkey-_25107016",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7088,6 +7195,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Business-Analyst_REQ-10109596",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7119,6 +7227,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/IT-Business-Analyst-with-Payment-System-Experience_REQ-10107375",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7150,6 +7259,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate_R1528236",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7177,6 +7287,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Remote/CRA-II---NEU---IMN-Studies---FSP---Istanbul_25102303",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7213,6 +7324,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/HSE-Specialist_R0087897",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7244,6 +7356,7 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Test-Engineer_REQ-10104461-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7284,6 +7397,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Sales---Marketing-Training-Manager_R0101446",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7328,6 +7442,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Engineering-End-to-End-Process-Lead---Transformers--f-m-d-_R0087804",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7367,6 +7482,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7403,6 +7519,7 @@
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7439,6 +7556,7 @@
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7467,6 +7585,7 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7507,6 +7626,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Client-Services-Representative_R1389998-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7529,64 +7649,6 @@
    "eng": true
   },
   {
-   "id": "wd:iqvia:R1347281",
-   "company": "IQVIA",
-   "title": "Veri Giriş Uzmanı",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2023-03-21",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Uzman_R1347281-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Üniversite mezunu olan, (Üniversitelerin Biyoloji, Kimya, Hemşirelik, Eczacılık bölümlerini bitirmiş olmak veya daha önce eczanede çalışmış olmak tercih sebebidir",
-    "İyi derece İngilizce bilen, (Yunanca bilmek tercih sebebidir"
-   ],
-   "role": "Diğer",
-   "cv": 37,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1320209",
-   "company": "IQVIA",
-   "title": "Veri Giriş Elemanı",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2022-09-20",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Eleman_R1320209",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "1 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 1,
-   "req": [
-    "Ön lisans / lisans mezunu olmak,",
-    "En az 1 yıl Çağrı Merkezi deneyimi sahibi olmak,"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1299420",
    "company": "IQVIA",
    "title": "Business Analyst",
@@ -7595,6 +7657,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Business-Analyst_R1299420-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7626,6 +7689,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Senior-Consultant---Strategy_R1260947-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7666,6 +7730,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Eleman_R1276982",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7699,6 +7764,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Panel-Administrator-Specialist_R1260180",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7731,6 +7797,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Uzman_R1265875",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7756,6 +7823,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Sr-Software-Devl-Analyst_R1241580",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7792,6 +7860,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Applications-Devl-Spec-2_R1259334",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7823,6 +7892,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/XMLNAME-2206---Systems-Support-Analyst-2_R1242160",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7855,6 +7925,7 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Consultant_R1246608",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -7887,6 +7958,7 @@
    "url": "https://www.kockariyerim.com/jobAd/dUzey-tUketim-mallari-san-paz-ve-ticaret-a-S-muhasebe-mUdUrU/d6cf777c-80a3-4543-ace1-16c70ee4db43",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7927,6 +7999,7 @@
    "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-otokoC-zincirlikuyu-fiat-retail-sales-leader/af24626b-df33-4f9a-9500-012bd093ba0e",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7962,6 +8035,7 @@
    "url": "https://www.kockariyerim.com/jobAd/yapi-kredi-teknoloji-a-S-r-d-coordination-expert/4be0e863-feea-45eb-9639-0bb30f42e3b9",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -7998,6 +8072,7 @@
    "url": "https://www.kockariyerim.com/jobAd/yapi-kredi-teknoloji-a-S-business-analyst-generative-ai/15d6239b-5547-4315-b157-24860fc01500",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -8034,6 +8109,7 @@
    "url": "https://www.kockariyerim.com/jobAd/zer-a-S-business-data-analytics-specialist-process-lead/73f75e22-404f-428a-b15b-796c96da82e6",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8074,6 +8150,7 @@
    "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-sap-lead/9e99ce68-ece2-46fb-9b81-e5ee336ac5bd",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8114,6 +8191,7 @@
    "url": "https://www.kockariyerim.com/jobAd/aygaz-a-S-cyber-security-specialist/37bfdc4b-c957-4a70-a1cc-53d788695520",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8154,6 +8232,7 @@
    "url": "https://www.kockariyerim.com/jobAd/setur-a-S-iC-kontrol-uzmani/e78cac80-d4e7-4c32-8289-d6a87525b60b",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -8186,11 +8265,12 @@
    "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-otokoC-sultanbeyli-kamyon-satiS-daniSmani/dcb04c43-d3a0-43d8-acb0-d2ffef47b48d",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Anadolu yakası",
+     "k": "bad"
     },
     {
      "t": "Rol alanı uymuyor",
@@ -8220,6 +8300,7 @@
    "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-otokoC-parCa-kUCUkyali-satiS-daniSmani-typ/15b90c28-ddc5-4f3d-838b-0db2fa8e15c1",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8254,6 +8335,7 @@
    "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-otokoC-parCa-beylikdUzU-satiS-daniSmani-typ/0cb5f123-7c4b-4bd3-9bb3-8d09a151a008",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8288,11 +8370,12 @@
    "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-otokoC-sultanbeyli-ford-servis-daniSmani/955c7656-9018-4fa4-b9bf-999858cada20",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
-   "fit": true,
+   "applied": false,
+   "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Anadolu yakası",
+     "k": "bad"
     },
     {
      "t": "2 yıl deneyim",
@@ -8318,6 +8401,7 @@
    "url": "https://www.kockariyerim.com/jobAd/zer-a-S-raw-material-trade-category-specialist-lead/d3fc6009-4cf4-47c7-b41c-69c919a34b9e",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8355,6 +8439,7 @@
    "url": "https://www.kockariyerim.com/jobAd/zer-a-S-system-and-infrastructure-specialist-process-lead/d4ea633b-7a48-4f3e-ab89-f4ecd7b1ab3a",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8395,6 +8480,7 @@
    "url": "https://www.kockariyerim.com/jobAd/aygaz-a-S-su-satiS-yOneticisi-marmara-bOlge/50751ff6-4c0a-433c-99b2-1da0172a5ae2",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8430,6 +8516,7 @@
    "url": "https://www.kockariyerim.com/jobAd/v-k-vakfi-amerikan-has-hemSire/356c2f7c-4759-4731-bc69-18641c828c51",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8462,6 +8549,7 @@
    "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-hastanesi-hemSire/1119c9b1-42f6-4846-b79c-25d1dc8313fb",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8494,6 +8582,7 @@
    "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-hastanesi-ofis-gOrevlisi/e7a8922a-fc93-460f-8c4b-435fb8bc1a06",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8522,6 +8611,7 @@
    "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-hastanesi-ameliyathane-hemSiresi/ef3acd0c-3053-42fd-8e65-cee4ac0d176f",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8554,6 +8644,7 @@
    "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-hastanesi-gUvenlik-gOrevlisi/c355c497-a96a-4d6c-8994-dc81bd11040a",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8587,6 +8678,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Istanbul-Turkey/Demand-Planning-CFF-Key-User--fixed--term-until-March-2028-_R-182822-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8626,6 +8718,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164804619",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8656,6 +8749,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Analog-Mixed-Signal-Engineering-Intern_R267006",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8692,6 +8786,7 @@
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Customer-Success-Partner_R203174",
    "sector": "Lojistik",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": true,
    "fit": true,
    "tags": [
     {
@@ -8723,6 +8818,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163969819",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8762,6 +8858,7 @@
    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/HVAC-Sales-Executive---Marmara-Region_WD30283189",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8798,6 +8895,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Almaty-Kazakhstan/PCM-Senior-Specialist--Russian---English-Speaking-_R-182154-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8842,6 +8940,7 @@
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/TR---Istanbul/Finops-Agent_R199833-2",
    "sector": "Lojistik",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8871,6 +8970,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163810946",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8901,6 +9001,7 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8940,6 +9041,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/RF-Design-Engineering-Summer-Intern_R266999-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8969,6 +9071,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/RF-Design-Engineering-Intern_R266998",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -8999,6 +9102,7 @@
    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sales-Account-Manager---BMS---Controls_WD30285992",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9039,6 +9143,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163386384",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9068,6 +9173,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Senior-Product-Engineer---RF_R266068",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9112,6 +9218,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Senior-Cloud-Security-Engineer--Healthcare-Platform_R266631",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9160,6 +9267,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Field-Sales_R268141-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9196,6 +9304,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Senior-System-Applications-Engineer_R265890",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9244,6 +9353,7 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/GreenLake-A-PS-MS-Sales-Specialist_1218267-2",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9276,6 +9386,7 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/East-South-Cluster-Compute-Business-Unit-and-Sales-Leader_1217399-2",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9312,6 +9423,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160816178",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9340,6 +9452,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160801300",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9372,6 +9485,7 @@
    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Lead-Finance-Specialist_R5050517-2",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9407,6 +9521,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160534969",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9437,6 +9552,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160249358",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9473,6 +9589,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Product-Applications_R266035",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -9509,6 +9626,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159887118",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9537,6 +9655,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159802962",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9565,6 +9684,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Engineer--Analog-Design-Engineering_R268140-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9613,6 +9733,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159606940",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9645,6 +9766,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Istanbul-Turkey/Senior-Legal-Counsel-Turkiye---Eurasia_R-180560-1",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9685,6 +9807,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Engineer--Firmware-Engineering_R268143",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9729,6 +9852,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Staff-RFIC-Design-Engineer_R268398",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9773,6 +9897,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158719009",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -9808,6 +9933,7 @@
    "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Warsaw-Poland/Commercial-Category-Lead--F-M-X-_R-177615",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9841,6 +9967,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157733324",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9881,6 +10008,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Project-Manager_R267083",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9925,6 +10053,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Principal--RF-Application-Engineer_R267537",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -9969,6 +10098,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157155355",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10002,6 +10132,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156772318",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10034,6 +10165,7 @@
    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10074,6 +10206,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154921219",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10113,6 +10246,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154037659",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10157,6 +10291,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154005429",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10191,6 +10326,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153755198",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10219,6 +10355,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152593859",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10254,6 +10391,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Design-Evaluation-Engineering_R266034",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10290,6 +10428,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152395908",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10318,6 +10457,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152330664",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10353,6 +10493,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152111059",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10377,6 +10518,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--RF-Design-Engineering_R266033-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10410,6 +10552,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150288679",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10442,6 +10585,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149781159",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10470,6 +10614,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149779358",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10498,6 +10643,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Senior-Account-Manager--Field-Sales_R265546",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10550,6 +10696,7 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Senior-Embedded-Software-Engineer_R265610-1",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10594,6 +10741,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146409534",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10628,6 +10776,7 @@
    "url": "https://job-boards.eu.greenhouse.io/dreamgames/jobs/4958794101",
    "sector": "Oyun & Dijital",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10658,6 +10807,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142810479",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10685,6 +10835,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142559915",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10714,6 +10865,7 @@
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Maersk-Project-Logistics-BDM--Eastern-Mediterranean_R190704",
    "sector": "Lojistik",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10748,6 +10900,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000138606539",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10777,6 +10930,7 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000134698279",
    "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10801,6 +10955,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Kaplama-Operatr--Geici-_REQ-10077588-2",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10831,6 +10986,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Process-Unit-Operator_REQ-10077580-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10861,6 +11017,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Production-Operator_REQ-10077587-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10891,6 +11048,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Tablet-Bask-Operatr--Geici-_REQ-10081713-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10921,6 +11079,7 @@
    "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Prague-Czechia/J-J-Electrophysiology---Field-Product-Manager--Emerging-Markets_R-113808",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -10961,6 +11120,7 @@
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Vaccines-Real-World-Evidence-Scientist---Epidemiologist_4968485-2",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11005,6 +11165,7 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Associate-Mako-Product-Specialist_R577930",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": true,
    "fit": false,
    "tags": [
     {
@@ -11045,6 +11206,7 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Lead-Specialist--Logistics-Operations_R575479",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11081,6 +11243,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Quality-Operations-Coordinator_REQ-10093324-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11117,6 +11280,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Quality-Operations-Specialist_REQ-10092827",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11149,6 +11313,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Long-Term-P-O---HR-Intern-at-Novartis-Kurtkoy-Manufacturing-Site_REQ-10092435",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11185,6 +11350,7 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Senior-Customer-Service-Specialist---Order-Management_R576287",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11225,6 +11391,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Long-Term-IT-Intern--AI---Power-Platform_REQ-10091870-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11260,6 +11427,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Process-Team-Lead--Manufacturing--Small-Site---Process-Support-Unit-Lead--Small-Site---Senior-Process-Expert---Manufacturing-Systems-Lead---Senior-Manufacturing-Systems-Expert---Senior-Technical-Trainer_REQ-10087809-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11300,6 +11468,7 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Service-and-Solution-Delivery-Specialist---Resource-Planning_584098-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11340,6 +11509,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Istanbul-Ataehir/Sat-Temsilcisi---Onkoloji--stanbul-Anadolu-_REQ-10090405-2",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11376,6 +11546,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Operational-Scheduler_REQ-10088815-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11408,6 +11579,7 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Senior-Tenders---Contracts-Specialist_R574272",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11448,6 +11620,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Production-Systems-Expert_REQ-10087993-2",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11488,6 +11661,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/REFS-Specialist_REQ-10087942-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11516,6 +11690,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Process-Specialist_REQ-10078280-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11548,6 +11723,7 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/LDC-Deployment-Manager---Manufacturing_REQ-10078378-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11592,6 +11768,7 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Commercialization--Security-Solutions_R-295215",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11617,38 +11794,6 @@
    "eng": false
   },
   {
-   "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050156EXTERNALENGLOBAL",
-   "company": "GE HealthCare",
-   "title": "Global Customs Classification Specialist",
-   "location": "Mexico City, Ciudad de Mexico, Mexico",
-   "posted": "2026-12-02",
-   "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050156EXTERNALENGLOBAL",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "Advanced English proficiency (mandatory)",
-    "Bachelor’s degree in International Business, Supply Chain, Logistics, Foreign Trade, International Trade, International Relations, or a related field, with 3–5 years of experience in customs classification",
-    "or 7–10 years of relevant professional experience in customs classification without a related degree (mandatory)",
-    "Strong hands-on customs classification experience , including assigning and validating HS/HTS classifications, interpreting technical product information, and applying Harmonized System classification principles, includi",
-    "Experience researching HTS, classification requirements and interpreting technical product specifications and regulatory texts"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4049624EXTERNALENGLOBAL",
    "company": "GE HealthCare",
    "title": "Pricing Strategy Leader, Ultrasound",
@@ -11657,6 +11802,7 @@
    "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4049624EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11692,6 +11838,7 @@
    "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050192EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11727,6 +11874,7 @@
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/National-Sales-Manager-Surgical--Trkiye_R-2026-51030-2",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11763,6 +11911,7 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Eastern-Europe-Division-Lead--Security-Solutions_R-294318",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11793,6 +11942,7 @@
    "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100537EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11827,6 +11977,7 @@
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/FSP-Manager-Clinical-Operations_R-01368579",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11859,6 +12010,7 @@
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11897,6 +12049,7 @@
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/Demand-Planner--S-OP-_R-2026-50870-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -11933,6 +12086,7 @@
    "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100939EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -11967,6 +12121,7 @@
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----All-Levels_R-01340398",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -11999,6 +12154,7 @@
    "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100516EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -12031,6 +12187,7 @@
    "url": "https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP100149EXTERNALENGLOBAL",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12071,6 +12228,7 @@
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Trial-Coordinator_R-01339813",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
    "fit": true,
    "tags": [
     {
@@ -12099,6 +12257,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Senior-Product-Manager_31168815",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12135,6 +12294,7 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Long-Term-Internship---Investment-Banking--Turkey---Istanbul--2027_26999998",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12168,6 +12328,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Field-Technical-Engineer---Istanbul_31166978",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12204,6 +12365,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-QA-SrAssociate--TPM-QA--_31166518",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12248,6 +12410,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-and-Technical-Transfer-QA-Manager--EMEA_31166517",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12288,6 +12451,7 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi---Genel-Bavuru_31159634",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12324,6 +12488,7 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12364,6 +12529,7 @@
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Roche-Diagnostics-Trkiye-Head-of-External-Affairs---Communications_202606-115076",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12403,6 +12569,7 @@
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Medical-Lead_202611-130659",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12438,11 +12605,12 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Diyarbakr-or-Malatya-_JR-214021-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Manager",
@@ -12478,11 +12646,12 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Manager",
@@ -12518,11 +12687,12 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---ITP--Diyarbakr-_JR-213523-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Manager",
@@ -12553,11 +12723,12 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Medical-Affairs-Manager-CEMEEA--Advanced-Surgery--Anesthesia-_JR-211145-2",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Manager",
@@ -12592,11 +12763,12 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
     },
     {
      "t": "Başlık: Manager",
@@ -12632,6 +12804,7 @@
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Consultant-Integrated-Health-Solutions_R81959-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12676,6 +12849,7 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regulatory-Affairs-Specialist_R1320869",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12712,6 +12886,7 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12752,6 +12927,7 @@
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Principal-Pricing-Strategy-Analyst_R77632-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12786,6 +12962,7 @@
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Prague-Hlavni-MestoPraha-Czech-Republic/Principal-Pricing-Strategy-Analyst--12-months-contract_R77633-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12820,6 +12997,7 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Clinical-Sales-Representative_R1320471",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": true,
    "fit": false,
    "tags": [
     {
@@ -12852,6 +13030,7 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Senior-Operations-Coordinator_R1314433",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12888,6 +13067,7 @@
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Riyadh-Riyadh-Saudi-Arabia/Senior-Director-Strategic-Accounts-TURMECA_R73559-2",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -12932,6 +13112,7 @@
    "url": "https://careers.getinge.com/job/Istanbul-Customer-Services-Specialist/1461753333/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": true,
    "fit": true,
    "tags": [
     {
@@ -12962,6 +13143,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Regulatory-Affairs-Manager_R-264965",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13002,6 +13184,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201---AstraZeneca-Internship-Program---Human-Resources-Intern_R-265214",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13036,6 +13219,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201-AstraZeneca-Internship-Program---Regulatory-Intern_R-264679",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13069,6 +13253,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201---AstraZeneca-Internship-Program---Marketing-Intern--CVRM-_R-264690",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13102,6 +13287,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201-AstraZeneca-Internship-Program---Market-Access-Intern_R-264681",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13135,6 +13321,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Head-of-AI---Digital-Excellence_R-264249",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13171,6 +13358,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Diagnostics-Manager--Histopathology---Molecular-_R-262840",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13210,6 +13398,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Head-of-Diagnostics_R-262770",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13250,6 +13439,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul---Atasehir/rn-Tantm-Uzman---Onkoloji--Dnemsel-6-ay----stanbul--Anadolu-_R-262436",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
@@ -13276,6 +13466,7 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Science-Manager--GU---GYN-Cancers-_R-252906",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
+   "applied": false,
    "fit": false,
    "tags": [
     {
