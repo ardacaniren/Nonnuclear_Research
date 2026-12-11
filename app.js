@@ -77,7 +77,7 @@
     if (role) list = list.filter((j) => j.role === role);
     if (co) list = list.filter((j) => j.company === co);
     if (onlyNew) list = list.filter(isNew);
-    if (hideDone) list = list.filter((j) => !(state.marks[j.id] || {}).seen && !(state.marks[j.id] || {}).applied);
+    if (hideDone) list = list.filter((j) => !(state.marks[j.id] || {}).seen && !(state.marks[j.id] || {}).applied && !j.applied);
     if (q) list = list.filter((j) => [j.title, j.company, j.location, ...(j.req || []), ...(j.tags || []).map((t) => t.t)].join(' ').toLocaleLowerCase('tr').includes(q));
     const sort = $('#sort').value;
     list = [...list].sort((a, b) =>
@@ -89,7 +89,7 @@
   }
 
   function card(j) {
-    const m = state.marks[j.id] || {};
+    const m = Object.assign({}, state.marks[j.id] || {}); if (j.applied) m.applied = true;
     const tags = (j.tags || []).map((t) => `<span class="tag ${t.k}">${esc(t.t)}</span>`).join('');
     const req = (j.req || []).length ? `<details><summary>Şartlardan satırlar</summary><ul>${j.req.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></details>` : '';
     return `<article class="card ${m.seen || m.applied ? 'done' : ''}">

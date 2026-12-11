@@ -1,0 +1,25 @@
+# Başvurduğun ilanlar: "Firma | Pozisyon" (küçük/büyük harf fark etmez, parça yeterli).
+# Bu listedeki ilanlar sitede "Başvurdum ✓" olarak işaretlenir.
+zeiss | application specialist
+zeiss | field service specialist
+leo cancer | field service engineer
+endress | inside sales engineer
+getinge | regulatory affairs
+getinge | customer services specialist
+türkiye finans | müfettiş
+autel | technical support engineer
+b. braun | sales repres
+masimo | clinical sales
+stryker | mako product specialist
+mindray | clinical application specialist
+microport | regional operations specialist
+turkcell | hastane bilgi
+electra | technical sales specialist
+innomotics | solution engineer
+eaton | specification sales engineer
+hellmann | tender management
+nilfisk | service operations
+maersk | customer success partner
+jpmorgan | trade lifecycle
+pyrotek | technical sales engineer
+fuller | service coordinator

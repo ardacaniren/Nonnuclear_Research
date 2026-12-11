@@ -738,6 +738,26 @@ def sentences(desc: str) -> list[str]:
     return [s.strip() for s in re.split(r"[\n.;•]", desc) if s.strip()]
 
 
+def load_applied() -> list[tuple[str, str]]:
+    """config/basvurdum.txt: 'Firma | Pozisyon' satırları — başvurulan ilanlar sitede işaretlenir."""
+    f = CONFIG / "basvurdum.txt"
+    if not f.exists():
+        return []
+    out = []
+    for line in f.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "|" not in line:
+            continue
+        c, t = (x.strip().lower() for x in line.split("|", 1))
+        out.append((c, t))
+    return out
+
+
+def is_applied(job: dict, applied: list[tuple[str, str]]) -> bool:
+    c, t = job.get("company", "").lower(), job.get("title", "").lower()
+    return any(ac in c and at in t for ac, at in applied)
+
+
 def evaluate(job: dict, rules: dict) -> dict:
     title = job["title"]
     loc = job.get("location") or ""
@@ -750,10 +770,14 @@ def evaluate(job: dict, rules: dict) -> dict:
 
     # konum
     low_loc = loc.lower()
-    if any(d.lower() in low_loc for d in rules["haric_ilceler"]):
+    low_title = title.lower()
+    if any(d.lower() in low_loc or d.lower() in low_title for d in rules["haric_ilceler"]):
         tag("Anadolu yakası", "bad"); fail = True
     elif any(w.lower() in low_loc for w in rules["istanbul_kelimeleri"]) or "i̇stanbul" in low_loc:
-        tag("İstanbul", "ok")
+        if any(c.lower() in low_title for c in rules.get("diger_sehirler", [])):
+            tag("Başlıkta başka şehir", "bad"); fail = True
+        else:
+            tag("İstanbul", "ok")
     elif any(c.lower() in low_loc for c in rules.get("diger_sehirler", [])):
         tag("İstanbul dışı", "bad"); fail = True
     elif any(w in low_loc for w in rules["turkiye_kelimeleri"]):
@@ -901,12 +925,14 @@ def main() -> int:
         list(ex.map(run_lane, lanes.values()))
 
     sector_of = {src["name"]: src.get("sector", "Diğer") for src in sources}
-    seen = set()
+    applied = load_applied()
+    seen, seen_key = set(), set()
     out = []
     for j in jobs:
-        if j["id"] in seen:
+        key = (j["company"].lower(), re.sub(r"\W+", " ", j["title"].lower()).strip())
+        if j["id"] in seen or key in seen_key:  # aynı ilan iki kez (ör. iki farklı linkle) gelmesin
             continue
-        seen.add(j["id"])
+        seen.add(j["id"]); seen_key.add(key)
         j["sector"] = j.get("sector") or sector_of.get(j["company"], "Diğer")
         ev = evaluate(j, rules)
         old = prev.get(j["id"], {})
@@ -914,6 +940,7 @@ def main() -> int:
             "id": j["id"], "company": j["company"], "title": j["title"], "location": j["location"],
             "posted": j["posted"], "url": j["url"], "sector": j.get("sector") or sector_of.get(j["company"], "Diğer"),
             "first_seen": old.get("first_seen") or stamp,
+            "applied": is_applied(j, applied),
             **ev,
         })
     for j in carried:
