@@ -1,6 +1,192 @@
 {
- "updated": "2026-12-18T17:44:20+00:00",
+ "updated": "2026-12-18T22:01:56+00:00",
  "jobs": [
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Istanbul-Customer-Services-Responsible/1467968333/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Customer Services Responsible",
+   "location": "Istanbul, Turkey",
+   "posted": "Dec 18, 2026",
+   "url": "https://jobs.sonova.com/job/Istanbul-Customer-Services-Responsible/1467968333/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-18T22:01:56+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor's degree in Business Administration, Economics, or a related field",
+    "2 years of experience in customer service, order management, or sales support",
+    "Experience in the healthcare, medical devices, or hearing care industry is an advantage",
+    "Good command of English, both written and spoken"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 70,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31170165",
+   "company": "Abbott",
+   "title": "Pharmacovigilance Specialist",
+   "location": "Türkiye - İstanbul",
+   "posted": "2026-12-18",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Pharmacovigilance-Specialist_31170165",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-18T22:01:56+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Ideally graduate with a Life Sciences or Pharmacy degree or equivalent qualification, Medical Doctor or Pharmacy degree for nomination as Deputy local QPPV",
+    "PV experience in pharmaceutical company is preferred",
+    "Good English language skills",
+    "TRAVEL:"
+   ],
+   "role": "Diğer",
+   "cv": 47,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31169794",
+   "company": "Abbott",
+   "title": "Bölge Müdürü - Diyarbakır",
+   "location": "Türkiye - Istanbul",
+   "posted": "2026-12-15",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Blge-Mdr---Diyarbakr_31169794",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-18T22:01:56+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Müdür",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Üniversite mezunu",
+    "İlaç sektöründe minimum 3 yıl satış deneyimine sahip",
+    "Seyahat engeli bulunmayan,",
+    "TRAVEL:"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:coke:R-146014",
+   "company": "Coca-Cola",
+   "title": "Senior Manager, Industry Insights",
+   "location": "Turkey - Istanbul",
+   "posted": "",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Manager--Industry-Insights_R-146014",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-18T22:01:56+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:solenis:Istanbul, Türkiye",
+   "company": "Solenis",
+   "title": "Export Operations Specialist - Atasehir",
+   "location": "Istanbul, Türkiye",
+   "posted": "",
+   "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Istanbul-Trkiye/Export-Operations-Specialist---Atasehir_R0034834",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-18T22:01:56+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Operasyon & Tedarik",
+   "cv": 31,
+   "eng": false
+  },
+  {
+   "id": "wd:solenis:TR-Bursa",
+   "company": "Solenis",
+   "title": "Su Şartlandırma ve Arıtma Kimyasalları Satış Müdürü (F&B) – Marmara/İzmir",
+   "location": "3 Locations",
+   "posted": "",
+   "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Bursa-Trkiye/Su-artlandrma-ve-Artma-Kimyasallar-Sat-Mdr--F-B----Marmara-zmir_R0034693",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-18T22:01:56+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Müdür",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 31,
+   "eng": false
+  },
   {
    "id": "wd:boeing:JR2026532313",
    "company": "Boeing",
@@ -113,6 +299,33 @@
    "eng": false
   },
   {
+   "id": "wd:solenis:Gebze, Türkiye",
+   "company": "Solenis",
+   "title": "Likit Dolum Personeli - Gebze",
+   "location": "Gebze, Türkiye",
+   "posted": "",
+   "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Gebze-Trkiye/Likit-Dolum-Personeli---Gebze_R0031635",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-18T17:44:20+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
    "id": "wd:hpe:1219116",
    "company": "HPE",
    "title": "Key Account Manager - Vodafone Turkey",
@@ -141,33 +354,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:solenis:Gebze, Türkiye",
-   "company": "Solenis",
-   "title": "Likit Dolum Personeli - Gebze",
-   "location": "Gebze, Türkiye",
-   "posted": "",
-   "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Gebze-Trkiye/Likit-Dolum-Personeli---Gebze_R0031635",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-18T17:44:20+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
    "eng": false
   },
   {
@@ -1701,6 +1887,56 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR166836",
+   "company": "ICON",
+   "title": "Clinical Research Associate II",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Research-Associate-II_JR166836",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:cisco:2033129",
+   "company": "Cisco",
+   "title": "Account Executive - Portfolio - Turkey",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Account-Executive---Portfolio---Turkey_2033129",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 16,
+   "eng": false
+  },
+  {
    "id": "wd:hpe:1219624",
    "company": "HPE",
    "title": "Category Manager - Storage",
@@ -1782,56 +2018,6 @@
    "eng": false
   },
   {
-   "id": "wd:icon:JR166836",
-   "company": "ICON",
-   "title": "Clinical Research Associate II",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Research-Associate-II_JR166836",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:cisco:2033129",
-   "company": "Cisco",
-   "title": "Account Executive - Portfolio - Turkey",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Account-Executive---Portfolio---Turkey_2033129",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 16,
-   "eng": false
-  },
-  {
    "id": "amazon:10627777",
    "company": "Amazon / AWS",
    "title": "Area Manager I, Fulfilment Center Operations",
@@ -1862,55 +2048,6 @@
    ],
    "role": "Operasyon & Tedarik",
    "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "wd:medtronic:R78167",
-   "company": "Medtronic",
-   "title": "Senior Training & Education Manager",
-   "location": "Istanbul, Istanbul, Türkiye, Ho Chi Minh City, Ho Chi Minh City, Vietnam, Seoul, Seoul, Korea, Petaling Jaya, Selangor, Malaysia, Cairo, Cairo, Egypt",
-   "posted": "2026-12-18",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Senior-Training---Education-Manager_R78167",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    },
-    {
-     "t": "%50 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Travel requirement: +50% to support physician education programs, training events, customer engagements, and key regional meetings",
-    "Required Knowledge and Experience:",
-    "Bachelor's degree with 10+ years of experience OR Master's degree with 8+ years of experience in Training & Education, healthcare, medical devices, life sciences, or a related commercial education environment",
-    "Experience designing and delivering education programs for Healthcare Professionals (HCPs) across multiple countries or regions",
-    "Experience partnering with physicians, KOLs, and cross-functional stakeholders to execute education and capability-building initiatives"
-   ],
-   "role": "Diğer",
-   "cv": 30,
    "eng": false
   },
   {
@@ -2084,23 +2221,23 @@
    "eng": false
   },
   {
-   "id": "wd:mastercard:R-293807",
-   "company": "Mastercard",
-   "title": "Manager, Fraud Attack Response & Insights - EEMEA",
-   "location": "Besiktas, Istanbul Turkey",
+   "id": "wd:medtronic:R78167",
+   "company": "Medtronic",
+   "title": "Senior Training & Education Manager",
+   "location": "5 Locations",
    "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Fraud-Attack-Response---Insights---EEMEA_R-293807",
-   "sector": "Bankacılık & Finans",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Senior-Training---Education-Manager_R78167",
+   "sector": "Medikal Cihaz",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "İstanbul dışı",
+     "k": "bad"
     },
     {
-     "t": "Başlık: Manager",
+     "t": "Başlık: Senior",
      "k": "bad"
     },
     {
@@ -2110,35 +2247,8 @@
    ],
    "years": null,
    "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:citi:261013924",
-   "company": "Citi",
-   "title": "Payments Product Lead, Vice President",
-   "location": "Istanbul  Turkey",
-   "posted": "",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
+   "role": "Diğer",
+   "cv": 30,
    "eng": false
   },
   {
@@ -2219,6 +2329,64 @@
    "eng": false
   },
   {
+   "id": "wd:mastercard:R-293807",
+   "company": "Mastercard",
+   "title": "Manager, Fraud Attack Response & Insights - EEMEA",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Fraud-Attack-Response---Insights---EEMEA_R-293807",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:citi:261013924",
+   "company": "Citi",
+   "title": "Payments Product Lead, Vice President",
+   "location": "Istanbul  Turkey",
+   "posted": "",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "sr:BoschGroup:744000166875548",
    "company": "Bosch",
    "title": "Smart Start Logistics Engineer",
@@ -2276,84 +2444,6 @@
    ],
    "role": "Diğer",
    "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:jj:R-114029",
-   "company": "Johnson & Johnson",
-   "title": "J&J Electrophysiology - Field Product Manager, Emerging Markets",
-   "location": "Istanbul, Turkey",
-   "posted": "2026-12-11",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/J-J-Electrophysiology---Field-Product-Manager--Emerging-Markets_R-114029",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "%50 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "For more than 30 years, we’ve been the global market leader in the science and technology of cardiac arrythmia treatment",
-    "Degree in engineering or life science",
-    "Three (3) to five (5) years’ experience in the Electrophysiology Field in clinical role",
-    "Analytical thinking: systematic gathering, organizing and synthesizing of relevant information Strong project management experience in managing expectations of internal and external partners, including gathering delivera",
-    "Experienced trainer"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:msd:R428656",
-   "company": "MSD",
-   "title": "Associate Director, Safety & Environment",
-   "location": "USA - New Jersey - Rahway, IRL - Dublin - Leopardstown (Red Oak), SGP - Singapore - Singapore (50 Tuas West Dr), TUR - Istanbul - Istanbul (Levent), USA - Pennsylvania - West Point (United States of America)",
-   "posted": "2026-12-11",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Safety---Environment_R428656-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Extensive, progressively responsible process-safety experience in chemical, pharmaceutical, biochemical, petrochemical, manufacturing, or related process industries",
-    "Direct experience leading or participating in process hazard analysis, particularly HAZOP, and implementing process-safety program elements in a complex global organization",
-    "Bachelor's degree in a related field required",
-    "Master's degree preferred",
-    "We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds"
-   ],
-   "role": "Diğer",
-   "cv": 21,
    "eng": false
   },
   {
@@ -2458,13 +2548,13 @@
    "eng": true
   },
   {
-   "id": "garanti:0000007569",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Kıdemli Yatırım Ürünleri Yönetmeni - Levent Prime Yatırım Şubesi (Garanti BBVA Yatırım)",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-11-25",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007651/0000007569/kidemli-yatirim-urunleri-yonetmeni---levent-prime-yatirim-subesi",
-   "sector": "Bankacılık & Finans",
+   "id": "wd:jj:R-114029",
+   "company": "Johnson & Johnson",
+   "title": "J&J Electrophysiology - Field Product Manager, Emerging Markets",
+   "location": "Istanbul, Turkey",
+   "posted": "2026-12-11",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/J-J-Electrophysiology---Field-Product-Manager--Emerging-Markets_R-114029",
+   "sector": "Medikal Cihaz",
    "first_seen": "2026-12-14T05:52:59+00:00",
    "applied": false,
    "fit": false,
@@ -2474,28 +2564,65 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Kıdemli",
+     "t": "Başlık: Manager",
      "k": "bad"
     },
     {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
     },
     {
-     "t": "5+ yıl deneyim",
+     "t": "%50 seyahat",
      "k": "bad"
     }
    ],
-   "years": 5,
+   "years": null,
    "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "Üniversitelerin lisans bölümlerinden mezun olmak",
-    "Yatırım ürünleri veya ilgili alanlarda minimum 5 yıl çalışma deneyimine sahip olmak",
-    "SPF Düzey 3 Lisansına sahip olmak"
+    "For more than 30 years, we’ve been the global market leader in the science and technology of cardiac arrythmia treatment",
+    "Degree in engineering or life science",
+    "Three (3) to five (5) years’ experience in the Electrophysiology Field in clinical role",
+    "Analytical thinking: systematic gathering, organizing and synthesizing of relevant information Strong project management experience in managing expectations of internal and external partners, including gathering delivera",
+    "Experienced trainer"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:msd:R428656",
+   "company": "MSD",
+   "title": "Associate Director, Safety & Environment",
+   "location": "USA - New Jersey - Rahway, IRL - Dublin - Leopardstown (Red Oak), SGP - Singapore - Singapore (50 Tuas West Dr), TUR - Istanbul - Istanbul (Levent), USA - Pennsylvania - West Point (United States of America)",
+   "posted": "2026-12-11",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Safety---Environment_R428656-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Extensive, progressively responsible process-safety experience in chemical, pharmaceutical, biochemical, petrochemical, manufacturing, or related process industries",
+    "Direct experience leading or participating in process hazard analysis, particularly HAZOP, and implementing process-safety program elements in a complex global organization",
+    "Bachelor's degree in a related field required",
+    "Master's degree preferred",
+    "We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds"
    ],
    "role": "Diğer",
-   "cv": 8,
+   "cv": 21,
    "eng": false
   },
   {
@@ -2590,33 +2717,6 @@
    "eng": true
   },
   {
-   "id": "wd:mastercard:R-294167",
-   "company": "Mastercard",
-   "title": "Director, B2B Services Development",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-11T07:43:25+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:hitachi:R0153958",
    "company": "Hitachi",
    "title": "Electrical Design Engineer",
@@ -2641,6 +2741,33 @@
    "req": [],
    "role": "Mühendislik & Proje",
    "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:mastercard:R-294167",
+   "company": "Mastercard",
+   "title": "Director, B2B Services Development",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-11T07:43:25+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 13,
    "eng": false
   },
   {
@@ -2682,6 +2809,43 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 8,
+   "eng": false
+  },
+  {
+   "id": "wd:boeing:JR2026524084",
+   "company": "Boeing",
+   "title": "Payroll Specialist",
+   "location": "TUR - Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-10",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/TUR---Istanbul-Turkey/Payroll-Specialist_JR2026524084-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Payroll",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "The Payroll Specialist is an experienced hands‑on payroll professional hired to execute and support payroll processes for Turkey (and other smaller payrolls in the region Kenya, Morocco, Ethiopia, South Africa, Azerbaija",
+    "Customer‑focused with commitment to delivering a positive employee and stakeholder experience",
+    "Basic Qualifications (Required Skills/Experience)",
+    "5+ years hands‑on payroll experience with demonstrated experience supporting Turkish & other regional payrolls",
+    "3+ years of practical experience with at least one global payroll platform and vendor‑managed payroll environments (CloudPay, PWC Workday and ServiceNow)"
+   ],
+   "role": "Diğer",
+   "cv": 23,
    "eng": false
   },
   {
@@ -2808,33 +2972,6 @@
    "req": [],
    "role": "Diğer",
    "cv": 37,
-   "eng": false
-  },
-  {
-   "id": "wd:boeing:JR2026524084",
-   "company": "Boeing",
-   "title": "Payroll Specialist",
-   "location": "TUR - Istanbul, Turkey",
-   "posted": "",
-   "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/TUR---Istanbul-Turkey/Payroll-Specialist_JR2026524084-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-11T06:11:45+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Payroll",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 23,
    "eng": false
   },
   {
@@ -2965,12 +3102,53 @@
    "eng": false
   },
   {
-   "id": "wd:pfizer:4969222",
+   "id": "wd:coke:R-150033",
+   "company": "Coca-Cola",
+   "title": "Senior Director, Channel Development",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-12-11",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Director--Channel-Development_R-150033",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Experience & Capabilities",
+    "·   10+ years in commercial strategy, channel development, shopper marketing or commercial execution",
+    "·   Experience influencing cross-functional teams, franchise operations and bottling partners in complex organizations",
+    "Travel Required:",
+    "We believe that our culture is one of the reasons our company continues to thrive after 130+ years"
+   ],
+   "role": "Diğer",
+   "cv": 8,
+   "eng": false
+  },
+  {
+   "id": "wd:pfizer:4969187",
    "company": "Pfizer",
-   "title": "Senior Manager, Internal Medicine Real-World Evidence Scientist / Epidemiologist",
-   "location": "Poland - Warsaw, Mexico - Mexico City, Japan - Tokyo, Greece - Thessaloniki Pylaia, Greece-Thessaloniki Chortiatis, Denmark - Ballerup, Czech Republic - Prague, Croatia - Zagreb, Turkey - Istanbul, Greece - Athens - N. Psychiko, Costa Rica - San Jose, Brazil - São Paulo, Germany - Berlin, Peru - Lima, South Africa - Johannesburg, China - Shanghai - Shanghai, Romania - Bucharest, Argentina - Buenos Aires, Lithuania - Lithuania, Portugal - Lisbon, Slovakia - Bratislava, Korea, Republic of - Seoul, Serbia - Belgrade, Netherlands - Capelle Ad Ijssel, Australia - New South Wales - Sydney, Spain - Madrid",
+   "title": "Senior Manager, I&I Real-World Evidence Scientist/Epidemiologist ",
+   "location": "Poland - Warsaw, Mexico - Mexico City, Japan - Tokyo, Greece - Thessaloniki Pylaia, Greece-Thessaloniki Chortiatis, Denmark - Ballerup, Czech Republic - Prague, Croatia - Zagreb, Turkey - Istanbul, Greece - Athens - N. Psychiko, Brazil - São Paulo, Costa Rica - San Jose, Germany - Berlin, Peru - Lima, China - Shanghai - Shanghai, South Africa - Johannesburg, Lithuania - Lithuania, Argentina - Buenos Aires, Romania - Bucharest, Colombia - Bogota, Slovakia - Bratislava, Portugal - Lisbon, Korea, Republic of - Seoul, Serbia - Belgrade, Netherlands - Capelle Ad Ijssel, Australia - New South Wales - Sydney, Spain - Madrid",
    "posted": "2026-12-09",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Internal-Medicine-Real-World-Evidence-Scientist---Epidemiologist_4969222",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--I-I-Real-World-Evidence-Scientist-Epidemiologist-_4969187",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
    "applied": false,
@@ -3039,12 +3217,12 @@
    "eng": false
   },
   {
-   "id": "wd:pfizer:4969187",
+   "id": "wd:pfizer:4969222",
    "company": "Pfizer",
-   "title": "Senior Manager, I&I Real-World Evidence Scientist/Epidemiologist ",
-   "location": "27 Locations",
+   "title": "Senior Manager, Internal Medicine Real-World Evidence Scientist / Epidemiologist",
+   "location": "26 Locations",
    "posted": "",
-   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--I-I-Real-World-Evidence-Scientist-Epidemiologist-_4969187",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Poland---Warsaw/Senior-Manager--Internal-Medicine-Real-World-Evidence-Scientist---Epidemiologist_4969222",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-10T06:24:26+00:00",
    "applied": false,
@@ -3090,37 +3268,6 @@
    "req": [],
    "role": "Diğer",
    "cv": 27,
-   "eng": false
-  },
-  {
-   "id": "wd:coke:R-150033",
-   "company": "Coca-Cola",
-   "title": "Senior Director, Channel Development",
-   "location": "Turkey - Istanbul",
-   "posted": "",
-   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Director--Channel-Development_R-150033",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-10T06:24:26+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 13,
    "eng": false
   },
   {
@@ -3565,77 +3712,6 @@
    "eng": false
   },
   {
-   "id": "wd:solenis:R0034693",
-   "company": "Solenis",
-   "title": "Su Şartlandırma ve Arıtma Kimyasalları Satış Müdürü (F&B) – Marmara/İzmir",
-   "location": "Bursa, Türkiye, Izmir, Türkiye, Istanbul, Türkiye",
-   "posted": "2026-12-03",
-   "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Bursa-Trkiye/Su-artlandrma-ve-Artma-Kimyasallar-Sat-Mdr--F-B----Marmara-zmir_R0034693",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Müdür",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Üniversitelerin Kimya Mühendisliği, Endüstriyel Kimya veya Çevre Mühendisliği bölümlerinden mezun",
-    "Gida üretim tesislerinde endüstriyel su şartlandırma kimyasalları satışında ve saha uygulamalarında en az 5 yıl deneyim sahibi",
-    "Global gıda firmalarıyla iletişim, teknik literatür ve MSDS/SDS takibi için tercih eden düzeyde İngilizce bilen",
-    "B tipi sürücü belgesine sahip, aktif olarak araç kullanan ve seyahat engeli bulunmayan"
-   ],
-   "role": "Satış & Presales",
-   "cv": 36,
-   "eng": true
-  },
-  {
-   "id": "wd:solenis:R0034834",
-   "company": "Solenis",
-   "title": "Export Operations Specialist - Atasehir",
-   "location": "Istanbul, Türkiye",
-   "posted": "2026-11-23",
-   "url": "https://solenis.wd1.myworkdayjobs.com/Solenis/job/Istanbul-Trkiye/Export-Operations-Specialist---Atasehir_R0034834",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Bachelor’s degree in Logistics, International Trade, Business Administration , or a related field",
-    "2–5 years of experience in export operations or international logistics",
-    "Good command of English (written and spoken)"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:zeissgroup:JR_1054967",
    "company": "ZEISS",
    "title": "Field Service Specialist",
@@ -3747,33 +3823,6 @@
    "eng": true
   },
   {
-   "id": "wd:msd:R431170",
-   "company": "MSD",
-   "title": "Kıdemli Ürün Uzmanı Ruminant, Diyarbakır",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/TUR---Istanbul---Istanbul-Levent/Kdemli-rn-Uzman-Ruminant--Diyarbakr_R431170-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Kıdemli",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:tsys:R0075893",
    "company": "Global Payments",
    "title": "Mobile Android Developer",
@@ -3802,6 +3851,33 @@
    "req": [],
    "role": "Diğer",
    "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:msd:R431170",
+   "company": "MSD",
+   "title": "Kıdemli Ürün Uzmanı Ruminant, Diyarbakır",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/TUR---Istanbul---Istanbul-Levent/Kdemli-rn-Uzman-Ruminant--Diyarbakr_R431170-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Kıdemli",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
    "eng": false
   },
   {
@@ -3946,118 +4022,6 @@
    "eng": true
   },
   {
-   "id": "wd:abbott:31169156",
-   "company": "Abbott",
-   "title": "Sr. Financial Analyst / Financial Analyst",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-12-07",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "University degree in Engineering, Economics, Business Administration or related disciplines",
-    "2-4 years’ experience in financial planning and analysis, with general accounting principles knowledge",
-    "Fluency in English, both in verbal and written communication",
-    "TRAVEL:"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:abbott:31169157",
-   "company": "Abbott",
-   "title": "Tıbbi Satış Temsilcisi- Bursa",
-   "location": "Türkiye - Istanbul",
-   "posted": "2026-12-07",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi--Bursa_31169157",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Üniversite veya Yüksekokul mezunu",
-    "Sağlık sektöründe minimum 2 yıl satış tecrübesine sahip",
-    "Minimum 2 yıl aktif sürüş deneyimi olan",
-    "Seyahat engeli bulunmayan",
-    "TRAVEL:"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:abbott:31169309",
-   "company": "Abbott",
-   "title": "Marketing Trainee (1 Year Contract)",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-12-07",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Marketing-Trainee--1-Year-Contract-_31169309-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Trainee",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Bachelor’s degree",
-    "Excellent command of English both in writing and speaking",
-    "TRAVEL:"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:carrier:30223865",
    "company": "Carrier",
    "title": "IT Support Responsible",
@@ -4173,6 +4137,60 @@
    "eng": false
   },
   {
+   "id": "wd:abbott:31169156",
+   "company": "Abbott",
+   "title": "Sr. Financial Analyst / Financial Analyst",
+   "location": "Türkiye - İstanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31169157",
+   "company": "Abbott",
+   "title": "Tıbbi Satış Temsilcisi- Bursa",
+   "location": "Türkiye - Istanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi--Bursa_31169157",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "wd:ing:REQ-10125306",
    "company": "ING",
    "title": "Test Automation Engineer",
@@ -4261,47 +4279,6 @@
    ],
    "role": "Klinik Araştırma",
    "cv": 32,
-   "eng": false
-  },
-  {
-   "id": "wd:mdlz:R-183774",
-   "company": "Mondelez",
-   "title": "Senior Analyst Internal Controls (F/M/X)",
-   "location": "Bucharest, Romania, Athens, Greece, Budapest, Hungary, Sofia, Bulgaria, Belgrade, Serbia, Istanbul, Turkey, Warsaw, Poland, Bratislava, Slovak Republic",
-   "posted": "2026-12-04",
-   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "You will bring experience and knowledge in:",
-    "BUSINESS ACUMEN and a general understanding of business practices along with relevant external/internal audit experience in a Big Four accounting firm and/or in a large global corporation",
-    "The final offer will depend on the skills and previous experience of the candidate",
-    "Education : Bachelor’s degree in accounting, Finance, Business Administration, or a related field",
-    "Master's degree preferred"
-   ],
-   "role": "Diğer",
-   "cv": 16,
    "eng": false
   },
   {
@@ -4463,6 +4440,33 @@
    "role": "Satış & Presales",
    "cv": 40,
    "eng": true
+  },
+  {
+   "id": "wd:mdlz:R-183774",
+   "company": "Mondelez",
+   "title": "Senior Analyst Internal Controls (F/M/X)",
+   "location": "8 Locations",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
   },
   {
    "id": "wd:novartis:REQ-10094517",
@@ -8528,88 +8532,6 @@
    "eng": true
   },
   {
-   "id": "wd:jci:WD30283189",
-   "company": "Johnson Controls",
-   "title": "HVAC Sales Executive - Marmara Region",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-11-26",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/HVAC-Sales-Executive---Marmara-Region_WD30283189",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Collaborate with internal engineering, operations, and service teams to deliver exceptional customer experiences",
-    "Bachelor's Degree in Mechanical Engineering or a related discipline",
-    "Minimum 5 years of successful sales experience within the HVAC industry",
-    "Proven experience in developing new business and acquiring new customers",
-    "Fluent English skills, both written and spoken"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:mdlz:R-182154",
-   "company": "Mondelez",
-   "title": "Senior Project Specialist / Product Change Management (PCM Specialist), Russian & English Speaking",
-   "location": "Almaty, Kazakhstan, Istanbul, Turkey",
-   "posted": "2026-11-26",
-   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Almaty-Kazakhstan/PCM-Senior-Specialist--Russian---English-Speaking-_R-182154-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Russian şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "A desire to drive your future and accelerate your career and the following experience and knowledge:",
-    "Proven experience in project management methodology",
-    "University degree (accounting/finance, marketing, logistics, engineering, quality, food science, operations, etc",
-    "Preferably 3 - 4+ years' of professional experience in a consumer products environment, typically with supply chain / manufacturing / procurement / R&D / marketing / customer development / project management",
-    "Fluent in Russian & English - both written and spoken"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 38,
-   "eng": true
-  },
-  {
    "id": "wd:maersk:R199833",
    "company": "Maersk",
    "title": "Finops Agent",
@@ -8637,46 +8559,6 @@
    ],
    "role": "Diğer",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:hpe:1218562",
-   "company": "HPE",
-   "title": "Partner Business Manager",
-   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Education and Experience:",
-    "University or Bachelor's degree preferred, or equivalent experience",
-    "Typically 6-10+ years of selling experience at end-user account or partner level",
-    "Experience selling to partners in a complex environment"
-   ],
-   "role": "Diğer",
-   "cv": 11,
    "eng": false
   },
   {
@@ -8741,6 +8623,46 @@
    "eng": false
   },
   {
+   "id": "wd:hpe:1218562",
+   "company": "HPE",
+   "title": "Partner Business Manager",
+   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Education and Experience:",
+    "University or Bachelor's degree preferred, or equivalent experience",
+    "Typically 6-10+ years of selling experience at end-user account or partner level",
+    "Experience selling to partners in a complex environment"
+   ],
+   "role": "Diğer",
+   "cv": 11,
+   "eng": false
+  },
+  {
    "id": "sr:BoschGroup:744000163386384",
    "company": "Bosch",
    "title": "Foreign Trade Smart Start - Gebze",
@@ -8768,47 +8690,6 @@
    ],
    "role": "Diğer",
    "cv": 31,
-   "eng": true
-  },
-  {
-   "id": "wd:jci:WD30285992",
-   "company": "Johnson Controls",
-   "title": "Sales Account Manager – BMS & Controls",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-11-24",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sales-Account-Manager---BMS---Controls_WD30285992",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Bachelor's Degree in Electrical Engineering, Mechanical Engineering, Electronics Engineering, or a related technical field",
-    "Proven experience in Building Management Systems (BMS), Building Automation, Controls, or related industries",
-    "Strong sales and business development experience within multinational or technology-driven organizations",
-    "Experience working with channel partners, distributors, or system integrators",
-    "Fluency in English and Turkish"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
    "eng": true
   },
   {
@@ -9115,47 +8996,6 @@
    "eng": true
   },
   {
-   "id": "wd:mdlz:R-180560",
-   "company": "Mondelez",
-   "title": "Senior Legal Counsel Turkiye & Eurasia",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-11-03",
-   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Istanbul-Turkey/Senior-Legal-Counsel-Turkiye---Eurasia_R-180560-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "You advise the business on risk, anticipating and addressing internal and external factors, and applying your legal specialty area experience to collaborate with other legal colleagues to address legal issues or concerns",
-    "Excellent verbal and written communication skills in English",
-    "Experience working across multiple jurisdictions",
-    "University Degree in Law",
-    "10+ years of practical experience as a legal consultant/counsel in an international company"
-   ],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:analogdevices:R268143",
    "company": "Analog Devices",
    "title": "Engineer, Firmware Engineering",
@@ -9280,40 +9120,6 @@
    "role": "Diğer",
    "cv": 41,
    "eng": true
-  },
-  {
-   "id": "wd:mdlz:R-177615",
-   "company": "Mondelez",
-   "title": "Commercial Category Lead (F/M/X)",
-   "location": "Warsaw, Poland, Athens, Greece, Bucharest, Romania, Istanbul, Turkey",
-   "posted": "2026-10-28",
-   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Warsaw-Poland/Commercial-Category-Lead--F-M-X-_R-177615",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "A desire to drive your future and accelerate your career and the following experience and knowledge:",
-    "Proven experience in the fast-moving consumer goods field is a distinct advantage"
-   ],
-   "role": "Satış & Presales",
-   "cv": 13,
-   "eng": false
   },
   {
    "id": "sr:BoschGroup:744000157733324",
@@ -10060,6 +9866,153 @@
    "eng": true
   },
   {
+   "id": "wd:jci:WD30283189",
+   "company": "Johnson Controls",
+   "title": "HVAC Sales Executive - Marmara Region",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/HVAC-Sales-Executive---Marmara-Region_WD30283189",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 31,
+   "eng": false
+  },
+  {
+   "id": "wd:jci:WD30285992",
+   "company": "Johnson Controls",
+   "title": "Sales Account Manager – BMS & Controls",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sales-Account-Manager---BMS---Controls_WD30285992",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 31,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-180560",
+   "company": "Mondelez",
+   "title": "Senior Legal Counsel Turkiye & Eurasia",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Istanbul-Turkey/Senior-Legal-Counsel-Turkiye---Eurasia_R-180560-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-182154",
+   "company": "Mondelez",
+   "title": "Senior Project Specialist / Product Change Management (PCM Specialist), Russian & English Speaking",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Almaty-Kazakhstan/PCM-Senior-Specialist--Russian---English-Speaking-_R-182154-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 28,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-177615",
+   "company": "Mondelez",
+   "title": "Commercial Category Lead (F/M/X)",
+   "location": "4 Locations",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Warsaw-Poland/Commercial-Category-Lead--F-M-X-_R-177615",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:analogdevices:R266068",
    "company": "Analog Devices",
    "title": "Senior Product Engineer - RF",
@@ -10482,29 +10435,6 @@
    "eng": false
   },
   {
-   "id": "wd:stryker:R577930",
-   "company": "Stryker",
-   "title": "Associate Mako Product Specialist",
-   "location": "Istanbul, Türkiye",
-   "posted": "",
-   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Associate-Mako-Product-Specialist_R577930",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T14:02:29+00:00",
-   "applied": true,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 70,
-   "eng": false
-  },
-  {
    "id": "wd:novartis:REQ-10090405",
    "company": "Novartis",
    "title": "Satış Temsilcisi — Onkoloji (İstanbul Anadolu)",
@@ -10790,6 +10720,29 @@
    "eng": false
   },
   {
+   "id": "wd:stryker:R577930",
+   "company": "Stryker",
+   "title": "Associate Mako Product Specialist",
+   "location": "Istanbul, Türkiye",
+   "posted": "",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Associate-Mako-Product-Specialist_R577930",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": true,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 70,
+   "eng": false
+  },
+  {
    "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100537EXTERNALENGLOBAL",
    "company": "Siemens Healthineers",
    "title": "Part Time - Business Administration Professional",
@@ -10821,45 +10774,6 @@
     "As a leader in medical technology, we constantly push the boundaries to create better outcomes and experiences for patients, no matter where they live or what health issues they are facing"
    ],
    "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:alcon:R-2026-47238",
-   "company": "Alcon",
-   "title": "Sr.Associate, Surgical Field Sales",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-11-12",
-   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr.",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "·        Minimum 3 years of experience in Medical Devices Sales",
-    "·        Ophthalmology experience would be an advantage",
-    "·        Fluent English and Turkish (Written and spoken)"
-   ],
-   "role": "Teknik Servis & Destek",
    "cv": 40,
    "eng": false
   },
@@ -11000,6 +10914,37 @@
    "eng": false
   },
   {
+   "id": "wd:alcon:R-2026-47238",
+   "company": "Alcon",
+   "title": "Sr.Associate, Surgical Field Sales",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "wd:mastercard:R-294318",
    "company": "Mastercard",
    "title": "Director, Eastern Europe Division Lead, Security Solutions",
@@ -11031,85 +10976,11 @@
    "eng": false
   },
   {
-   "id": "wd:abbott:31168815",
-   "company": "Abbott",
-   "title": "Senior Product Manager",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-12-01",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Senior-Product-Manager_31168815",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:38:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Minimum 3-5 years of experience in pharmaceutical/healthcare industry, with a proven track record in product/brand management,",
-    "Prior experience in Specialty Care or other specialized therapeutic areas (e",
-    "Experienced in development of brand strategy,",
-    "Experience in launching a brand for the sales team, executive committee",
-    "Excellent command of English,"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:abbott:31166978",
-   "company": "Abbott",
-   "title": "Field Technical Engineer - Istanbul",
-   "location": "Türkiye - Istanbul",
-   "posted": "2026-11-09",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Field-Technical-Engineer---Istanbul_31166978",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:38:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "%50 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "·         Bachelor’s Degree in in biomedical engineer, biological, medical and physics sciences",
-    "·         Recent graduate or early-career professional (0-2 years of experience)",
-    "·         Experience in attending cases in the Operating Room is an advantage",
-    "·         Proficiency in English",
-    "·         Willingness to travel (50% of the time)"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:abbott:31166518",
    "company": "Abbott",
    "title": "Third Party Manufacturer QA Sr.Associate (TPM QA )",
    "location": "Türkiye - İstanbul",
-   "posted": "2026-11-04",
+   "posted": "",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-QA-SrAssociate--TPM-QA--_31166518",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
@@ -11123,38 +10994,20 @@
     {
      "t": "Başlık: Sr.",
      "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%40 seyahat",
-     "k": "warn"
     }
    ],
-   "years": 5,
-   "req": [
-    "Bachelor’s degree in pharmacy, Chemistry, Chemical Engineering, or a related scientific discipline",
-    "Minimum 5-7 years of experience in Quality Assurance (QA), Quality Control (QC), and/or pharmaceutical manufacturing within a GMP-regulated environment",
-    "Proficiency in written and spoken English, including technical documentation and report writing",
-    "Willingness and flexibility to travel domestically and internationally up to 40 % of the time",
-    "TRAVEL:"
-   ],
+   "years": null,
+   "req": [],
    "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
+   "cv": 30,
+   "eng": false
   },
   {
    "id": "wd:abbott:31166517",
    "company": "Abbott",
    "title": "Third Party Manufacturer and Technical Transfer QA Manager– EMEA",
    "location": "Türkiye - İstanbul",
-   "posted": "2026-11-04",
+   "posted": "",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-and-Technical-Transfer-QA-Manager--EMEA_31166517",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
@@ -11168,35 +11021,21 @@
     {
      "t": "Başlık: Manager",
      "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%40 seyahat",
-     "k": "warn"
     }
    ],
-   "years": 10,
-   "req": [
-    "10+ years of supervisory experience in Quality Assurance, Operations, or Pharmaceutical Engineering, including a minimum of 5 years of experience in Quality Assurance and/or Quality Control functions",
-    "Extensive experience with cGMP requirements, quality management systems, team leadership, and Quality Assurance/Quality Control management for sterile and non-sterile pharmaceutical products",
-    "Excellent written and verbal communication skills in English, including technical report writing",
-    "Willingness and ability to travel up to 40% of the time",
-    "TRAVEL:"
-   ],
+   "years": null,
+   "req": [],
    "role": "Kalite & Regülasyon",
-   "cv": 40,
+   "cv": 30,
    "eng": false
   },
   {
-   "id": "wd:abbott:31159634",
+   "id": "wd:abbott:31168815",
    "company": "Abbott",
-   "title": "Tıbbi Satış Temsilcisi – Genel Başvuru",
-   "location": "Türkiye - Istanbul",
-   "posted": "2026-08-19",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi---Genel-Bavuru_31159634",
+   "title": "Senior Product Manager",
+   "location": "Türkiye - İstanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Senior-Product-Manager_31168815",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:38:38+00:00",
    "applied": false,
@@ -11207,24 +11046,14 @@
      "k": "ok"
     },
     {
-     "t": "Rol alanı uymuyor",
+     "t": "Başlık: Senior",
      "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
     }
    ],
-   "years": 2,
-   "req": [
-    "Üniversite veya yüksekokul mezunu,",
-    "Sağlık sektöründe minimum 2 yıl satış deneyimine sahip,",
-    "Minimum 2 yıl aktif sürüş deneyimi olan,",
-    "Seyahat engeli bulunmayan,",
-    "TRAVEL:"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 30,
    "eng": false
   },
   {
@@ -11257,47 +11086,6 @@
    "role": "Bankacılık & Finans",
    "cv": 13,
    "eng": false
-  },
-  {
-   "id": "wd:danaher:R1321584",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-12-01",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "Arabic şartı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "You hold a bachelor’s degree in Biotechnology, Bioengineering, Life Sciences, Chemistry, Molecular Biology, or a related discipline",
-    "A degree in Business Administration combined with relevant technical product or applications experience is also suitable",
-    "You bring several years of customer-facing experience in life sciences or biotechnology, ideally as an Application Specialist, Product Specialist, Technical Sales Specialist , or in a distributor or key account role with",
-    "You have experience supporting customers or channel partners, following commercial opportunities, and working across sales, applications, and operations teams in a matrix organization",
-    "You are fluent in English, Arabic, and the relevant local language"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 40,
-   "eng": true
   },
   {
    "id": "wd:roche:202606-115076",
@@ -11374,6 +11162,47 @@
    "role": "Diğer",
    "cv": 30,
    "eng": false
+  },
+  {
+   "id": "wd:danaher:R1321584",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-01",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "Arabic şartı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "You hold a bachelor’s degree in Biotechnology, Bioengineering, Life Sciences, Chemistry, Molecular Biology, or a related discipline",
+    "A degree in Business Administration combined with relevant technical product or applications experience is also suitable",
+    "You bring several years of customer-facing experience in life sciences or biotechnology, ideally as an Application Specialist, Product Specialist, Technical Sales Specialist , or in a distributor or key account role with",
+    "You have experience supporting customers or channel partners, following commercial opportunities, and working across sales, applications, and operations teams in a matrix organization",
+    "You are fluent in English, Arabic, and the relevant local language"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:baxter:JR-214021",
