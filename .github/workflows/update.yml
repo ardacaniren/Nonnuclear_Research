@@ -19,7 +19,7 @@ concurrency:
 jobs:
   update:
     # Tarama kişisel bilgisayardaki runner'da yapılır (Workday, GitHub sunucularını engelliyor)
-    runs-on: self-hosted
+    runs-on: [self-hosted, ev]   # sadece ev bilgisayarindaki runner (etiket: ev)
     timeout-minutes: 150
     defaults:
       run:
