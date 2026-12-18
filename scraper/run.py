@@ -1,4 +1,5 @@
 """İş ilanı radarı — şirketlerin kendi kariyer sitelerinden İstanbul ilanlarını toplar.
+# bulut testi
 
 Çalıştırma:  python scraper/run.py
 Çıktı:       data/jobs.json  (ilanlar + "bana uygun" değerlendirmesi)
