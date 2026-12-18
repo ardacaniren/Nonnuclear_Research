@@ -1,5 +1,4 @@
 """İş ilanı radarı — şirketlerin kendi kariyer sitelerinden İstanbul ilanlarını toplar.
-# bulut testi
 
 Çalıştırma:  python scraper/run.py
 Çıktı:       data/jobs.json  (ilanlar + "bana uygun" değerlendirmesi)
@@ -39,7 +38,8 @@ DELAY = 1.5          # istekler arası bekleme (saniye)
 SOURCE_GAP = 2       # kaynaklar arası bekleme (saniye)
 TIMEOUT = 25
 MAX_PER_SOURCE = 150
-WORKERS = 8           # aynı anda taranan farklı sunucu sayısı  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
+WORKERS = 8           # aynı anda taranan farklı sunucu sayısı
+CLOUD = os.environ.get("RADAR_CLOUD") == "1"   # GitHub sunucusunda: Workday hız sınırına takılmamak için yavaş mod  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
 
 
 # ----------------------------------------------------------------------------- yardımcılar
@@ -73,16 +73,17 @@ class Http:
         self.last = time.time()
 
     def _send(self, method: str, url: str, **kw) -> requests.Response:
-        """429/503 gelirse bekleyip en fazla 4 kez dener."""
-        for attempt in range(2):
+        """429/503 gelirse bekleyip tekrar dener (bulutta daha sabırlı)."""
+        waits = (10, 30, 60) if CLOUD else (3,)
+        for attempt in range(len(waits) + 1):
             self._wait()
             r = self.s.request(method, url, timeout=TIMEOUT, **kw)
-            if r.status_code not in (429, 503) or attempt == 1:
+            if r.status_code not in (429, 503) or attempt == len(waits):
                 r.raise_for_status()
                 return r
             ra = r.headers.get("Retry-After", "")
-            wait = int(ra) if ra.isdigit() else 3
-            time.sleep(min(wait, 5))
+            wait = int(ra) if ra.isdigit() else waits[attempt]
+            time.sleep(min(wait, 90 if CLOUD else 5))
         r.raise_for_status()
         return r
 
@@ -904,6 +905,8 @@ def main() -> int:
         key = src.get("host") or (re.match(r"(?:https?://)?([^/]+)", src["url"]).group(1) if src["kind"] != "unknown" else "x")
         if src["kind"] in ("smartrecruiters", "lever", "greenhouse"):
             key = src["kind"]
+        if CLOUD and src["kind"] == "workday":
+            key = "workday"  # bulutta tüm Workday kaynakları tek sırada, yavaş
         lanes.setdefault(key, []).append(i)
 
     def run_lane(idx: list[int]) -> None:
