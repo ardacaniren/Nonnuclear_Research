@@ -915,6 +915,18 @@ def main() -> int:
             key = "workday"  # bulutta tüm Workday kaynakları tek sırada, yavaş
         lanes.setdefault(key, []).append(i)
 
+    # En son ne zaman başarıyla okunduğu (önceki status.json'dan); bulutta en eskiler önce denenir
+    last_ok = {}
+    try:
+        for x in json.loads((DATA / "status.json").read_text(encoding="utf-8")).get("sources", []):
+            lo = x.get("last_ok") or (x.get("checked") if x.get("ok") else "")
+            if lo:
+                last_ok[x["name"]] = lo
+    except Exception:
+        pass
+    if CLOUD and "workday" in lanes:
+        lanes["workday"].sort(key=lambda i: last_ok.get(sources[i]["name"], ""))
+
     def run_lane(idx: list[int]) -> None:
         http = Http()
         for n, i in enumerate(idx):
@@ -927,6 +939,7 @@ def main() -> int:
                 if st2["ok"]:
                     st, got, old = st2, got2, []
             with lock:
+                st["last_ok"] = stamp if st["ok"] else last_ok.get(sources[i]["name"], "")
                 status[i] = st
                 jobs.extend(got)
                 carried.extend(old)
