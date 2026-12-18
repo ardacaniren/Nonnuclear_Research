@@ -1,42 +1,45 @@
 {
- "updated": "2026-12-14T14:16:17+00:00",
+ "updated": "2026-12-18T11:23:05+00:00",
  "sources": [
   {
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 5,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs",
+   "kept": true
   },
   {
    "name": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 5,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://danaher.wd1.myworkdayjobs.com/wday/cxs/danaher/DanaherJobs/jobs",
+   "kept": true
   },
   {
    "name": "Baxter",
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 5,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs",
+   "kept": true
   },
   {
    "name": "Edwards Lifesciences",
    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -46,49 +49,51 @@
    "url": "https://careers.getinge.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 2,
    "error": "",
-   "debug": "http 200, 82481 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
+   "debug": "http 200, 82482 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
   },
   {
    "name": "Mindray",
    "url": "https://mindray.jobs.hr.cloud.sap",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 28327 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
+   "debug": "http 200, 28331 bayt, satır=0, başlık=Istanbul - Mindray Jobs"
   },
   {
    "name": "Johnson & Johnson",
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
-   "count": 4,
-   "error": ""
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
+   "count": 3,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs",
+   "kept": true
   },
   {
    "name": "Stryker",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 5,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs",
+   "kept": true
   },
   {
    "name": "Alcon",
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -98,38 +103,40 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "kept": true
   },
   {
    "name": "Abbott",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 8,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs",
+   "kept": true
   },
   {
    "name": "GE HealthCare",
    "url": "https://careers.gehealthcare.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
-   "debug": "ülke=['Türkiye'], csrf=var, toplam=3"
+   "debug": "ülke=['Türkiye'], csrf=var, toplam=2"
   },
   {
    "name": "Siemens Healthineers",
    "url": "https://careers.siemens-healthineers.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 4,
    "error": "",
@@ -140,7 +147,7 @@
    "url": "https://smithnephew.wd5.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -150,7 +157,7 @@
    "url": "https://careers.zimmerbiomet.com/us/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 1,
    "error": "",
@@ -161,17 +168,18 @@
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
-   "count": 3,
-   "error": ""
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
+   "count": 2,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs",
+   "kept": true
   },
   {
    "name": "STERIS",
    "url": "https://careers.steris.com/us/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -182,40 +190,40 @@
    "url": "https://careers.straumann.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": "",
-   "debug": "ülke=['Turkey'], csrf=var, toplam=5"
+   "debug": "ülke=['Turkey'], csrf=var, toplam=4"
   },
   {
    "name": "Sonova (Phonak, Advanced Bionics)",
    "url": "https://jobs.sonova.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "error": "",
-   "debug": "http 200, 43259 bayt, satır=3, başlık=Istanbul - Sonova AG Jobs"
+   "debug": "http 200, 41480 bayt, satır=2, başlık=Istanbul - Sonova AG Jobs"
   },
   {
    "name": "KARL STORZ",
    "url": "https://career.karlstorz.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 84200 bayt, satır=0, başlık=Istanbul - KARL STORZ Jobs"
+   "debug": "http 200, 84204 bayt, satır=0, başlık=Istanbul - KARL STORZ Jobs"
   },
   {
    "name": "Dentsply Sirona",
    "url": "https://careers.dentsplysirona.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -226,18 +234,18 @@
    "url": "https://careers.terumo-europe.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 77883 bayt, satır=0, başlık=Istanbul - terumoeuro Jobs"
+   "debug": "http 200, 77882 bayt, satır=0, başlık=Istanbul - terumoeuro Jobs"
   },
   {
    "name": "ResMed",
    "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -247,28 +255,29 @@
    "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/EXTERNAL_CAREER_SITE_USA/jobs",
+   "kept": false
   },
   {
    "name": "Boston Scientific",
    "url": "https://jobs.bostonscientific.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": "",
-   "debug": "http 200, 66149 bayt, satır=5, başlık=Istanbul - Boston Scientific Jobs"
+   "debug": "http 200, 67915 bayt, satır=6, başlık=Istanbul - Boston Scientific Jobs"
   },
   {
    "name": "Cardinal Health",
    "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -278,52 +287,54 @@
    "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs",
+   "kept": false
   },
   {
    "name": "Illumina",
    "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
   },
   {
    "name": "Elekta",
-   "url": "https://elekta.wd3.myworkdayjobs.com/Elekta_Careers",
+   "url": "https://elekta.wd3.myworkdayjobs.com/Elekta",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 1,
-   "error": "",
-   "debug": "Adres otomatik düzeltildi: https://elekta.wd3.myworkdayjobs.com/Elekta_Careers"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://elekta.wd3.myworkdayjobs.com/wday/cxs/elekta/Elekta/jobs",
+   "kept": true
   },
   {
    "name": "Convatec",
-   "url": "https://convatec.wd1.myworkdayjobs.com/Convatec",
+   "url": "https://convatec.wd3.myworkdayjobs.com/Convatec",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": "",
-   "debug": "Adres otomatik düzeltildi: https://convatec.wd1.myworkdayjobs.com/Convatec"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://convatec.wd3.myworkdayjobs.com/wday/cxs/convatec/Convatec/jobs",
+   "kept": false
   },
   {
    "name": "Integra LifeSciences",
-   "url": "https://integralife.wd1.myworkdayjobs.com/Careers",
+   "url": "https://integralife.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": "",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://integralife.wd1.myworkdayjobs.com/wday/cxs/integralife/Careers/jobs",
+   "kept": false,
    "debug": "Adres otomatik düzeltildi: https://integralife.wd1.myworkdayjobs.com/Careers"
   },
   {
@@ -331,7 +342,7 @@
    "url": "https://careers.emdgroup.com/us/en",
    "kind": "phenom",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 2,
    "error": "",
@@ -342,19 +353,20 @@
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
+   "kept": true
   },
   {
    "name": "Thermo Fisher",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": ""
   },
   {
@@ -362,99 +374,108 @@
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 19,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "kept": true
   },
   {
    "name": "AstraZeneca",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 11,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs",
+   "kept": true
   },
   {
    "name": "GSK",
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs",
+   "kept": false
   },
   {
    "name": "Pfizer",
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 2,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs",
+   "kept": true
   },
   {
    "name": "Sanofi",
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
+   "kept": false
   },
   {
    "name": "MSD",
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 2,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs",
+   "kept": true
   },
   {
    "name": "Amgen",
    "url": "https://amgen.wd1.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs",
+   "kept": false
   },
   {
    "name": "Bristol Myers Squibb",
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs",
+   "kept": true
   },
   {
    "name": "IQVIA",
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
-   "count": 24,
-   "error": ""
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
+   "count": 22,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs",
+   "kept": true
   },
   {
    "name": "ICON",
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -462,7 +483,7 @@
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 6,
    "error": ""
@@ -472,37 +493,40 @@
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parexel.wd1.myworkdayjobs.com/wday/cxs/parexel/Parexel_External_Careers/jobs",
+   "kept": false
   },
   {
    "name": "Fortrea",
    "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fortrea.wd1.myworkdayjobs.com/wday/cxs/fortrea/Fortrea/jobs",
+   "kept": false
   },
   {
    "name": "HP",
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "kept": false
   },
   {
    "name": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -512,27 +536,29 @@
    "url": "https://intel.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+   "kept": false
   },
   {
    "name": "Analog Devices",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 17,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+   "kept": true
   },
   {
    "name": "HPE",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 3,
    "error": ""
@@ -542,49 +568,53 @@
    "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs",
+   "kept": false
   },
   {
    "name": "Red Hat",
    "url": "https://redhat.wd5.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs",
+   "kept": false
   },
   {
    "name": "Motorola Solutions",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
+   "kept": false
   },
   {
    "name": "Equinix",
    "url": "https://equinix.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs",
+   "kept": true
   },
   {
    "name": "Bosch",
    "url": "BoschGroup",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 35,
+   "count": 37,
    "error": ""
   },
   {
@@ -592,7 +622,7 @@
    "url": "ServiceNow",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -602,48 +632,51 @@
    "url": "https://jobs.sap.com",
    "kind": "successfactors",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 451987 bayt, satır=0, başlık=Jobs | SAP Careers"
+   "debug": "http 200, 481163 bayt, satır=0, başlık=Open jobs | SAP Careers"
   },
   {
    "name": "Workday",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+   "kept": false
   },
   {
    "name": "Nvidia",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "kept": false
   },
   {
    "name": "Hitachi",
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 11,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs",
+   "kept": true
   },
   {
    "name": "Siemens (SR)",
    "url": "Siemens",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -653,7 +686,7 @@
    "url": "Turkcell",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -663,17 +696,18 @@
    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_Rockwell_Automation/jobs",
+   "kept": false
   },
   {
    "name": "Amazon / AWS",
    "url": "https://www.amazon.jobs",
    "kind": "amazon",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 24,
    "error": ""
@@ -683,7 +717,7 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 2,
    "error": ""
@@ -693,7 +727,7 @@
    "url": "https://boeing.wd1.myworkdayjobs.com/external_careers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -703,47 +737,51 @@
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 5,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://solenis.wd1.myworkdayjobs.com/wday/cxs/solenis/Solenis/jobs",
+   "kept": true
   },
   {
    "name": "3M",
    "url": "https://3m.wd1.myworkdayjobs.com/Search",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
+   "kept": false
   },
   {
    "name": "Shell",
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
+   "kept": false
   },
   {
    "name": "GE Vernova",
    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
+   "kept": true
   },
   {
    "name": "Baker Hughes",
    "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -753,9 +791,9 @@
    "url": "https://jci.wd5.myworkdayjobs.com/JCI",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
@@ -763,17 +801,18 @@
    "url": "https://carrier.wd5.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
-   "count": 6,
-   "error": ""
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
+   "count": 5,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs",
+   "kept": true
   },
   {
    "name": "Caterpillar",
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -783,19 +822,20 @@
    "url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs",
+   "kept": false
   },
   {
    "name": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
    "url": "https://www.kockariyerim.com",
    "kind": "koc",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": ""
   },
   {
@@ -803,59 +843,64 @@
    "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs",
+   "kept": true
   },
   {
    "name": "Coca-Cola",
    "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs",
+   "kept": true
   },
   {
    "name": "Mondelez",
    "url": "https://mdlz.wd3.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 6,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mdlz.wd3.myworkdayjobs.com/wday/cxs/mdlz/External/jobs",
+   "kept": true
   },
   {
    "name": "Unilever",
    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
+   "kept": true
   },
   {
    "name": "Procter & Gamble",
    "url": "https://pg.wd5.myworkdayjobs.com/1000",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 15,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs",
+   "kept": true
   },
   {
    "name": "Mastercard",
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": ""
   },
   {
@@ -863,9 +908,9 @@
    "url": "https://citi.wd5.myworkdayjobs.com/2",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
@@ -873,7 +918,7 @@
    "url": "Visa",
    "kind": "smartrecruiters",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -883,9 +928,9 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 32,
+   "count": 33,
    "error": ""
   },
   {
@@ -893,7 +938,7 @@
    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -903,37 +948,40 @@
    "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
+   "kept": false
   },
   {
    "name": "State Street",
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+   "kept": false
   },
   {
    "name": "PayPal",
    "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
+   "kept": false
   },
   {
    "name": "Allianz",
    "url": "Allianz",
    "kind": "smartrecruiters",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -943,17 +991,18 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 4,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs",
+   "kept": true
   },
   {
    "name": "Payoneer",
    "url": "payoneer",
    "kind": "greenhouse",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -963,9 +1012,9 @@
    "url": "https://kariyer.garantibbva.com.tr",
    "kind": "garanti",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -973,58 +1022,62 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/TSYS/jobs",
+   "kept": true
   },
   {
    "name": "İş Bankası",
    "url": "https://ik.isbank.com.tr/is-ilanlari-listesi",
    "kind": "isbank",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "SSLError: HTTPSConnectionPool(host='ik.isbank.com.tr', port=443): Max retries exceeded with url: /is-ilanlari-listesi (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] ",
+   "kept": false
   },
   {
    "name": "PwC",
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 2,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
+   "kept": true
   },
   {
    "name": "Maersk",
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers",
    "kind": "workday",
    "sector": "Lojistik",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+   "kept": true
   },
   {
    "name": "C.H. Robinson",
-   "url": "https://chrobinson.wd5.myworkdayjobs.com/chrobinson",
+   "url": "https://chrobinson.wd5.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Lojistik",
-   "checked": "2026-12-14T14:16:17+00:00",
-   "ok": true,
+   "checked": "2026-12-18T11:23:05+00:00",
+   "ok": false,
    "count": 0,
-   "error": "",
-   "debug": "Adres otomatik düzeltildi: https://chrobinson.wd5.myworkdayjobs.com/chrobinson"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/External/jobs",
+   "kept": false
   },
   {
    "name": "Dream Games",
    "url": "dreamgames",
    "kind": "greenhouse",
    "sector": "Oyun & Dijital",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -1034,7 +1087,7 @@
    "url": "https://jooble.org",
    "kind": "jooble",
    "sector": "Diğer (toplayıcı)",
-   "checked": "2026-12-14T14:16:17+00:00",
+   "checked": "2026-12-18T11:23:05+00:00",
    "ok": false,
    "count": 0,
    "error": "RuntimeError: JOOBLE_KEY tanımlı değil (README'deki adımlarla ücretsiz anahtar eklenebilir)",
