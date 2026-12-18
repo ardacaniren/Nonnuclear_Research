@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-18T13:58:22+00:00",
+ "updated": "2026-12-18T14:01:44+00:00",
  "jobs": [
+  {
+   "id": "wd:coke:R-149038",
+   "company": "Coca-Cola",
+   "title": "Manager, Commercial Capabilities",
+   "location": "Turkey - Istanbul (Türkiye)",
+   "posted": "2026-12-17",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Manager--Commercial-Capabilities_R-149038",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-18T14:01:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "As a global business operating across more than 200 markets, we are continuously evolving our portfolio, strengthening our brands, and creating meaningful experiences for consumers everywhere",
+    "Bachelor’s degree in Management, Engineering or relevant field",
+    "4+ years of experience in Commercial",
+    "Direct experience with commercial, RGM, Execution, Go to Market",
+    "Experience working in cross-functional and cross-geographical teams is preferred"
+   ],
+   "role": "Satış & Presales",
+   "cv": 18,
+   "eng": true
+  },
   {
    "id": "garanti:0000007650",
    "company": "Garanti BBVA (ve grup şirketleri)",
@@ -1303,6 +1344,29 @@
    "eng": false
   },
   {
+   "id": "wd:citi:26996593",
+   "company": "Citi",
+   "title": "AML CRIU HUB Junior Analyst",
+   "location": "Istanbul  Turkey",
+   "posted": "",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/AML-CRIU-HUB-Junior-Analyst_26996593-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 20,
+   "eng": false
+  },
+  {
    "id": "wd:icon:JR166836",
    "company": "ICON",
    "title": "Clinical Research Associate II",
@@ -1350,29 +1414,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:citi:26996593",
-   "company": "Citi",
-   "title": "AML CRIU HUB Junior Analyst",
-   "location": "Istanbul  Turkey",
-   "posted": "",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/AML-CRIU-HUB-Junior-Analyst_26996593-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 20,
    "eng": false
   },
   {
@@ -1600,39 +1641,6 @@
    "eng": false
   },
   {
-   "id": "wd:gevernova:R5058820",
-   "company": "GE Vernova",
-   "title": "Immigration Analyst",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-12-14",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Contribute to and influence the immigration strategy for your region or segment by identifying process improvement opportunities and proposing new initiatives based on operational experience",
-    "Minimum 5 years of experience in immigration case management, including high-complexity casework across multiple visa and permit types",
-    "Experience managing multiple concurrent immigration projects and priorities",
-    "Full professional proficiency in both Turkish and English",
-    "Customer-focused mindset with a strong commitment to delivering an exceptional employee experience"
-   ],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": false
-  },
-  {
    "id": "wd:ing:REQ-10126160",
    "company": "ING",
    "title": "Test Coordinator",
@@ -1697,6 +1705,56 @@
    "eng": false
   },
   {
+   "id": "wd:gevernova:R5058820",
+   "company": "GE Vernova",
+   "title": "Immigration Analyst",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:citi:261013924",
+   "company": "Citi",
+   "title": "Payments Product Lead, Vice President",
+   "location": "Istanbul  Turkey",
+   "posted": "",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:icon:JR154100",
    "company": "ICON",
    "title": "Senior Clinical Research Associate",
@@ -1745,33 +1803,6 @@
     },
     {
      "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:citi:261013924",
-   "company": "Citi",
-   "title": "Payments Product Lead, Vice President",
-   "location": "Istanbul  Turkey",
-   "posted": "",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
      "k": "bad"
     }
    ],
@@ -2571,47 +2602,6 @@
    "eng": false
   },
   {
-   "id": "wd:coke:R-150033",
-   "company": "Coca-Cola",
-   "title": "Senior Director, Channel Development",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-12-11",
-   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Director--Channel-Development_R-150033",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-10T06:24:26+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Experience & Capabilities",
-    "·   10+ years in commercial strategy, channel development, shopper marketing or commercial execution",
-    "·   Experience influencing cross-functional teams, franchise operations and bottling partners in complex organizations",
-    "Travel Required:",
-    "We believe that our culture is one of the reasons our company continues to thrive after 130+ years"
-   ],
-   "role": "Diğer",
-   "cv": 8,
-   "eng": false
-  },
-  {
    "id": "wd:pfizer:4969222",
    "company": "Pfizer",
    "title": "Senior Manager, Internal Medicine Real-World Evidence Scientist / Epidemiologist",
@@ -2757,6 +2747,37 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 45,
+   "eng": false
+  },
+  {
+   "id": "wd:coke:R-150033",
+   "company": "Coca-Cola",
+   "title": "Senior Director, Channel Development",
+   "location": "Turkey - Istanbul",
+   "posted": "",
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Turkey---Istanbul/Senior-Director--Channel-Development_R-150033",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
    "eng": false
   },
   {
@@ -3386,124 +3407,6 @@
    "eng": false
   },
   {
-   "id": "wd:tsys:R0075897",
-   "company": "Global Payments",
-   "title": "QA Engineer",
-   "location": "ISTANBUL, , TÜRKIYE",
-   "posted": "2026-11-19",
-   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/QA-Engineer_R0075897",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Drive software quality across payment applications by identifying risks early, validating business requirements and ensuring reliable, secure and high-performing releases that enhance client experiences",
-    "2+ years of experience in software quality assurance, testing or software development within technology-driven environments",
-    "Experience creating and executing test cases, validating application functionality and identifying defects across web, API and database-driven applications",
-    "Bachelor’s degree in Computer Science, Information Technology, Management Information Systems or a related field, or equivalent practical experience",
-    "4+ years of experience in software testing, quality engineering or application development within financial services, payments or other regulated industries"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 21,
-   "eng": false
-  },
-  {
-   "id": "wd:tsys:R0075893",
-   "company": "Global Payments",
-   "title": "Mobile Android Developer",
-   "location": "ISTANBUL, , TÜRKIYE",
-   "posted": "2026-11-19",
-   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Mobile-Android-Developer_R0075893",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Developer",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 6,
-   "req": [
-    "Ensure product quality end-to-end by developing and maintaining unit tests, supporting functional and automated testing initiatives, resolving technical issues independently, and partnering with QA to deliver a seamless ",
-    "6+ years of Android development experience with strong proficiency in Kotlin, Java, and the Android SDK, building and supporting production-grade mobile applications",
-    "Ability to communicate in English",
-    "Strong experience integrating APIs, SDKs, and third-party libraries, with a focus on performance, maintainability, and seamless mobile user experiences",
-    "Experience fostering high-performing, collaborative teams, ideally in cross-functional or distributed environments, promoting inclusivity, psychological safety, and a “one team” mentality"
-   ],
-   "role": "Diğer",
-   "cv": 19,
-   "eng": false
-  },
-  {
-   "id": "wd:tsys:R0075885",
-   "company": "Global Payments",
-   "title": "Scrum Master",
-   "location": "ISTANBUL, , TÜRKIYE",
-   "posted": "2026-11-19",
-   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Scrum-Master_R0075885",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 6,
-   "req": [
-    "6+ years of experience leading or facilitating agile delivery within technology, software development or complex project environments",
-    "Bachelor’s degree or equivalent combination of education, training and relevant professional experience",
-    "Experience supporting enterprise-scale agile transformations within payments, fintech or highly regulated industries",
-    "Advanced qualification such as a Master’s degree or additional certification in Agile, Project Management or Product Delivery"
-   ],
-   "role": "Diğer",
-   "cv": 8,
-   "eng": false
-  },
-  {
    "id": "wd:zeissgroup:JR_1054967",
    "company": "ZEISS",
    "title": "Field Service Specialist",
@@ -3670,6 +3573,37 @@
    ],
    "role": "Diğer",
    "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:tsys:R0075893",
+   "company": "Global Payments",
+   "title": "Mobile Android Developer",
+   "location": "ISTANBUL, , TÜRKIYE",
+   "posted": "",
+   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Mobile-Android-Developer_R0075893",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Developer",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
    "eng": false
   },
   {
@@ -4104,6 +4038,34 @@
    "eng": false
   },
   {
+   "id": "wd:syneoshealth:25114679",
+   "company": "Syneos Health",
+   "title": "Site Activation Specialist II - FSP - Based in Istanbul - Hybrid",
+   "location": "TUR-Istanbul (Türkiye)",
+   "posted": "2026-12-04",
+   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Activation-Specialist-II---FSP---Based-in-Istanbul---Hybrid_25114679",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor’s Degree,",
+    "Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000+ Trial patients",
+    "Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description",
+    "Occasionally, required skills/experiences for jobs are expressed in brief terms"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 32,
+   "eng": false
+  },
+  {
    "id": "wd:novartis:REQ-10094517",
    "company": "Novartis",
    "title": "Elektrik-Elektronik Bakım Teknisyeni",
@@ -4203,34 +4165,6 @@
    ],
    "role": "Diğer",
    "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:syneoshealth:25114679",
-   "company": "Syneos Health",
-   "title": "Site Activation Specialist II - FSP - Based in Istanbul - Hybrid",
-   "location": "TUR-Istanbul (Türkiye)",
-   "posted": "2026-12-04",
-   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Activation-Specialist-II---FSP---Based-in-Istanbul---Hybrid_25114679",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Bachelor’s Degree,",
-    "Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000+ Trial patients",
-    "Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description",
-    "Occasionally, required skills/experiences for jobs are expressed in brief terms"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 32,
    "eng": false
   },
   {
@@ -5451,80 +5385,6 @@
    "eng": false
   },
   {
-   "id": "wd:spgi:332512",
-   "company": "S&P Global",
-   "title": "Sales Representative – New Business, Financial Services",
-   "location": "Istanbul, TR (Türkiye)",
-   "posted": "2026-11-06",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Commercial-Manager---New-Business--Financial-Services_332512-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%25 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "An S&P Global employee at this level would typically have 3+ years of relevant sales or commercial experience, with a history of achieving or exceeding sales targets",
-    "Experience within energy, commodities, financial information, data, analytics, or a related industry is desirable",
-    "Strong consultative selling and negotiation skills, with experience across the full sales cycle, from opportunity identification and needs development through proposal preparation, negotiation, and deal closure",
-    "Experience managing complex or multinational client / prospect relationships is desirable",
-    "Demonstrated experience managing complex commercial or contract negotiations"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 34,
-   "eng": false
-  },
-  {
-   "id": "wd:spgi:332511",
-   "company": "S&P Global",
-   "title": "Sales Representative, Financial Services",
-   "location": "Istanbul, TR (Türkiye)",
-   "posted": "2026-11-06",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Commercial-Manager--Financial-Services_332511-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%25 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "An S&P Global employee at this level would typically have 3+ years of relevant sales or commercial experience, with a history of achieving or exceeding sales targets",
-    "Experience within energy, commodities, financial information, data, analytics, or a related industry is desirable",
-    "Strong consultative selling and negotiation skills, with experience across the full sales cycle, from opportunity identification and needs development through proposal preparation, negotiation, and deal closure",
-    "Experience managing complex or multinational client relationships is desirable",
-    "Demonstrated experience managing complex commercial or contract negotiations"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 34,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1574655",
    "company": "IQVIA",
    "title": "Experienced Local Trial Manager - Sponsor Dedicated",
@@ -6123,47 +5983,6 @@
    "eng": false
   },
   {
-   "id": "wd:iqvia:R1571512",
-   "company": "IQVIA",
-   "title": "Associate Director, Sales, Consumer Health & MedTech",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-10-21",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Language Requirement: CV in English",
-    "Skills, Experience & Qualifications",
-    "10+ years of progressive experience in sales management, with a proven track record of success",
-    "Extensive experience in Consumer Health environment is essential",
-    "Experience engaging and influencing C-level stakeholders within healthcare organizations"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:spgi:332205",
    "company": "S&P Global",
    "title": "Customer Success Manager (Fluent Russian)",
@@ -6205,6 +6024,47 @@
     "Fluent Turkish, Russian, and English, with excellent verbal and written communication skills in all three languages"
    ],
    "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:iqvia:R1571512",
+   "company": "IQVIA",
+   "title": "Associate Director, Sales, Consumer Health & MedTech",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-21",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Language Requirement: CV in English",
+    "Skills, Experience & Qualifications",
+    "10+ years of progressive experience in sales management, with a proven track record of success",
+    "Extensive experience in Consumer Health environment is essential",
+    "Experience engaging and influencing C-level stakeholders within healthcare organizations"
+   ],
+   "role": "Satış & Presales",
    "cv": 40,
    "eng": true
   },
@@ -6912,72 +6772,6 @@
    "role": "Diğer",
    "cv": 26,
    "eng": true
-  },
-  {
-   "id": "wd:pwc:582682WD",
-   "company": "PwC",
-   "title": "Internal Firm Services/Experienced Positions/General Applications",
-   "location": "Istanbul, Ankara, Eskisehir Office, Bursa, Izmir (Türkiye)",
-   "posted": "2024-11-14",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "As a PwC professional, you’ll work as part of a team of problem solvers with extensive people experience, helping our clients solve their complex business issues from strategy to execution",
-    "Bachelor or Masters degree from a reputable university with a relevant background,",
-    "Good command of English both written and spoken,",
-    "Education (if blank, degree and/or field of study not specified)",
-    "Degrees/Field of Study required:"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 14,
-   "eng": false
-  },
-  {
-   "id": "wd:pwc:581998WD",
-   "company": "PwC",
-   "title": "PwC Turkey Advisory Services General Application",
-   "location": "Istanbul, Ankara, Izmir Office (Türkiye)",
-   "posted": "2024-11-12",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:",
-    "Education (if blank, degree and/or field of study not specified)",
-    "Degrees/Field of Study required:",
-    "Degrees/Field of Study preferred:",
-    "Travel Requirements"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 13,
-   "eng": false
   },
   {
    "id": "wd:hitachi:R0040833",
@@ -7934,6 +7728,56 @@
    ],
    "role": "Diğer",
    "cv": 26,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:582682WD",
+   "company": "PwC",
+   "title": "Internal Firm Services/Experienced Positions/General Applications",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:581998WD",
+   "company": "PwC",
+   "title": "PwC Turkey Advisory Services General Application",
+   "location": "3 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
    "eng": false
   },
   {
@@ -9376,42 +9220,6 @@
    "eng": true
   },
   {
-   "id": "wd:gevernova:R5050517",
-   "company": "GE Vernova",
-   "title": "Lead Finance Specialist",
-   "location": "Gebze, Istanbul (Türkiye)",
-   "posted": "2026-11-09",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Lead-Finance-Specialist_R5050517-2",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Bachelor’s or master’s degree in finance/accounting or related field",
-    "Minimum 3 years of experience in indirect taxes, preferably in multinational environment",
-    "Strong verbal and written skills in English and Turkish",
-    "SSC/Big4/multinational accounting experience"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 33,
-   "eng": false
-  },
-  {
    "id": "sr:BoschGroup:744000160249358",
    "company": "Bosch",
    "title": "Smart Start Mechanical Design Engineer",
@@ -9989,47 +9797,6 @@
    ],
    "role": "Uygulama & Ürün Uzmanı",
    "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:gevernova:R5047716",
-   "company": "GE Vernova",
-   "title": "Automation & Digitalization Maintenance Engineer",
-   "location": "Gebze, Istanbul TR 4 (Türkiye)",
-   "posted": "2026-10-15",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Bachelor's degree in electrical and/or electronics engineering, automation engineering, robotics engineering, or a related engineering discipline",
-    "Minimum 5 years of experience implementing industrial automation systems in a manufacturing environment",
-    "Good oral and written language skills in English",
-    "Experience managing automation projects from design through commissioning",
-    "Experience integrating OT and IT systems"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 34,
    "eng": true
   },
   {
@@ -10726,6 +10493,29 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
+  },
+  {
+   "id": "wd:gevernova:R5047716",
+   "company": "GE Vernova",
+   "title": "Automation & Digitalization Maintenance Engineer",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 23,
+   "eng": false
   },
   {
    "id": "wd:jci:WD30283189",
