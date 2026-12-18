@@ -74,7 +74,7 @@ class Http:
 
     def _send(self, method: str, url: str, **kw) -> requests.Response:
         """429/503 gelirse bekleyip tekrar dener (bulutta daha sabırlı)."""
-        waits = (10, 30, 60) if CLOUD else (3,)
+        waits = (8,) if CLOUD else (3,)
         for attempt in range(len(waits) + 1):
             self._wait()
             r = self.s.request(method, url, timeout=TIMEOUT, **kw)
@@ -884,6 +884,8 @@ def main() -> int:
             st.update(ok=False, count=0, error="Link türü tanınmadı")
             return st, [], []
         try:
+            if CLOUD and src["kind"] == "workday" and time.time() - T0 > WD_BUDGET:
+                raise RuntimeError("Bulut süre sınırı: bu turda atlandı")
             got = fn(http, src)
             st.update(ok=True, count=len(got), error="", url=src["url"])
             print(f"[ok{'-2' if retry else ''}] {src['name']}: {len(got)}", flush=True)
@@ -915,7 +917,7 @@ def main() -> int:
             if n:
                 time.sleep(SOURCE_GAP)
             st, got, old = run_one(http, sources[i])
-            if not st["ok"] and sources[i]["kind"] == "workday":
+            if not st["ok"] and sources[i]["kind"] == "workday" and not CLOUD:
                 time.sleep(30)  # Workday bazen rastgele 429 veriyor: bir kez daha dene
                 st2, got2, old2 = run_one(http, sources[i], retry=True)
                 if st2["ok"]:
