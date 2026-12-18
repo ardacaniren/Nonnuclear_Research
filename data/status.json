@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-18T11:23:05+00:00",
+ "updated": "2026-12-18T13:58:22+00:00",
  "sources": [
   {
    "name": "Medtronic",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -17,10 +17,10 @@
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://danaher.wd1.myworkdayjobs.com/wday/cxs/danaher/DanaherJobs/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -28,10 +28,10 @@
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baxter.wd1.myworkdayjobs.com/wday/cxs/baxter/baxter/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -39,28 +39,29 @@
    "url": "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Getinge",
    "url": "https://careers.getinge.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 2,
    "error": "",
-   "debug": "http 200, 82482 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
+   "debug": "http 200, 82486 bayt, satır=2, başlık=Istanbul - Getinge Jobs"
   },
   {
    "name": "Mindray",
    "url": "https://mindray.jobs.hr.cloud.sap",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -71,10 +72,10 @@
    "url": "https://jj.wd5.myworkdayjobs.com/JJ",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -82,10 +83,10 @@
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -93,20 +94,21 @@
    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 2,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Philips",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -114,10 +116,10 @@
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 8,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -125,7 +127,7 @@
    "url": "https://careers.gehealthcare.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 2,
    "error": "",
@@ -136,7 +138,7 @@
    "url": "https://careers.siemens-healthineers.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 4,
    "error": "",
@@ -147,17 +149,18 @@
    "url": "https://smithnephew.wd5.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Zimmer Biomet",
    "url": "https://careers.zimmerbiomet.com/us/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 1,
    "error": "",
@@ -168,10 +171,10 @@
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 2,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -179,7 +182,7 @@
    "url": "https://careers.steris.com/us/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -190,7 +193,7 @@
    "url": "https://careers.straumann.com/global/en",
    "kind": "phenom",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 4,
    "error": "",
@@ -201,7 +204,7 @@
    "url": "https://jobs.sonova.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 12,
    "error": "",
@@ -212,29 +215,29 @@
    "url": "https://career.karlstorz.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 84204 bayt, satır=0, başlık=Istanbul - KARL STORZ Jobs"
+   "debug": "http 200, 84200 bayt, satır=0, başlık=Istanbul - KARL STORZ Jobs"
   },
   {
    "name": "Dentsply Sirona",
    "url": "https://careers.dentsplysirona.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 92588 bayt, satır=0, başlık=Istanbul - Dentsply Sirona, Inc Jobs"
+   "debug": "http 200, 92592 bayt, satır=0, başlık=Istanbul - Dentsply Sirona, Inc Jobs"
   },
   {
    "name": "Terumo",
    "url": "https://careers.terumo-europe.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": "",
@@ -245,20 +248,21 @@
    "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Becton Dickinson (BD)",
    "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/EXTERNAL_CAREER_SITE_USA/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -266,31 +270,32 @@
    "url": "https://jobs.bostonscientific.com",
    "kind": "successfactors",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 16,
    "error": "",
-   "debug": "http 200, 67915 bayt, satır=6, başlık=Istanbul - Boston Scientific Jobs"
+   "debug": "http 200, 67919 bayt, satır=6, başlık=Istanbul - Boston Scientific Jobs"
   },
   {
    "name": "Cardinal Health",
    "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Agilent",
    "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -298,20 +303,21 @@
    "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Elekta",
    "url": "https://elekta.wd3.myworkdayjobs.com/Elekta",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://elekta.wd3.myworkdayjobs.com/wday/cxs/elekta/Elekta/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -319,10 +325,10 @@
    "url": "https://convatec.wd3.myworkdayjobs.com/Convatec",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://convatec.wd3.myworkdayjobs.com/wday/cxs/convatec/Convatec/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -330,19 +336,18 @@
    "url": "https://integralife.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Medikal Cihaz",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://integralife.wd1.myworkdayjobs.com/wday/cxs/integralife/Careers/jobs",
-   "kept": false,
-   "debug": "Adres otomatik düzeltildi: https://integralife.wd1.myworkdayjobs.com/Careers"
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Merck KGaA (EMD)",
    "url": "https://careers.emdgroup.com/us/en",
    "kind": "phenom",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 2,
    "error": "",
@@ -353,10 +358,10 @@
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -364,20 +369,21 @@
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 2,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Novartis",
    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 19,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -385,10 +391,10 @@
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 11,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -396,10 +402,10 @@
    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -407,10 +413,10 @@
    "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 2,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -418,10 +424,10 @@
    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -429,10 +435,10 @@
    "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 2,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -440,10 +446,10 @@
    "url": "https://amgen.wd1.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -451,10 +457,10 @@
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -462,10 +468,10 @@
    "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 22,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -473,30 +479,32 @@
    "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 6,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Syneos Health",
    "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 6,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Parexel",
    "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://parexel.wd1.myworkdayjobs.com/wday/cxs/parexel/Parexel_External_Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -504,10 +512,10 @@
    "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea",
    "kind": "workday",
    "sector": "İlaç & Klinik Araştırma",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fortrea.wd1.myworkdayjobs.com/wday/cxs/fortrea/Fortrea/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -515,10 +523,10 @@
    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -526,20 +534,21 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Intel",
    "url": "https://intel.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -547,10 +556,10 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 17,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -558,20 +567,21 @@
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Kyndryl",
    "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -579,10 +589,10 @@
    "url": "https://redhat.wd5.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -590,10 +600,10 @@
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -601,10 +611,10 @@
    "url": "https://equinix.wd1.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://equinix.wd1.myworkdayjobs.com/wday/cxs/equinix/External/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -612,7 +622,7 @@
    "url": "BoschGroup",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 37,
    "error": ""
@@ -622,7 +632,7 @@
    "url": "ServiceNow",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -632,21 +642,21 @@
    "url": "https://jobs.sap.com",
    "kind": "successfactors",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": "",
-   "debug": "http 200, 481163 bayt, satır=0, başlık=Open jobs | SAP Careers"
+   "debug": "http 200, 480893 bayt, satır=0, başlık=Open jobs | SAP Careers"
   },
   {
    "name": "Workday",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -654,10 +664,10 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -665,10 +675,10 @@
    "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 11,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -676,7 +686,7 @@
    "url": "Siemens",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -686,7 +696,7 @@
    "url": "Turkcell",
    "kind": "smartrecruiters",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -696,10 +706,10 @@
    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_Rockwell_Automation/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -707,7 +717,7 @@
    "url": "https://www.amazon.jobs",
    "kind": "amazon",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 24,
    "error": ""
@@ -717,30 +727,32 @@
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
    "kind": "workday",
    "sector": "Teknoloji & IT",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 2,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Boeing",
    "url": "https://boeing.wd1.myworkdayjobs.com/external_careers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 1,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Solenis",
    "url": "https://solenis.wd1.myworkdayjobs.com/Solenis",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://solenis.wd1.myworkdayjobs.com/wday/cxs/solenis/Solenis/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -748,10 +760,10 @@
    "url": "https://3m.wd1.myworkdayjobs.com/Search",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -759,10 +771,10 @@
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -770,10 +782,10 @@
    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -781,30 +793,32 @@
    "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Johnson Controls",
    "url": "https://jci.wd5.myworkdayjobs.com/JCI",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Carrier",
    "url": "https://carrier.wd5.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 5,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -812,20 +826,21 @@
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "Xylem",
    "url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -833,7 +848,7 @@
    "url": "https://www.kockariyerim.com",
    "kind": "koc",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 21,
    "error": ""
@@ -843,10 +858,10 @@
    "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer",
    "kind": "workday",
    "sector": "Enerji & Endüstri",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -854,10 +869,10 @@
    "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -865,10 +880,10 @@
    "url": "https://mdlz.wd3.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 6,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mdlz.wd3.myworkdayjobs.com/wday/cxs/mdlz/External/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -876,10 +891,10 @@
    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -887,10 +902,10 @@
    "url": "https://pg.wd5.myworkdayjobs.com/1000",
    "kind": "workday",
    "sector": "Tüketim Ürünleri (FMCG)",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 15,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -898,27 +913,29 @@
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 4,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Citi",
    "url": "https://citi.wd5.myworkdayjobs.com/2",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 3,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Visa",
    "url": "Visa",
    "kind": "smartrecruiters",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -928,30 +945,32 @@
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
-   "count": 33,
-   "error": ""
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
+   "count": 32,
+   "error": "NameError: name 'T0' is not defined",
+   "kept": true
   },
   {
    "name": "Deutsche Bank",
    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
-   "ok": true,
+   "checked": "2026-12-18T13:58:22+00:00",
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "NameError: name 'T0' is not defined",
+   "kept": false
   },
   {
    "name": "MUFG",
    "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -959,10 +978,10 @@
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -970,10 +989,10 @@
    "url": "https://paypal.wd1.myworkdayjobs.com/jobs",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -981,7 +1000,7 @@
    "url": "Allianz",
    "kind": "smartrecruiters",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -991,10 +1010,10 @@
    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 4,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -1002,7 +1021,7 @@
    "url": "payoneer",
    "kind": "greenhouse",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 0,
    "error": ""
@@ -1012,9 +1031,9 @@
    "url": "https://kariyer.garantibbva.com.tr",
    "kind": "garanti",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -1022,10 +1041,10 @@
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/TSYS/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -1033,7 +1052,7 @@
    "url": "https://ik.isbank.com.tr/is-ilanlari-listesi",
    "kind": "isbank",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
    "error": "SSLError: HTTPSConnectionPool(host='ik.isbank.com.tr', port=443): Max retries exceeded with url: /is-ilanlari-listesi (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] ",
@@ -1044,10 +1063,10 @@
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
    "kind": "workday",
    "sector": "Bankacılık & Finans",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 2,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -1055,10 +1074,10 @@
    "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers",
    "kind": "workday",
    "sector": "Lojistik",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": true
   },
   {
@@ -1066,10 +1085,10 @@
    "url": "https://chrobinson.wd5.myworkdayjobs.com/External",
    "kind": "workday",
    "sector": "Lojistik",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://chrobinson.wd5.myworkdayjobs.com/wday/cxs/chrobinson/External/jobs",
+   "error": "NameError: name 'T0' is not defined",
    "kept": false
   },
   {
@@ -1077,7 +1096,7 @@
    "url": "dreamgames",
    "kind": "greenhouse",
    "sector": "Oyun & Dijital",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": true,
    "count": 1,
    "error": ""
@@ -1087,7 +1106,7 @@
    "url": "https://jooble.org",
    "kind": "jooble",
    "sector": "Diğer (toplayıcı)",
-   "checked": "2026-12-18T11:23:05+00:00",
+   "checked": "2026-12-18T13:58:22+00:00",
    "ok": false,
    "count": 0,
    "error": "RuntimeError: JOOBLE_KEY tanımlı değil (README'deki adımlarla ücretsiz anahtar eklenebilir)",

@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-18T11:23:05+00:00",
+ "updated": "2026-12-18T13:58:22+00:00",
  "jobs": [
+  {
+   "id": "garanti:0000007650",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Müşteri Danışmanı-İstanbul",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-18",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007732/0000007650/musteri-danismani-istanbul",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T13:58:22+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "Üniversitelerin en az lisans bölümlerinden mezun olmak",
+    "Finansal ürünler, müşteri ilişkileri ve satış süreçlerinde deneyim sahibi olmak",
+    "Bankacılıkta nakit operasyonları ve satış süreçlerinde en az 2 yıl deneyimli olmak,"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "garanti:0000007611",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi (Garanti BBVA Leasing)",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-04",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007693/0000007611/musteri-iliskileri-yoneticisi---beylikduzu-subesi",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T13:58:22+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "Üniversitelerin lisans bölümlerinden mezun olmak",
+    "En az 2 yıl deneyime sahip olmak",
+    "Satış ve müşteri yönetimi konusunda deneyim sahibi olmak"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
   {
    "id": "amazon:10629203",
    "company": "Amazon / AWS",
@@ -481,6 +555,40 @@
    "eng": false
   },
   {
+   "id": "sr:BoschGroup:744000167380310",
+   "company": "Bosch",
+   "title": "Project Purchasing Engineer ",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-12-16",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380310",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "German şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Foreign language English and German will be an asset,",
+    "Preferable 2 years experience in project purchasing"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "wd:hpe:1219624",
    "company": "HPE",
    "title": "Category Manager - Storage",
@@ -520,40 +628,6 @@
    "eng": false
   },
   {
-   "id": "sr:BoschGroup:744000167380310",
-   "company": "Bosch",
-   "title": "Project Purchasing Engineer ",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-12-16",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380310",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "German şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Foreign language English and German will be an asset,",
-    "Preferable 2 years experience in project purchasing"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:ing:REQ-10126314",
    "company": "ING",
    "title": "AI Risk & Model Risk Governance Expert",
@@ -588,6 +662,47 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "garanti:0000007607",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Sevk ve Sağlık Provizyon Hemşiresi (Garanti BBVA Emekli ve Yardım Sandığı Vakfı)",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-15",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007689/0000007607/sevk-ve-saglik-provizyon-hemsiresi",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Hemşire",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
+    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
+    "Üniversitelerin Hemşirelik Fakültelerinden mezun olmak",
+    "Mesleğinde en az 5 yıl deneyime sahip olmak",
+    "Bankacılığa olan bakış açısını yeniden şekillendiren, sevdiği işi sevdiği yerde yapma fırsatını yakalamış deneyimli çalışan kadromuz ile müşterilerimize hizmet veriyoruz"
+   ],
+   "role": "Diğer",
+   "cv": 8,
    "eng": false
   },
   {
@@ -689,47 +804,6 @@
     "5+ years’ work experience which includes time spent in cybersecurity consulting with team management responsibility",
     "Working experience with consulting and/or technologies such as cyber threat intelligence, security awareness and training, cloud security, crisis and incident response management, third party risk management, threat and ",
     "Demonstrated experience managing cross-functional initiatives and aligning diverse stakeholders toward common goals"
-   ],
-   "role": "Diğer",
-   "cv": 8,
-   "eng": false
-  },
-  {
-   "id": "garanti:0000007607",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Sevk ve Sağlık Provizyon Hemşiresi (Garanti BBVA Emekli ve Yardım Sandığı Vakfı)",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-12-15",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007689/0000007607/sevk-ve-saglik-provizyon-hemsiresi",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Hemşire",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "Üniversitelerin Hemşirelik Fakültelerinden mezun olmak",
-    "Mesleğinde en az 5 yıl deneyime sahip olmak",
-    "Bankacılığa olan bakış açısını yeniden şekillendiren, sevdiği işi sevdiği yerde yapma fırsatını yakalamış deneyimli çalışan kadromuz ile müşterilerimize hizmet veriyoruz"
    ],
    "role": "Diğer",
    "cv": 8,
@@ -1192,6 +1266,43 @@
    "eng": false
   },
   {
+   "id": "koc:1d4e9484-961a-4dd8-8744-e851e17fc11f",
+   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
+   "title": "Kıdemli İdari İşler Uzmanı (Düzey)",
+   "location": "İstanbul, Türkiye",
+   "posted": "",
+   "url": "https://www.kockariyerim.com/jobAd/dUzey-tUketim-mallari-san-paz-ve-ticaret-a-S-kidemli-idari-iSler-uzmani/1d4e9484-961a-4dd8-8744-e851e17fc11f",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Kıdemli",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Üniversitelerin lisans bölümlerinden mezun,",
+    "İdari işler ve operasyon yönetimi alanında en az 5 yıl deneyimli,",
+    "Bina, tesis ve ofis bakım-onarım süreçlerinin koordinasyonunda deneyimli,",
+    "Personel servisleri, yemek, temizlik ve güvenlik hizmetlerinin yönetiminde tecrübeli,",
+    "İdari işler bütçesi, maliyet kontrolü ve tedarikçi yönetimi konularında deneyim sahibi,"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
    "id": "wd:icon:JR166836",
    "company": "ICON",
    "title": "Clinical Research Associate II",
@@ -1262,43 +1373,6 @@
    "req": [],
    "role": "Bankacılık & Finans",
    "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "koc:1d4e9484-961a-4dd8-8744-e851e17fc11f",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Kıdemli İdari İşler Uzmanı (Düzey)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/dUzey-tUketim-mallari-san-paz-ve-ticaret-a-S-kidemli-idari-iSler-uzmani/1d4e9484-961a-4dd8-8744-e851e17fc11f",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Kıdemli",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Üniversitelerin lisans bölümlerinden mezun,",
-    "İdari işler ve operasyon yönetimi alanında en az 5 yıl deneyimli,",
-    "Bina, tesis ve ofis bakım-onarım süreçlerinin koordinasyonunda deneyimli,",
-    "Personel servisleri, yemek, temizlik ve güvenlik hizmetlerinin yönetiminde tecrübeli,",
-    "İdari işler bütçesi, maliyet kontrolü ve tedarikçi yönetimi konularında deneyim sahibi,"
-   ],
-   "role": "Diğer",
-   "cv": 18,
    "eng": false
   },
   {
@@ -1404,76 +1478,6 @@
    "eng": true
   },
   {
-   "id": "wd:ing:REQ-10126160",
-   "company": "ING",
-   "title": "Test Coordinator",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-14",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Coordinator_REQ-10126160",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "We are looking for an experienced Test Coordinator to join our E2E Test Team",
-    "5+ years experiences as Test coordinator/Lead, Technical Product Manager or IT Integrator (and preferably working within Banking & Financial domain)",
-    "Good communication skills in English (C1 level)",
-    "Experienced with financial institutions and/or payment systems, having held roles such as business analyst, project manager, functional analyst, architect, or engineer",
-    "Holder of a bachelor’s or post-graduate degree"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 28,
-   "eng": false
-  },
-  {
-   "id": "wd:jj:R-114227",
-   "company": "Johnson & Johnson",
-   "title": "Medical Affairs Manager, Gastroenterology (GI)",
-   "location": "Istanbul, Istanbul, Turkey",
-   "posted": "2026-12-14",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Istanbul-Turkey/Medical-Affairs-Manager--Gastroenterology--GI-_R-114227",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Are you a medical professional with experience in Medical Affairs and a passion for advancing care in Gastroenterology?",
-    "We are looking for a medical professional who can combine clinical knowledge with pharmaceutical industry experience to support our Gastroenterology portfolio",
-    "Essential Qualifications and Experience",
-    "A university degree in Medicine (MD)",
-    "Previous experience in Medical Affairs within the pharmaceutical industry, with Gastroenterology (GI) therapeutic area experience preferred"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:medtronic:R78167",
    "company": "Medtronic",
    "title": "Senior Training & Education Manager",
@@ -1520,6 +1524,43 @@
    ],
    "role": "Diğer",
    "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:jj:R-114227",
+   "company": "Johnson & Johnson",
+   "title": "Medical Affairs Manager, Gastroenterology (GI)",
+   "location": "Istanbul, Istanbul, Turkey",
+   "posted": "2026-12-14",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Istanbul-Turkey/Medical-Affairs-Manager--Gastroenterology--GI-_R-114227",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Are you a medical professional with experience in Medical Affairs and a passion for advancing care in Gastroenterology?",
+    "We are looking for a medical professional who can combine clinical knowledge with pharmaceutical industry experience to support our Gastroenterology portfolio",
+    "Essential Qualifications and Experience",
+    "A university degree in Medicine (MD)",
+    "Previous experience in Medical Affairs within the pharmaceutical industry, with Gastroenterology (GI) therapeutic area experience preferred"
+   ],
+   "role": "Diğer",
+   "cv": 40,
    "eng": false
   },
   {
@@ -1589,6 +1630,70 @@
    ],
    "role": "Diğer",
    "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10126160",
+   "company": "ING",
+   "title": "Test Coordinator",
+   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
+   "posted": "2026-12-14",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Coordinator_REQ-10126160",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "We are looking for an experienced Test Coordinator to join our E2E Test Team",
+    "5+ years experiences as Test coordinator/Lead, Technical Product Manager or IT Integrator (and preferably working within Banking & Financial domain)",
+    "Good communication skills in English (C1 level)",
+    "Experienced with financial institutions and/or payment systems, having held roles such as business analyst, project manager, functional analyst, architect, or engineer",
+    "Holder of a bachelor’s or post-graduate degree"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 28,
+   "eng": false
+  },
+  {
+   "id": "koc:c9a48b6c-e957-4d60-8103-c76c3cc5a7ad",
+   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
+   "title": "Warehouse Specialist (KoçZer)",
+   "location": "İstanbul, Türkiye",
+   "posted": "",
+   "url": "https://www.kockariyerim.com/jobAd/zer-a-S-warehouse-specialist/c9a48b6c-e957-4d60-8103-c76c3cc5a7ad",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "-Bachelor's degree in a relevant field",
+    "-Minimum 3 years of experience in warehouse operations, logistics, or inventory management",
+    "-Experience with ERP and SAP WMS systems"
+   ],
+   "role": "Diğer",
+   "cv": 28,
    "eng": false
   },
   {
@@ -1674,37 +1779,6 @@
    "req": [],
    "role": "Bankacılık & Finans",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "koc:c9a48b6c-e957-4d60-8103-c76c3cc5a7ad",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Warehouse Specialist (KoçZer)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/zer-a-S-warehouse-specialist/c9a48b6c-e957-4d60-8103-c76c3cc5a7ad",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "-Bachelor's degree in a relevant field",
-    "-Minimum 3 years of experience in warehouse operations, logistics, or inventory management",
-    "-Experience with ERP and SAP WMS systems"
-   ],
-   "role": "Diğer",
-   "cv": 28,
    "eng": false
   },
   {
@@ -2057,43 +2131,6 @@
    "eng": false
   },
   {
-   "id": "garanti:0000007629",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Müşteri Danışmanı-İstanbul",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-12-11",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007711/0000007629/musteri-danismani-istanbul",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-11T07:43:25+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "sahip olduğun bilgi ve deneyimin yanı sıra bakış açın, merakın, güçlü yönlerin ve birlikte yarattığın etki demek",
-    "Sen de yeteneğini ortaya koyabileceğin, kapsayıcı bir kültürde üretebileceğin, dünyaya açık bir çalışma ortamında gelişebileceğin ve yarattığın etkiyi görebileceğin bir deneyim arıyorsan, Garanti BBVA’da seni bekleyen fı",
-    "Üniversitelerin en az lisans bölümlerinden mezun olmak",
-    "Finansal ürünler, müşteri ilişkileri ve satış süreçlerinde deneyim sahibi olmak",
-    "Bankacılıkta nakit operasyonları ve satış süreçlerinde en az 2 yıl deneyimli olmak,"
-   ],
-   "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
    "id": "wd:hitachi:R0153958",
    "company": "Hitachi",
    "title": "Electrical Design Engineer",
@@ -2135,33 +2172,6 @@
    "eng": true
   },
   {
-   "id": "wd:mastercard:R-294167",
-   "company": "Mastercard",
-   "title": "Director, B2B Services Development",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-11T07:43:25+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "koc:8a14806e-2674-4472-b040-88649e6fbb80",
    "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
    "title": "Budget and Reporting Executive (Koç Üniversitesi)",
@@ -2201,6 +2211,33 @@
    "role": "Diğer",
    "cv": 22,
    "eng": true
+  },
+  {
+   "id": "wd:mastercard:R-294167",
+   "company": "Mastercard",
+   "title": "Director, B2B Services Development",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--B2B-Services-Development_R-294167",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-11T07:43:25+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 13,
+   "eng": false
   },
   {
    "id": "garanti:0000007628",
@@ -3777,47 +3814,6 @@
    "eng": true
   },
   {
-   "id": "wd:ing:REQ-10125793",
-   "company": "ING",
-   "title": "Expert Lead Transformation",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-07",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Expert-Lead-Transformation-III_REQ-10125793",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 6,
-   "req": [
-    "We are looking for an experienced transformation leader who combines strategic thinking with strong execution and people's leadership",
-    "A bachelor's degree or equivalent and 6-10 years of relevant professional and managerial experience",
-    "Proven experience in leading complex transformation programs, cross-functional initiatives, and expert teams",
-    "Experience or understanding of Technopark system, Facilities Management, Health & Safety and external stakeholder management is an advantage",
-    "Manage Technopark relations, Facilities Management and Health & Safety to support an effective workplace and positive employee experience"
-   ],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:abbott:31169156",
    "company": "Abbott",
    "title": "Sr. Financial Analyst / Financial Analyst",
@@ -4004,6 +4000,47 @@
    "eng": false
   },
   {
+   "id": "wd:ing:REQ-10125793",
+   "company": "ING",
+   "title": "Expert Lead Transformation",
+   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Expert-Lead-Transformation-III_REQ-10125793",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 6,
+   "req": [
+    "We are looking for an experienced transformation leader who combines strategic thinking with strong execution and people's leadership",
+    "A bachelor's degree or equivalent and 6-10 years of relevant professional and managerial experience",
+    "Proven experience in leading complex transformation programs, cross-functional initiatives, and expert teams",
+    "Experience or understanding of Technopark system, Facilities Management, Health & Safety and external stakeholder management is an advantage",
+    "Manage Technopark relations, Facilities Management and Health & Safety to support an effective workplace and positive employee experience"
+   ],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:ing:REQ-10125306",
    "company": "ING",
    "title": "Test Automation Engineer",
@@ -4064,34 +4101,6 @@
    ],
    "role": "Diğer",
    "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:syneoshealth:25114679",
-   "company": "Syneos Health",
-   "title": "Site Activation Specialist II - FSP - Based in Istanbul - Hybrid",
-   "location": "TUR-Istanbul (Türkiye)",
-   "posted": "2026-12-04",
-   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Activation-Specialist-II---FSP---Based-in-Istanbul---Hybrid_25114679",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Bachelor’s Degree,",
-    "Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000+ Trial patients",
-    "Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description",
-    "Occasionally, required skills/experiences for jobs are expressed in brief terms"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 32,
    "eng": false
   },
   {
@@ -4194,6 +4203,34 @@
    ],
    "role": "Diğer",
    "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:syneoshealth:25114679",
+   "company": "Syneos Health",
+   "title": "Site Activation Specialist II - FSP - Based in Istanbul - Hybrid",
+   "location": "TUR-Istanbul (Türkiye)",
+   "posted": "2026-12-04",
+   "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/TUR-Istanbul/Site-Activation-Specialist-II---FSP---Based-in-Istanbul---Hybrid_25114679",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor’s Degree,",
+    "Over the past 5 years, we have worked with 94% of all Novel FDA Approved Drugs, 95% of EMA Authorized Products and over 200 Studies across 73,000 Sites and 675,000+ Trial patients",
+    "Equivalent experience, skills, and/or education will also be considered so qualifications of incumbents may differ from those listed in the Job Description",
+    "Occasionally, required skills/experiences for jobs are expressed in brief terms"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 32,
    "eng": false
   },
   {
@@ -5103,39 +5140,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10125357",
-   "company": "ING",
-   "title": "Executive Assistant",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-02",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Are you an experienced Executive Assistant who thrives in a dynamic, international environment and enjoys working closely with senior leadership?",
-    "Coordinate domestic and international travel, accommodation, transfers and related executive logistics",
-    "Significant experience supporting a C-level executive, Managing Director or equivalent senior leader",
-    "Proven experience supporting multiple senior leaders within a complex, international organization",
-    "Excellent written and verbal communication skills in English"
-   ],
-   "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
    "id": "wd:unilever:R-1191310",
    "company": "Unilever",
    "title": "Assistant Manager - Accounting",
@@ -5201,6 +5205,80 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 9,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10125357",
+   "company": "ING",
+   "title": "Executive Assistant",
+   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
+   "posted": "2026-12-02",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Are you an experienced Executive Assistant who thrives in a dynamic, international environment and enjoys working closely with senior leadership?",
+    "Coordinate domestic and international travel, accommodation, transfers and related executive logistics",
+    "Significant experience supporting a C-level executive, Managing Director or equivalent senior leader",
+    "Proven experience supporting multiple senior leaders within a complex, international organization",
+    "Excellent written and verbal communication skills in English"
+   ],
+   "role": "Diğer",
+   "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1580010",
+   "company": "IQVIA",
+   "title": "HR Manager",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-11-27",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Proactively provide reports and analyses to senior management, maintaining a high degree of discretion and confidentiality",
+    "4+ years of experience in an HR partnering function or a combination of generalist and HR specialist experience",
+    "Proven experience in change management and leading complex HR projects",
+    "Tech-savvy, with experience in HRIS (e",
+    "High degree of discretion and confidentiality"
+   ],
+   "role": "Diğer",
+   "cv": 25,
    "eng": false
   },
   {
@@ -5274,47 +5352,6 @@
    ],
    "role": "Diğer",
    "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1580010",
-   "company": "IQVIA",
-   "title": "HR Manager",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Proactively provide reports and analyses to senior management, maintaining a high degree of discretion and confidentiality",
-    "4+ years of experience in an HR partnering function or a combination of generalist and HR specialist experience",
-    "Proven experience in change management and leading complex HR projects",
-    "Tech-savvy, with experience in HRIS (e",
-    "High degree of discretion and confidentiality"
-   ],
-   "role": "Diğer",
-   "cv": 25,
    "eng": false
   },
   {
@@ -7316,110 +7353,6 @@
    "eng": false
   },
   {
-   "id": "wd:icon:JR154095",
-   "company": "ICON",
-   "title": "Site Engagement Liaison",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR158356",
-   "company": "ICON",
-   "title": "Clinical Research Associate",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR134568",
-   "company": "ICON",
-   "title": "Clinical Python Developer",
-   "location": "29 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Developer",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:cisco:2030083",
-   "company": "Cisco",
-   "title": "Solutions Engineer",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Solutions-Engineer_2030083-1",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 46,
-   "eng": false
-  },
-  {
    "id": "koc:d6cf777c-80a3-4543-ace1-16c70ee4db43",
    "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
    "title": "MUHASEBE MÜDÜRÜ (Düzey)",
@@ -8001,6 +7934,110 @@
    ],
    "role": "Diğer",
    "cv": 26,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR154095",
+   "company": "ICON",
+   "title": "Site Engagement Liaison",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR158356",
+   "company": "ICON",
+   "title": "Clinical Research Associate",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR134568",
+   "company": "ICON",
+   "title": "Clinical Python Developer",
+   "location": "29 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Developer",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:cisco:2030083",
+   "company": "Cisco",
+   "title": "Solutions Engineer",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Solutions-Engineer_2030083-1",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 46,
    "eng": false
   },
   {
@@ -8902,46 +8939,6 @@
    "eng": false
   },
   {
-   "id": "wd:hpe:1218562",
-   "company": "HPE",
-   "title": "Partner Business Manager",
-   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Education and Experience:",
-    "University or Bachelor's degree preferred, or equivalent experience",
-    "Typically 6-10+ years of selling experience at end-user account or partner level",
-    "Experience selling to partners in a complex environment"
-   ],
-   "role": "Diğer",
-   "cv": 11,
-   "eng": false
-  },
-  {
    "id": "wd:analogdevices:R266999",
    "company": "Analog Devices",
    "title": "RF Design Engineering Summer Intern",
@@ -9000,6 +8997,46 @@
    ],
    "role": "Mühendislik & Proje",
    "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:hpe:1218562",
+   "company": "HPE",
+   "title": "Partner Business Manager",
+   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Education and Experience:",
+    "University or Bachelor's degree preferred, or equivalent experience",
+    "Typically 6-10+ years of selling experience at end-user account or partner level",
+    "Experience selling to partners in a complex environment"
+   ],
+   "role": "Diğer",
+   "cv": 11,
    "eng": false
   },
   {
