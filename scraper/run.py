@@ -40,6 +40,10 @@ TIMEOUT = 25
 MAX_PER_SOURCE = 150
 WORKERS = 8           # aynı anda taranan farklı sunucu sayısı
 CLOUD = os.environ.get("RADAR_CLOUD") == "1"   # GitHub sunucusunda: Workday hız sınırına takılmamak için yavaş mod  # bir kaynaktan en fazla bu kadar ilan detayı çekilir
+if CLOUD:
+    DELAY = 2.5
+T0 = time.time()
+WD_BUDGET = 35 * 60   # bulutta Workday icin en fazla bu kadar sure; kalanlar eski ilanlariyla kalir
 
 
 # ----------------------------------------------------------------------------- yardımcılar
