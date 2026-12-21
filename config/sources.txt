@@ -225,4 +225,4 @@ Dream Games | gh:dreamgames
 # (link yanlış) Papara | lever:papara
 
 ## Diğer (toplayıcı)
-Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu) | https://jooble.org
+# (kapali: anahtar ABD icin, istek limiti 500) Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu) | https://jooble.org
