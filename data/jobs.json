@@ -1,6 +1,385 @@
 {
- "updated": "2026-12-21T10:40:25+00:00",
+ "updated": "2026-12-21T13:10:48+00:00",
  "jobs": [
+  {
+   "id": "amazon:10631788",
+   "company": "Amazon / AWS",
+   "title": "Marketing Manager, Türkiye Marketing Team",
+   "location": "TR, Istanbul",
+   "posted": "December 18, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10631788/marketing-manager-turkiye-marketing-team",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "In this role, you’ll lead the development and launch of new acquisition and loyalty products, programs, and services, while improving the experiences customers use today",
+    "- Analyze customer, business, and system data to identify what’s causing problems and prioritize improvements to existing experiences",
+    "Later, you could meet with product and technical teams to agree on a fix, review launch readiness for a new feature, or make the case to global partners for a Türkiye-specific customer experience",
+    "- Experience within e-commerce or Retail fields",
+    "- Bachelor's degree"
+   ],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:jj:R-117409",
+   "company": "Johnson & Johnson",
+   "title": "Sr. Planner - In Market Supply Chain - TURGAN",
+   "location": "Istanbul, Turkey",
+   "posted": "2026-12-21",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/Sr-Planner---In-Market-Supply-Chain---TURGAN_R-117409",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "a University Degree, and 2-4 years of relevant experience",
+    "Strong knowledge of English"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:jj:R-117144",
+   "company": "Johnson & Johnson",
+   "title": "Health Economics & Market Access Senior Specialist, ICE EMEA",
+   "location": "Tempo Maidenhead, Berkshire, United Kingdom, Milano, Italy, Lisbon, Portugal, Prague, Czechia, Madrid, Spain, Istanbul, Turkey, Warsaw, Masovian, Poland",
+   "posted": "2026-12-21",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Health-Economics---Market-Access-Senior-Specialist--ICE-EMEA_R-117144",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "For more than 30 years, we’ve been the global market leader in the science and technology of cardiac arrythmia treatment",
+    "Qualifications & Experience",
+    "Previous experience in cardiac imaging, structural heart, or electrophysiology is preferred",
+    "Advanced degree in health economics, health policy, public health, economics, healthcare management, or a related discipline",
+    "2–4 years of experience in health economics, market access or a related field"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:roche:202612-132981",
+   "company": "Roche",
+   "title": "Clinical Research Engagement Lead",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Clinical-Research-Engagement-Lead_202612-132981",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    ") to deliver a streamlined, efficient, and high-impact site-facing customer experience",
+    "You hold a degree in life sciences or an equivalent field",
+    "You are an experienced professional with at least 5 years of relevant experience in pharmaceutical drug development and Clinical Operations—including at least 2–3 years of hands-on clinical trials project management—brin",
+    "You demonstrate strong leadership capabilities—leading cross-functional teams, mentoring and coaching less experienced colleagues, providing strategic guidance, and effectively leading through ambiguity and change",
+    "You are fluent in both written and spoken English and the language(s) of the host country, and are able to travel domestically and internationally as required to establish and maintain strong site relationships"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR167103",
+   "company": "ICON",
+   "title": "Senior Clinical Research Associate",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR167103",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Relevant life sciences, healthcare or clinical research qualification, or equivalent relevant clinical research experience",
+    "Extensive experience as a Clinical Research Associate, with a strong understanding of clinical trial processes and regulatory requirements",
+    "Practical experience with site monitoring or site management appropriate to the level of role",
+    "Experience performing site qualification, initiation, monitoring and closeout activities as assigned"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 26,
+   "eng": false
+  },
+  {
+   "id": "wd:mastercard:R-296537",
+   "company": "Mastercard",
+   "title": "Manager, Regional Commercialization, Digital Assets (EEMEA Region)",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Regional-Commercialization--Digital-Assets--EEMEA-Region-_R-296537",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience in business development, strategic partnerships, sales, product commercialization, or growth within payments, fintech, digital assets, or financial technology",
+    "Experience engaging senior business leaders and key decision-makers",
+    "Willingness to travel across the region",
+    "Experience with digital assets, stablecoins, blockchain-enabled payments, or crypto-financial infrastructure",
+    "Experience supporting the commercialization of emerging payment technologies"
+   ],
+   "role": "Satış & Presales",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "sr:BoschGroup:744000168225765",
+   "company": "Bosch",
+   "title": " Sales Logistics Smart Start ",
+   "location": "Manisa, tr (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168225765",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Excellent command of written and spoken English"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sr:BoschGroup:744000168224668",
+   "company": "Bosch",
+   "title": "Development Engineer Smart Start",
+   "location": "Manisa, tr (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168224668",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Good command of written and spoken English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 38,
+   "eng": true
+  },
+  {
+   "id": "wd:analogdevices:R261905",
+   "company": "Analog Devices",
+   "title": "Staff RFIC Design Engineer",
+   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
+   "posted": "2026-12-14",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Staff-RFIC-Design-Engineer_R261905",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "You’ll act as a resource for colleagues with less experience by mentoring and providing technical direction, and you’ll influence effectively across and up/down the organization",
+    "Degree  in Electrical Engineering (PhD preferred) or equivalent",
+    "Typically requires  7+ years  relevant experience",
+    "Experience in circuit design environments such as  Cadence  and  ADS",
+    "Demonstrated IC tape-out experience is needed"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 34,
+   "eng": true
+  },
+  {
+   "id": "koc:1ef1686c-bfcf-40b7-bb95-73b7f1d4230a",
+   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
+   "title": "Manager-Autonomous Systems (WAT Motor)",
+   "location": "İstanbul, Türkiye",
+   "posted": "",
+   "url": "https://www.kockariyerim.com/jobAd/wat-motor-sanayi-manager-autonomous-systems/1ef1686c-bfcf-40b7-bb95-73b7f1d4230a",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "- Bachelor’s degree in Engineering, Business Administration, Industrial Engineering, Logistics, or a related field",
+    "-10+ years of experience in logistics operations, automation systems, supply chain management, project execution",
+    "-Proven experience in managing large-scale customer projects and ensuring delivery in line with contractual commitments, quality standards, and timelines",
+    "-Experience in contract management, commercial negotiations, and supplier relationship management",
+    "-Strong financial acumen with experience in budget management, cost control, profitability tracking, and operational performance management"
+   ],
+   "role": "Diğer",
+   "cv": 26,
+   "eng": true
+  },
   {
    "id": "sf:https://jobs.sonova.com:/job/Berlin-Social-Media-Manager-%28Global%29-%28mfd%29/1468127233/",
    "company": "Sonova (Phonak, Advanced Bionics)",
@@ -1689,6 +2068,43 @@
    "eng": false
   },
   {
+   "id": "wd:novartis:REQ-10095567",
+   "company": "Novartis",
+   "title": "Regulatory CMC Facilitator",
+   "location": "İstanbul Kurtköy (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Regulatory-CMC-Facilitator_REQ-10095567",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-18T14:29:42+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Bachelor's degree in Pharmacy, Chemical Engineering, Chemistry , or a related scientific discipline",
+    "4–6 years of experience in the pharmaceutical industry , preferably in Regulatory Affairs, Quality Assurance, Quality Compliance, or CMC-related functions",
+    "Excellent written and verbal communication skills in English",
+    "Experience in Regulatory CMC activities within a pharmaceutical manufacturing environment",
+    "Experience in managing regulatory aspects of manufacturing changes and technology transfers"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
    "id": "wd:novartis:REQ-10095633",
    "company": "Novartis",
    "title": "P&O Services Expert - Time Management",
@@ -1836,43 +2252,6 @@
     "Experience managing distributor-led markets, sales forecasting, territory planning, and inventory management"
    ],
    "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:novartis:REQ-10095567",
-   "company": "Novartis",
-   "title": "Regulatory CMC Facilitator",
-   "location": "İstanbul Kurtköy (Türkiye)",
-   "posted": "2026-12-17",
-   "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Regulatory-CMC-Facilitator_REQ-10095567",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Bachelor's degree in Pharmacy, Chemical Engineering, Chemistry , or a related scientific discipline",
-    "4–6 years of experience in the pharmaceutical industry , preferably in Regulatory Affairs, Quality Assurance, Quality Compliance, or CMC-related functions",
-    "Excellent written and verbal communication skills in English",
-    "Experience in Regulatory CMC activities within a pharmaceutical manufacturing environment",
-    "Experience in managing regulatory aspects of manufacturing changes and technology transfers"
-   ],
-   "role": "Kalite & Regülasyon",
    "cv": 40,
    "eng": true
   },
@@ -2216,43 +2595,6 @@
    "eng": true
   },
   {
-   "id": "sr:BoschGroup:744000167811349",
-   "company": "Bosch",
-   "title": "SAP S/4HANA Transformation Project Specialist",
-   "location": "İstanbul, tr (Türkiye)",
-   "posted": "2026-12-18",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167811349",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Bachelor’s degree in Industrial Engineering, Business Administration, Management Information Systems, or a related field",
-    "Preferably 3–5 years of experience in project management, PMO, or digital transformation",
-    "Experience in ERP or SAP transformation projects is an advantage",
-    "Experience with project management and reporting tools",
-    "Good command of written and spoken English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 51,
-   "eng": true
-  },
-  {
    "id": "wd:cisco:2033129",
    "company": "Cisco",
    "title": "Account Executive - Portfolio - Turkey",
@@ -2287,6 +2629,43 @@
    ],
    "role": "Satış & Presales",
    "cv": 26,
+   "eng": true
+  },
+  {
+   "id": "sr:BoschGroup:744000167811349",
+   "company": "Bosch",
+   "title": "SAP S/4HANA Transformation Project Specialist",
+   "location": "İstanbul, tr (Türkiye)",
+   "posted": "2026-12-18",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167811349",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Bachelor’s degree in Industrial Engineering, Business Administration, Management Information Systems, or a related field",
+    "Preferably 3–5 years of experience in project management, PMO, or digital transformation",
+    "Experience in ERP or SAP transformation projects is an advantage",
+    "Experience with project management and reporting tools",
+    "Good command of written and spoken English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 51,
    "eng": true
   },
   {
@@ -2327,37 +2706,40 @@
    "eng": false
   },
   {
-   "id": "sr:BoschGroup:744000167380310",
-   "company": "Bosch",
-   "title": "Project Purchasing Engineer ",
-   "location": "Bursa, tr (Türkiye)",
+   "id": "wd:icon:JR166836",
+   "company": "ICON",
+   "title": "Clinical Research Associate II",
+   "location": "Turkey, Istanbul, Turkey, Ankara (Türkiye)",
    "posted": "2026-12-16",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380310",
-   "sector": "Teknoloji & IT",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Research-Associate-II_JR166836",
+   "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-18T11:23:05+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul dışı",
-     "k": "bad"
+     "t": "İstanbul",
+     "k": "ok"
     },
     {
      "t": "2 yıl deneyim",
      "k": "ok"
     },
     {
-     "t": "German şartı",
+     "t": "%60 seyahat",
      "k": "bad"
     }
    ],
    "years": 2,
    "req": [
-    "Foreign language English and German will be an asset,",
-    "Preferable 2 years experience in project purchasing"
+    "Required qualifications and experience",
+    "Relevant life sciences, healthcare or clinical research qualification, or equivalent relevant clinical research experience",
+    "Minimum of 2 years of experience as a Clinical Research Associate",
+    "Practical experience with site monitoring or site management appropriate to the level of role",
+    "Experience performing site qualification, initiation, monitoring and closeout activities as assigned"
    ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
+   "role": "Klinik Araştırma",
+   "cv": 35,
    "eng": false
   },
   {
@@ -2400,6 +2782,40 @@
    "eng": false
   },
   {
+   "id": "sr:BoschGroup:744000167380310",
+   "company": "Bosch",
+   "title": "Project Purchasing Engineer ",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-12-16",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380310",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "German şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Foreign language English and German will be an asset,",
+    "Preferable 2 years experience in project purchasing"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "wd:ing:REQ-10126314",
    "company": "ING",
    "title": "AI Risk & Model Risk Governance Expert",
@@ -2434,6 +2850,69 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:citi:26996593",
+   "company": "Citi",
+   "title": "AML CRIU HUB Junior Analyst",
+   "location": "Istanbul  Turkey (Türkiye)",
+   "posted": "2026-12-15",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/AML-CRIU-HUB-Junior-Analyst_26996593-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "0-4 years’ relevant experience",
+    "Both English and Turkish is required"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:mastercard:R-275137",
+   "company": "Mastercard",
+   "title": "Senior Managing Consultant, Cybersecurity Lead Generation",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-15",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Senior-Managing-Consultant--Cybersecurity-Business-Development_R-275137",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "By expanding into areas such as fraud prevention, loyalty, personalisation, and data analytics, Mastercard now supports banks, merchants, and governments in delivering smarter, more secure, and highly personalised custom",
+    "Cybersecurity experience:",
+    "5+ years’ work experience which includes time spent in cybersecurity consulting with team management responsibility",
+    "Working experience with consulting and/or technologies such as cyber threat intelligence, security awareness and training, cloud security, crisis and incident response management, third party risk management, threat and ",
+    "Demonstrated experience managing cross-functional initiatives and aligning diverse stakeholders toward common goals"
+   ],
+   "role": "Diğer",
+   "cv": 8,
    "eng": false
   },
   {
@@ -2545,69 +3024,6 @@
    "eng": true
   },
   {
-   "id": "wd:mastercard:R-275137",
-   "company": "Mastercard",
-   "title": "Senior Managing Consultant, Cybersecurity Lead Generation",
-   "location": "Besiktas, Istanbul Turkey (Türkiye)",
-   "posted": "2026-12-15",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Senior-Managing-Consultant--Cybersecurity-Business-Development_R-275137",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "By expanding into areas such as fraud prevention, loyalty, personalisation, and data analytics, Mastercard now supports banks, merchants, and governments in delivering smarter, more secure, and highly personalised custom",
-    "Cybersecurity experience:",
-    "5+ years’ work experience which includes time spent in cybersecurity consulting with team management responsibility",
-    "Working experience with consulting and/or technologies such as cyber threat intelligence, security awareness and training, cloud security, crisis and incident response management, third party risk management, threat and ",
-    "Demonstrated experience managing cross-functional initiatives and aligning diverse stakeholders toward common goals"
-   ],
-   "role": "Diğer",
-   "cv": 8,
-   "eng": false
-  },
-  {
-   "id": "wd:citi:26996593",
-   "company": "Citi",
-   "title": "AML CRIU HUB Junior Analyst",
-   "location": "Istanbul  Turkey (Türkiye)",
-   "posted": "2026-12-15",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/AML-CRIU-HUB-Junior-Analyst_26996593-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "0-4 years’ relevant experience",
-    "Both English and Turkish is required"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 25,
-   "eng": false
-  },
-  {
    "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP101730EXTERNALENGLOBAL",
    "company": "Siemens Healthineers",
    "title": "Zone Business Development Manager (f/m/d) Cancer Therapy Imaging (MRI & CT)",
@@ -2716,29 +3132,6 @@
    ],
    "role": "Diğer",
    "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR166836",
-   "company": "ICON",
-   "title": "Clinical Research Associate II",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Research-Associate-II_JR166836",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
    "eng": false
   },
   {
@@ -2897,37 +3290,37 @@
    "eng": false
   },
   {
-   "id": "sr:BoschGroup:744000166888218",
-   "company": "Bosch",
-   "title": "Smart Start Preventive Quality Engineer",
-   "location": "Bursa, tr (Türkiye)",
+   "id": "wd:gevernova:R5058820",
+   "company": "GE Vernova",
+   "title": "Immigration Analyst",
+   "location": "Istanbul (Türkiye)",
    "posted": "2026-12-14",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166888218",
-   "sector": "Teknoloji & IT",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
+   "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
+     "t": "İstanbul",
      "k": "ok"
     },
     {
-     "t": "German şartı",
+     "t": "5+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": null,
+   "years": 5,
    "req": [
-    "Very good command of English and Turkish"
+    "Contribute to and influence the immigration strategy for your region or segment by identifying process improvement opportunities and proposing new initiatives based on operational experience",
+    "Minimum 5 years of experience in immigration case management, including high-complexity casework across multiple visa and permit types",
+    "Experience managing multiple concurrent immigration projects and priorities",
+    "Full professional proficiency in both Turkish and English",
+    "Customer-focused mindset with a strong commitment to delivering an exceptional employee experience"
    ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
+   "role": "Diğer",
+   "cv": 23,
+   "eng": false
   },
   {
    "id": "wd:iqvia:R1533906",
@@ -2966,13 +3359,13 @@
    "eng": false
   },
   {
-   "id": "wd:gevernova:R5058820",
-   "company": "GE Vernova",
-   "title": "Immigration Analyst",
-   "location": "Istanbul (Türkiye)",
+   "id": "wd:citi:261013924",
+   "company": "Citi",
+   "title": "Payments Product Lead, Vice President",
+   "location": "Istanbul  Turkey (Türkiye)",
    "posted": "2026-12-14",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
-   "sector": "Enerji & Endüstri",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
@@ -2982,20 +3375,24 @@
      "k": "ok"
     },
     {
-     "t": "5+ yıl deneyim",
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 5,
+   "years": 6,
    "req": [
-    "Contribute to and influence the immigration strategy for your region or segment by identifying process improvement opportunities and proposing new initiatives based on operational experience",
-    "Minimum 5 years of experience in immigration case management, including high-complexity casework across multiple visa and permit types",
-    "Experience managing multiple concurrent immigration projects and priorities",
-    "Full professional proficiency in both Turkish and English",
-    "Customer-focused mindset with a strong commitment to delivering an exceptional employee experience"
+    "Participate in day-to-day product management for core products such as product delivery, client experience, and client communication strategies as well as help the team prioritize, negotiate, and remove obstacles to achi",
+    "6-10 years of relevant experience",
+    "Expertise for the Turkiye banking regulations, compliance and scheme rulebooks, experience in engagement with regulators and financial market infrastructure for payments and commercial cards",
+    "Bachelor’s degree/University degree",
+    "Master’s degree preferred"
    ],
-   "role": "Diğer",
-   "cv": 23,
+   "role": "Bankacılık & Finans",
+   "cv": 8,
    "eng": false
   },
   {
@@ -3035,41 +3432,37 @@
    "eng": false
   },
   {
-   "id": "wd:citi:261013924",
-   "company": "Citi",
-   "title": "Payments Product Lead, Vice President",
-   "location": "Istanbul  Turkey (Türkiye)",
+   "id": "sr:BoschGroup:744000166888218",
+   "company": "Bosch",
+   "title": "Smart Start Preventive Quality Engineer",
+   "location": "Bursa, tr (Türkiye)",
    "posted": "2026-12-14",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
-   "sector": "Bankacılık & Finans",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166888218",
+   "sector": "Teknoloji & IT",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
      "k": "ok"
     },
     {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "6+ yıl deneyim",
+     "t": "German şartı",
      "k": "bad"
     }
    ],
-   "years": 6,
+   "years": null,
    "req": [
-    "Participate in day-to-day product management for core products such as product delivery, client experience, and client communication strategies as well as help the team prioritize, negotiate, and remove obstacles to achi",
-    "6-10 years of relevant experience",
-    "Expertise for the Turkiye banking regulations, compliance and scheme rulebooks, experience in engagement with regulators and financial market infrastructure for payments and commercial cards",
-    "Bachelor’s degree/University degree",
-    "Master’s degree preferred"
+    "Very good command of English and Turkish"
    ],
-   "role": "Bankacılık & Finans",
-   "cv": 8,
-   "eng": false
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:ing:REQ-10126160",
@@ -3136,30 +3529,34 @@
    "eng": false
   },
   {
-   "id": "wd:icon:JR154100",
-   "company": "ICON",
-   "title": "Senior Clinical Research Associate",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR154100",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T14:16:17+00:00",
+   "id": "wd:jci:WD30287856",
+   "company": "Johnson Controls",
+   "title": "Sert Lehimleme Operatörü | İzmir (İstanbul'dan Başvurulara Açık)",
+   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
+   "posted": "2026-12-14",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul dışı",
+     "t": "Başlıkta başka şehir",
      "k": "bad"
     },
     {
-     "t": "Başlık: Senior",
+     "t": "Rol alanı uymuyor",
      "k": "bad"
     }
    ],
    "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
+   "req": [
+    "Tercihen meslek lisesi veya ilgili teknik bölümlerden mezun",
+    "Sert lehimleme, kaynak veya metal işleme alanında deneyimli (tercih sebebi)",
+    "Sert lehimleme veya metal işleme alanında deneyiminiz varsa ve kariyerinize İzmir'de devam etmek istiyorsanız sizi Johnson Controls ekibine katılmaya davet ediyoruz!"
+   ],
+   "role": "Diğer",
+   "cv": 16,
    "eng": false
   },
   {
@@ -3190,37 +3587,6 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:jci:WD30287856",
-   "company": "Johnson Controls",
-   "title": "Sert Lehimleme Operatörü | İzmir (İstanbul'dan Başvurulara Açık)",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-12-14",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Tercihen meslek lisesi veya ilgili teknik bölümlerden mezun",
-    "Sert lehimleme, kaynak veya metal işleme alanında deneyimli (tercih sebebi)",
-    "Sert lehimleme veya metal işleme alanında deneyiminiz varsa ve kariyerinize İzmir'de devam etmek istiyorsanız sizi Johnson Controls ekibine katılmaya davet ediyoruz!"
-   ],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
   },
   {
    "id": "wd:jj:R-114029",
@@ -3297,6 +3663,43 @@
    "eng": false
   },
   {
+   "id": "wd:msd:R428656",
+   "company": "MSD",
+   "title": "Associate Director, Safety & Environment",
+   "location": "USA - New Jersey - Rahway, IRL - Dublin - Leopardstown (Red Oak), SGP - Singapore - Singapore (50 Tuas West Dr), TUR - Istanbul - Istanbul (Levent), USA - Pennsylvania - West Point (United States of America)",
+   "posted": "2026-12-11",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Safety---Environment_R428656-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Extensive, progressively responsible process-safety experience in chemical, pharmaceutical, biochemical, petrochemical, manufacturing, or related process industries",
+    "Direct experience leading or participating in process hazard analysis, particularly HAZOP, and implementing process-safety program elements in a complex global organization",
+    "Bachelor's degree in a related field required",
+    "Master's degree preferred",
+    "We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds"
+   ],
+   "role": "Diğer",
+   "cv": 21,
+   "eng": false
+  },
+  {
    "id": "wd:novartis:REQ-10095066",
    "company": "Novartis",
    "title": "Satış Temsilcisi - İmmünoloji (İstanbul Anadolu)",
@@ -3370,76 +3773,6 @@
    "eng": true
   },
   {
-   "id": "wd:msd:R428656",
-   "company": "MSD",
-   "title": "Associate Director, Safety & Environment",
-   "location": "USA - New Jersey - Rahway, IRL - Dublin - Leopardstown (Red Oak), SGP - Singapore - Singapore (50 Tuas West Dr), TUR - Istanbul - Istanbul (Levent), USA - Pennsylvania - West Point (United States of America)",
-   "posted": "2026-12-11",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Safety---Environment_R428656-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Extensive, progressively responsible process-safety experience in chemical, pharmaceutical, biochemical, petrochemical, manufacturing, or related process industries",
-    "Direct experience leading or participating in process hazard analysis, particularly HAZOP, and implementing process-safety program elements in a complex global organization",
-    "Bachelor's degree in a related field required",
-    "Master's degree preferred",
-    "We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds"
-   ],
-   "role": "Diğer",
-   "cv": 21,
-   "eng": false
-  },
-  {
-   "id": "wd:carrier:30223736",
-   "company": "Carrier",
-   "title": "Danışma ve İdari Destek Personeli - Engelli",
-   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
-   "posted": "2026-12-11",
-   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Danma-ve-dari-Destek-Personeli---Engelli_30223736",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Şirketimize gelen ziyaretçi ve misafirleri karşılamak, profesyonel ve güler yüzlü bir karşılama deneyimi sunmak ve ilgili kişi veya birimlere yönlendirmek",
-    "İş seyahatleri kapsamında otel ve uçak rezervasyonlarını gerçekleştirmek",
-    "En az lise mezunu",
-    "tercihen ön lisans veya lisans mezunu",
-    "Tercihen temel veya orta seviyede İngilizce bilgisine sahip"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 16,
-   "eng": false
-  },
-  {
    "id": "wd:airliquidehr:R10106050",
    "company": "Air Liquide",
    "title": "Sales Representative",
@@ -3473,6 +3806,39 @@
    "role": "Satış & Presales",
    "cv": 46,
    "eng": true
+  },
+  {
+   "id": "wd:carrier:30223736",
+   "company": "Carrier",
+   "title": "Danışma ve İdari Destek Personeli - Engelli",
+   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
+   "posted": "2026-12-11",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Danma-ve-dari-Destek-Personeli---Engelli_30223736",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Şirketimize gelen ziyaretçi ve misafirleri karşılamak, profesyonel ve güler yüzlü bir karşılama deneyimi sunmak ve ilgili kişi veya birimlere yönlendirmek",
+    "İş seyahatleri kapsamında otel ve uçak rezervasyonlarını gerçekleştirmek",
+    "En az lise mezunu",
+    "tercihen ön lisans veya lisans mezunu",
+    "Tercihen temel veya orta seviyede İngilizce bilgisine sahip"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 16,
+   "eng": false
   },
   {
    "id": "wd:mastercard:R-294167",
@@ -3547,47 +3913,6 @@
    "eng": true
   },
   {
-   "id": "garanti:0000007628",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Avrupa 2 Bölge KOBİ Bankacılığı Müşteri İlişkileri Yöneticisi-Yönetmen",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-12-10",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007710/0000007628/avrupa-2-bolge-kobi-bankaciligi-musteri-iliskileri-yoneticisi-yonetmen",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-11T06:11:45+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Yönetmen",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Deneyimi ve sürekli öğrenme ile artan bilgi birikimi ile müşteri ile uzun vadeli çalışma ortamı sağlamayı ve bağlılığını arttırmayı, aynı zamanda hizmet kalitesini geliştirmeye odaklı çalışmayı amaç edinir",
-    "Müşteriye daha iyi bir deneyim yaşatma, müşteri memnuniyetini arttırma ve müşterinin ana bankası olma hedefiyle ilerler",
-    "Üniversitelerin lisans bölümlerinden mezunsan,",
-    "5 yıl görev deneyimine sahipsen,",
-    "Mali veri ve finansal analiz konusunda deneyimliysen"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 8,
-   "eng": false
-  },
-  {
    "id": "wd:stryker:R579117",
    "company": "Stryker",
    "title": "Kitroom Specialist",
@@ -3656,6 +3981,47 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
+  },
+  {
+   "id": "garanti:0000007628",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Avrupa 2 Bölge KOBİ Bankacılığı Müşteri İlişkileri Yöneticisi-Yönetmen",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-10",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007710/0000007628/avrupa-2-bolge-kobi-bankaciligi-musteri-iliskileri-yoneticisi-yonetmen",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Yönetmen",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Deneyimi ve sürekli öğrenme ile artan bilgi birikimi ile müşteri ile uzun vadeli çalışma ortamı sağlamayı ve bağlılığını arttırmayı, aynı zamanda hizmet kalitesini geliştirmeye odaklı çalışmayı amaç edinir",
+    "Müşteriye daha iyi bir deneyim yaşatma, müşteri memnuniyetini arttırma ve müşterinin ana bankası olma hedefiyle ilerler",
+    "Üniversitelerin lisans bölümlerinden mezunsan,",
+    "5 yıl görev deneyimine sahipsen,",
+    "Mali veri ve finansal analiz konusunda deneyimliysen"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 8,
+   "eng": false
   },
   {
    "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Business-Support-Specialist-GEM/1457506400/",
@@ -3974,6 +4340,35 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR166049",
+   "company": "ICON",
+   "title": "Contract Analyst 1",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Contract-Analyst-1_JR166049",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Bachelor's degree in Finance, Accounting, Business Administration, or related field",
+    "Experience in commercial contracting, contract management or complex B2B agreements",
+    "Experience coordinating legal, finance, operational and commercial stakeholder input",
+    "Experience identifying contractual, pricing and delivery risks and resolving or escalating them"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
    "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Office-Services-Support-T%C3%BCrkiye/1457096100/",
    "company": "Boston Scientific",
    "title": "Office Services Support - Türkiye",
@@ -4004,29 +4399,6 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 45,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR166049",
-   "company": "ICON",
-   "title": "Contract Analyst 1",
-   "location": "Turkey, Istanbul",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Contract-Analyst-1_JR166049",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-10T06:24:26+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 27,
    "eng": false
   },
   {
@@ -4722,69 +5094,6 @@
    "eng": true
   },
   {
-   "id": "wd:jj:R-114755",
-   "company": "Johnson & Johnson",
-   "title": "Market Acess Intern",
-   "location": "Istanbul, Turkey",
-   "posted": "2026-12-09",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/HEMAR-Intern_R-114755",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Good command of English (both verbal and written)",
-    "Highest degree of ethical standards and conduct all business dealings in accordance with J&J Innovative Medicine Credo"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000165695049",
-   "company": "Bosch",
-   "title": "Smart Start Maintenance Engineer",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-12-07",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695049",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Very good command of English"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:abbott:31169156",
    "company": "Abbott",
    "title": "Sr. Financial Analyst / Financial Analyst",
@@ -4893,6 +5202,35 @@
    "role": "Teknik Servis & Destek",
    "cv": 16,
    "eng": false
+  },
+  {
+   "id": "sr:BoschGroup:744000165695049",
+   "company": "Bosch",
+   "title": "Smart Start Maintenance Engineer",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695049",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Very good command of English"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:ing:REQ-10125793",
@@ -5888,6 +6226,84 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR134568",
+   "company": "ICON",
+   "title": "Clinical Python Developer",
+   "location": "Ireland, Dublin, Italy, Rome, Israel, Tel Aviv, Sweden, Lund, Hungary, Budapest, Croatia, Zagreb, Denmark, Copenhagen, Czech Republic, Prague, Turkey, Istanbul, France, Paris, Finland, Helsinki, Spain, Madrid, Slovakia, Bratislava, Bulgaria, Sofia, Serbia, Belgrade, Austria, Vienna, Romania, Bucharest, Greece, Athens, Portugal, Lisbon, Estonia, Tallinn, Poland, Warsaw, Germany, Mannheim, South Africa, Johannesburg, Georgia, Tbilisi, Regional Norway, UK, Reading, Latvia, Riga, Lithuania, Vilnius, Kenya",
+   "posted": "2026-12-10",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Developer",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Use your technical expertise with clinical data and report building, and experience gained through working with diverse and complex business processes and associated system infrastructures",
+    "4+ years’ experience as a Python Programmer / Visualisation Developer / Business Analyst utilising data warehouse pipelines",
+    "Strong hands-on experience with Python (and relevant libraries/packages) for data transformations and manipulations",
+    "o    Pyspark experience preferred",
+    "o    Pandas experienced also considered"
+   ],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR158356",
+   "company": "ICON",
+   "title": "Clinical Research Associate",
+   "location": "Turkey, Ankara, Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-09",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "You will bring relevant clinical trial monitoring experience, along with the following qualifications and skills",
+    "Required qualifications and experience:",
+    "Bachelor's degree in a scientific or healthcare-related field",
+    "Minimum of 2 years of experience as a Clinical Research Associate",
+    "Willingness to travel as required (approximately 60%)"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 30,
+   "eng": false
+  },
+  {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050155EXTERNALENGLOBAL",
    "company": "GE HealthCare",
    "title": "Global Customs Classification Specialist",
@@ -6126,6 +6542,43 @@
    ],
    "role": "Mühendislik & Proje",
    "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "wd:bristolmyerssquibb:R1608893",
+   "company": "Bristol Myers Squibb",
+   "title": "Medical Science Liaison",
+   "location": "Istanbul - TR (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Istanbul---TR/Medical-Science-Liaison_R1608893",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Medical Science Liaison",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Degree Requirements",
+    "Medical Degree, Physician, Pharmacist",
+    "Experience Requirements",
+    "Experience in oncology and/or hematology disease area is a plus",
+    "Excellent English language skills, spoken and written"
+   ],
+   "role": "Diğer",
+   "cv": 30,
    "eng": false
   },
   {
@@ -6498,6 +6951,45 @@
    "eng": false
   },
   {
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
+   "posted": "2026-11-02",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Degree in Engineering, Business Administration, Information Technology, or related field",
+    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
+    "Proficiency in both spoken & written English language is required"
+   ],
+   "role": "Diğer",
+   "cv": 26,
+   "eng": true
+  },
+  {
    "id": "wd:iqvia:R1574655",
    "company": "IQVIA",
    "title": "Experienced Local Trial Manager - Sponsor Dedicated",
@@ -6537,45 +7029,6 @@
    "role": "Diğer",
    "cv": 25,
    "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
-   "posted": "2026-11-02",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Degree in Engineering, Business Administration, Information Technology, or related field",
-    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
-    "Proficiency in both spoken & written English language is required"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": true
   },
   {
    "id": "wd:ing:REQ-10123616",
@@ -7246,6 +7699,43 @@
    "req": [],
    "role": "Mühendislik & Proje",
    "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR154095",
+   "company": "ICON",
+   "title": "Site Engagement Liaison",
+   "location": "Turkey, Istanbul, Turkey, Ankara (Türkiye)",
+   "posted": "2026-06-22",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "You will bring relevant clinical research experience, along with the following qualifications and skills",
+    "Required qualifications and experience:",
+    "Bachelor's degree in life sciences or a related field",
+    "Previous experience in clinical research, site management, or a related field preferred",
+    "Willingness to travel as required (approximately 60%)"
+   ],
+   "role": "Diğer",
+   "cv": 25,
    "eng": false
   },
   {
@@ -8866,145 +9356,6 @@
    "eng": false
   },
   {
-   "id": "wd:bristolmyerssquibb:R1608893",
-   "company": "Bristol Myers Squibb",
-   "title": "Medical Science Liaison",
-   "location": "Istanbul - TR",
-   "posted": "",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Istanbul---TR/Medical-Science-Liaison_R1608893",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Medical Science Liaison",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:spgi:332205",
-   "company": "S&P Global",
-   "title": "Customer Success Manager (Fluent Russian)",
-   "location": "Istanbul, TR",
-   "posted": "",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Customer-Success-Manager_332205-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR154095",
-   "company": "ICON",
-   "title": "Site Engagement Liaison",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR158356",
-   "company": "ICON",
-   "title": "Clinical Research Associate",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR134568",
-   "company": "ICON",
-   "title": "Clinical Python Developer",
-   "location": "29 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Developer",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 25,
-   "eng": false
-  },
-  {
    "id": "sr:BoschGroup:744000164804619",
    "company": "Bosch",
    "title": "SAP Process Expert - Source to Pay ",
@@ -9033,43 +9384,6 @@
    ],
    "role": "Diğer",
    "cv": 31,
-   "eng": true
-  },
-  {
-   "id": "wd:analogdevices:R267006",
-   "company": "Analog Devices",
-   "title": "Analog/Mixed Signal Engineering Intern",
-   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
-   "posted": "2026-12-01",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Analog-Mixed-Signal-Engineering-Intern_R267006",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "This role is ideal for university students who are interested in analog and mixed-signal IC design and eager to gain hands-on experience working on real semiconductor development projects in a global engineering environm",
-    "Support transistor-level analog and mixed-signal IC design, simulation, and verification under the guidance of experienced engineers",
-    "Currently pursuing a BS degree in Electrical/Electronics Engineering or a related field",
-    "Coursework or project experience related to analog IC design, microelectronics, or semiconductor devices",
-    "Previous professional IC design experience is not required"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
    "eng": true
   },
   {
@@ -9109,37 +9423,6 @@
     "Professional proficiency in English (both written and spoken)"
    ],
    "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000163810946",
-   "company": "Bosch",
-   "title": "Quality Smart Start",
-   "location": "Manisa, tr (Türkiye)",
-   "posted": "2026-11-26",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163810946",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
-    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
-    "Excellent command in English"
-   ],
-   "role": "Kalite & Regülasyon",
    "cv": 40,
    "eng": true
   },
@@ -9187,6 +9470,77 @@
    "role": "Mühendislik & Proje",
    "cv": 38,
    "eng": true
+  },
+  {
+   "id": "sr:BoschGroup:744000163810946",
+   "company": "Bosch",
+   "title": "Quality Smart Start",
+   "location": "Manisa, tr (Türkiye)",
+   "posted": "2026-11-26",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163810946",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Excellent command in English"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:hpe:1218562",
+   "company": "HPE",
+   "title": "Partner Business Manager",
+   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Education and Experience:",
+    "University or Bachelor's degree preferred, or equivalent experience",
+    "Typically 6-10+ years of selling experience at end-user account or partner level",
+    "Experience selling to partners in a complex environment"
+   ],
+   "role": "Diğer",
+   "cv": 11,
+   "eng": false
   },
   {
    "id": "wd:analogdevices:R266999",
@@ -9250,76 +9604,6 @@
    "eng": false
   },
   {
-   "id": "wd:hpe:1218562",
-   "company": "HPE",
-   "title": "Partner Business Manager",
-   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Education and Experience:",
-    "University or Bachelor's degree preferred, or equivalent experience",
-    "Typically 6-10+ years of selling experience at end-user account or partner level",
-    "Experience selling to partners in a complex environment"
-   ],
-   "role": "Diğer",
-   "cv": 11,
-   "eng": false
-  },
-  {
-   "id": "sr:BoschGroup:744000163386384",
-   "company": "Bosch",
-   "title": "Foreign Trade Smart Start - Gebze",
-   "location": "Kocaeli, tr (Türkiye)",
-   "posted": "2026-11-24",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163386384",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "2nd, 3rd or 4th year Bachelor's student in Logistics, Engineering or Business Administration,",
-    "Excellent command of written and spoken English,"
-   ],
-   "role": "Diğer",
-   "cv": 31,
-   "eng": true
-  },
-  {
    "id": "wd:jci:WD30285992",
    "company": "Johnson Controls",
    "title": "Sales Account Manager – BMS & Controls",
@@ -9358,6 +9642,36 @@
    ],
    "role": "Satış & Presales",
    "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sr:BoschGroup:744000163386384",
+   "company": "Bosch",
+   "title": "Foreign Trade Smart Start - Gebze",
+   "location": "Kocaeli, tr (Türkiye)",
+   "posted": "2026-11-24",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163386384",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "2nd, 3rd or 4th year Bachelor's student in Logistics, Engineering or Business Administration,",
+    "Excellent command of written and spoken English,"
+   ],
+   "role": "Diğer",
+   "cv": 31,
    "eng": true
   },
   {
@@ -9704,6 +10018,43 @@
    "eng": true
   },
   {
+   "id": "wd:analogdevices:R266035",
+   "company": "Analog Devices",
+   "title": "Associate Engineer, Product Applications",
+   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
+   "posted": "2026-11-05",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Product-Applications_R266035",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "1 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 1,
+   "req": [
+    "For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives",
+    "For more than 55 years, Analog Devices, Inc",
+    "Travel globally to engage with key partner customers and ADI internal design staff",
+    "Preferred Qualifications & Experience:",
+    "1+ years of automotive applications, electronics design, or product definition experience"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 44,
+   "eng": false
+  },
+  {
    "id": "sr:BoschGroup:744000159887118",
    "company": "Bosch",
    "title": "Smart Start Data Analytics & Digitalization Engineer",
@@ -9760,76 +10111,6 @@
    "role": "Mühendislik & Proje",
    "cv": 38,
    "eng": true
-  },
-  {
-   "id": "wd:analogdevices:R266035",
-   "company": "Analog Devices",
-   "title": "Associate Engineer, Product Applications",
-   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
-   "posted": "2026-11-05",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Product-Applications_R266035",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "1 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 1,
-   "req": [
-    "For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives",
-    "For more than 55 years, Analog Devices, Inc",
-    "Travel globally to engage with key partner customers and ADI internal design staff",
-    "Preferred Qualifications & Experience:",
-    "1+ years of automotive applications, electronics design, or product definition experience"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 44,
-   "eng": false
-  },
-  {
-   "id": "sr:BoschGroup:744000159606940",
-   "company": "Bosch",
-   "title": "Purchasing Smart Start",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-11-04",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159606940",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
-    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
-    "Academic projects or work experience",
-    "Significant project and/or internship experience demonstrating individual and team work abilities",
-    "Good command of written and spoken English"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 21,
-   "eng": false
   },
   {
    "id": "wd:analogdevices:R268140",
@@ -9965,51 +10246,6 @@
    "role": "Mühendislik & Proje",
    "cv": 40,
    "eng": false
-  },
-  {
-   "id": "wd:analogdevices:R268398",
-   "company": "Analog Devices",
-   "title": "Staff RFIC Design Engineer",
-   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
-   "posted": "2026-11-02",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Staff-RFIC-Design-Engineer_R268398",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Design Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "You’ll act as a resource for colleagues with less experience by mentoring and providing technical direction, and you’ll influence effectively across and up/down the organization",
-    "Degree  in Electrical Engineering (PhD preferred) or equivalent",
-    "Typically requires  7+ years  relevant experience",
-    "Experience in circuit design environments such as  Cadence  and  ADS",
-    "Demonstrated IC tape-out experience is needed"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 34,
-   "eng": true
   },
   {
    "id": "sr:BoschGroup:744000158719009",
@@ -10168,40 +10404,6 @@
    "eng": true
   },
   {
-   "id": "sr:BoschGroup:744000157155355",
-   "company": "Bosch",
-   "title": "Smart Start Automation Engineer",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-10-22",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157155355",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Automation Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Experience with AI-related projects or tools is a plus",
-    "Very good command of English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 38,
-   "eng": true
-  },
-  {
    "id": "wd:analogdevices:R267537",
    "company": "Analog Devices",
    "title": "Principal  RF Application Engineer",
@@ -10247,6 +10449,40 @@
    "eng": true
   },
   {
+   "id": "sr:BoschGroup:744000157155355",
+   "company": "Bosch",
+   "title": "Smart Start Automation Engineer",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-10-22",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157155355",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience with AI-related projects or tools is a plus",
+    "Very good command of English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 38,
+   "eng": true
+  },
+  {
    "id": "wd:gevernova:R5047716",
    "company": "GE Vernova",
    "title": "Automation & Digitalization Maintenance Engineer",
@@ -10285,46 +10521,6 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 34,
-   "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000154921219",
-   "company": "Bosch",
-   "title": "Design Engineer",
-   "location": "Manisa, tr (Türkiye)",
-   "posted": "2026-10-12",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154921219",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Design Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Bachelor’s or Master’s degree in Mechanical Engineering (or a related field)",
-    "5+ years of proven experience in the design and development of parts and assemblies for series production (preferably in HVAC)",
-    "Experience in supplier management, cross-functional collaboration, and technical negotiations",
-    "Fluent in English (spoken and written)"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 33,
    "eng": true
   },
   {
@@ -10507,43 +10703,6 @@
    "role": "Mühendislik & Proje",
    "cv": 39,
    "eng": true
-  },
-  {
-   "id": "wd:analogdevices:R266034",
-   "company": "Analog Devices",
-   "title": "Associate Designer, Layout",
-   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
-   "posted": "2026-09-29",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Design-Evaluation-Engineering_R266034",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Designer",
-     "k": "bad"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives",
-    "At Analog Devices Automotive Cabin Experience Istanbul Design Center, you will be able to work together with a global team, who has designed and introduced many successful products that won sockets from top car makers in",
-    "Preferred Qualifications & Experience:",
-    "Experience in semiconductors and layout design is preferred",
-    "High speed and low power Analog IC Layout and Verification experience is a plus"
-   ],
-   "role": "Diğer",
-   "cv": 32,
-   "eng": false
   },
   {
    "id": "sr:BoschGroup:744000152111059",
@@ -10784,51 +10943,6 @@
    "eng": true
   },
   {
-   "id": "wd:analogdevices:R265610",
-   "company": "Analog Devices",
-   "title": "Senior Embedded Software Engineer",
-   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
-   "posted": "2026-08-31",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Senior-Embedded-Software-Engineer_R265610-1",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "5+ years of experience in embedded systems engineering, with a focus on RF systems",
-    "Experience with microcontrollers, DSPs, FPGAs, and SoCs used in RF applications",
-    "Experience with embedded Linux, RTOS, and hardware abstraction layers",
-    "Job Req Type: Experienced",
-    "Required Travel: Yes, 10% of the time"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "gh:dreamgames:4958794101",
    "company": "Dream Games",
    "title": "AI Engineer, Performance Marketing",
@@ -10918,6 +11032,41 @@
    "eng": false
   },
   {
+   "id": "wd:maersk:R190704",
+   "company": "Maersk",
+   "title": "Maersk Project Logistics BD Manager, Eastern Mediterranean",
+   "location": "Turkey, Istanbul, 34768 (Türkiye)",
+   "posted": "2026-07-27",
+   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Maersk-Project-Logistics-BDM--Eastern-Mediterranean_R190704",
+   "sector": "Lojistik",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience across regional trade corridors is an advantage",
+    "Open to customer-facing travels in Türkiye to be expected on a regular basis, ad-hoc travels within the Eastern Mediterranean area",
+    "Fluency in English and Turkish (verbal and written)"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 33,
+   "eng": false
+  },
+  {
    "id": "sr:BoschGroup:744000138606539",
    "company": "Bosch",
    "title": "Logistics Smart Start",
@@ -10946,37 +11095,6 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:maersk:R190704",
-   "company": "Maersk",
-   "title": "Maersk Project Logistics BD Manager, Eastern Mediterranean",
-   "location": "Turkey, Istanbul, 34768",
-   "posted": "",
-   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Maersk-Project-Logistics-BDM--Eastern-Mediterranean_R190704",
-   "sector": "Lojistik",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Operasyon & Tedarik",
-   "cv": 28,
-   "eng": false
   },
   {
    "id": "wd:novartis:REQ-10077588",
@@ -11810,92 +11928,6 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "wd:abbott:31166518",
-   "company": "Abbott",
-   "title": "Third Party Manufacturer QA Sr.Associate (TPM QA )",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-11-04",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-QA-SrAssociate--TPM-QA--_31166518",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:38:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr.",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%40 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Bachelor’s degree in pharmacy, Chemistry, Chemical Engineering, or a related scientific discipline",
-    "Minimum 5-7 years of experience in Quality Assurance (QA), Quality Control (QC), and/or pharmaceutical manufacturing within a GMP-regulated environment",
-    "Proficiency in written and spoken English, including technical documentation and report writing",
-    "Willingness and flexibility to travel domestically and internationally up to 40 % of the time",
-    "TRAVEL:"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:abbott:31166517",
-   "company": "Abbott",
-   "title": "Third Party Manufacturer and Technical Transfer QA Manager– EMEA",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-11-04",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Third-Party-Manufacturer-and-Technical-Transfer-QA-Manager--EMEA_31166517",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:38:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%40 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "10+ years of supervisory experience in Quality Assurance, Operations, or Pharmaceutical Engineering, including a minimum of 5 years of experience in Quality Assurance and/or Quality Control functions",
-    "Extensive experience with cGMP requirements, quality management systems, team leadership, and Quality Assurance/Quality Control management for sterile and non-sterile pharmaceutical products",
-    "Excellent written and verbal communication skills in English, including technical report writing",
-    "Willingness and ability to travel up to 40% of the time",
-    "TRAVEL:"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
    "eng": false
   },
   {
