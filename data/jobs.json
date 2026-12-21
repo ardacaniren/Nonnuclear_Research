@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-21T13:10:48+00:00",
+ "updated": "2026-12-21T13:16:00+00:00",
  "jobs": [
+  {
+   "id": "jooble:868554836323773724",
+   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
+   "title": "Patient Care Technician - PCT (Fresenius Medical Care)",
+   "location": "Silverton, TX, Türkiye",
+   "posted": "2026-12-20",
+   "url": "https://jooble.org/away/868554836323773724?p=1&pos=1&rgn=46417&cid=27125&ckey=Fresenius&jobAge=31&relb=10&brelb=10&scr=65.50201&bscr=65.50201&aq=-6089941502618734809&elckey=-500665275754001973",
+   "sector": "Diğer (toplayıcı)",
+   "first_seen": "2026-12-21T13:16:00+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 9,
+   "eng": false
+  },
+  {
+   "id": "jooble:2836536838731888085",
+   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
+   "title": "Technician - Level 3 **SIGN ON BONUS $2,500.00*** (Sunbelt Rentals, Inc.)",
+   "location": "Turkey, TX, Türkiye",
+   "posted": "2026-12-14",
+   "url": "https://jooble.org/desc/2836536838731888085?ckey=service+engineer&rgn=46417&pos=3&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=175&brelb=100&bscr=11.187864&scr=11.187864",
+   "sector": "Diğer (toplayıcı)",
+   "first_seen": "2026-12-21T13:16:00+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 9,
+   "eng": false
+  },
+  {
+   "id": "jooble:-6672920538833279099",
+   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
+   "title": "Construction Data Capture Technician (Turkey, TX) (CloudFactory)",
+   "location": "Turkey, TX, Türkiye",
+   "posted": "2026-11-17",
+   "url": "https://jooble.org/desc/-6672920538833279099?ckey=service+engineer&rgn=46417&pos=4&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=799&brelb=100&bscr=9.698795&scr=9.698795",
+   "sector": "Diğer (toplayıcı)",
+   "first_seen": "2026-12-21T13:16:00+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    },
+    {
+     "t": "Başlık: Cloud",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Prior experience on active construction, civil engineering, or surveying sites",
+    "Experience"
+   ],
+   "role": "IT & Altyapı",
+   "cv": 19,
+   "eng": false
+  },
+  {
+   "id": "jooble:-1421089794686709086",
+   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
+   "title": "Data Capture Technician - Construction AI (TRUCKING PEOPLE)",
+   "location": "Turkey, TX, Türkiye",
+   "posted": "2026-11-13",
+   "url": "https://jooble.org/desc/-1421089794686709086?ckey=service+engineer&rgn=46417&pos=2&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=919&brelb=100&bscr=11.346521&scr=11.346521",
+   "sector": "Diğer (toplayıcı)",
+   "first_seen": "2026-12-21T13:16:00+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "-  Construction, surveying, or civil engineering experience preferred, not required",
+    "- Hands-On Technology Experience"
+   ],
+   "role": "Diğer",
+   "cv": 19,
+   "eng": false
+  },
+  {
+   "id": "jooble:2202387271263388848",
+   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
+   "title": "Traveling Commercial HVAC Service Technician (AIR Control Concepts)",
+   "location": "Turkey, TX, Türkiye",
+   "posted": "2026-11-12",
+   "url": "https://jooble.org/desc/2202387271263388848?ckey=service+engineer&rgn=46417&pos=1&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=943&brelb=100&bscr=23.0242&scr=23.0242",
+   "sector": "Diğer (toplayıcı)",
+   "first_seen": "2026-12-21T13:16:00+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Job Title : Traveling Commercial HVAC Service Technician",
+    "Job Location : Global (traveling position)",
+    "Pay Range : $30-60/hour DOE + travel stipends + premium benefits + potential sign-on bonus"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 9,
+   "eng": false
+  },
+  {
+   "id": "jooble:4970347013968436029",
+   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
+   "title": "Independent Housing Occupancy Specialist (FAR Inspections)",
+   "location": "Silverton, TX, Türkiye",
+   "posted": "2026-09-25",
+   "url": "https://jooble.org/desc/4970347013968436029?ckey=technical+specialist&rgn=46417&pos=5&groupId=2065&elckey=-1655551883813489962&p=1&aq=-8134118945921682708&cid=27125&jobAge=2095&brelb=100&bscr=7.5161805&scr=7.5161805",
+   "sector": "Diğer (toplayıcı)",
+   "first_seen": "2026-12-21T13:16:00+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "Türkiye (şehir belirsiz)",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
   {
    "id": "amazon:10631788",
    "company": "Amazon / AWS",
