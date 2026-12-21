@@ -615,10 +615,29 @@ def fetch_jooble(http: Http, src: dict) -> list[dict]:
     if not key:
         raise RuntimeError("JOOBLE_KEY tanımlı değil (README'deki adımlarla ücretsiz anahtar eklenebilir)")
     seen, jobs = set(), []
+    # Anahtar ülkeye bağlı olabilir: hangi adres + konum yazımı sonuç veriyorsa onu kullan
+    combo, tried = None, []
+    for host in ("tr.jooble.org", "jooble.org"):
+        for loc in ("Istanbul", "İstanbul", "Istanbul, Turkey", ""):
+            try:
+                d = http.post_json(f"https://{host}/api/{key}", {"keywords": "engineer", "location": loc})
+                n = d.get("totalCount") or len(d.get("jobs") or [])
+            except Exception as e:  # noqa: BLE001
+                n = f"hata {type(e).__name__}"
+            tried.append(f"{host}/{loc or '-'}={n}")
+            if isinstance(n, int) and n > 0:
+                combo = (host, loc)
+                break
+        if combo:
+            break
+    src.setdefault("_debug", []).append("Jooble deneme: " + ", ".join(tried))
+    if not combo:
+        raise RuntimeError("Jooble hiç sonuç döndürmedi: " + ", ".join(tried))
+    host, loc = combo
     queries = [(q, None) for q in JOOBLE_QUERIES] + list(JOOBLE_COMPANIES)
     for q, must in queries:
         for page in (1, 2):
-            data = http.post_json(f"https://jooble.org/api/{key}", {"keywords": q, "location": "İstanbul", "page": str(page)})
+            data = http.post_json(f"https://{host}/api/{key}", {"keywords": q, "location": loc, "page": str(page)})
             items = data.get("jobs") or []
             for j in items:
                 jid = str(j.get("id") or j.get("link"))
