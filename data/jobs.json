@@ -1,174 +1,6 @@
 {
- "updated": "2026-12-21T13:16:00+00:00",
+ "updated": "2026-12-21T13:19:45+00:00",
  "jobs": [
-  {
-   "id": "jooble:868554836323773724",
-   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
-   "title": "Patient Care Technician - PCT (Fresenius Medical Care)",
-   "location": "Silverton, TX, Türkiye",
-   "posted": "2026-12-20",
-   "url": "https://jooble.org/away/868554836323773724?p=1&pos=1&rgn=46417&cid=27125&ckey=Fresenius&jobAge=31&relb=10&brelb=10&scr=65.50201&bscr=65.50201&aq=-6089941502618734809&elckey=-500665275754001973",
-   "sector": "Diğer (toplayıcı)",
-   "first_seen": "2026-12-21T13:16:00+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 9,
-   "eng": false
-  },
-  {
-   "id": "jooble:2836536838731888085",
-   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
-   "title": "Technician - Level 3 **SIGN ON BONUS $2,500.00*** (Sunbelt Rentals, Inc.)",
-   "location": "Turkey, TX, Türkiye",
-   "posted": "2026-12-14",
-   "url": "https://jooble.org/desc/2836536838731888085?ckey=service+engineer&rgn=46417&pos=3&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=175&brelb=100&bscr=11.187864&scr=11.187864",
-   "sector": "Diğer (toplayıcı)",
-   "first_seen": "2026-12-21T13:16:00+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 9,
-   "eng": false
-  },
-  {
-   "id": "jooble:-6672920538833279099",
-   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
-   "title": "Construction Data Capture Technician (Turkey, TX) (CloudFactory)",
-   "location": "Turkey, TX, Türkiye",
-   "posted": "2026-11-17",
-   "url": "https://jooble.org/desc/-6672920538833279099?ckey=service+engineer&rgn=46417&pos=4&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=799&brelb=100&bscr=9.698795&scr=9.698795",
-   "sector": "Diğer (toplayıcı)",
-   "first_seen": "2026-12-21T13:16:00+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    },
-    {
-     "t": "Başlık: Cloud",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Prior experience on active construction, civil engineering, or surveying sites",
-    "Experience"
-   ],
-   "role": "IT & Altyapı",
-   "cv": 19,
-   "eng": false
-  },
-  {
-   "id": "jooble:-1421089794686709086",
-   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
-   "title": "Data Capture Technician - Construction AI (TRUCKING PEOPLE)",
-   "location": "Turkey, TX, Türkiye",
-   "posted": "2026-11-13",
-   "url": "https://jooble.org/desc/-1421089794686709086?ckey=service+engineer&rgn=46417&pos=2&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=919&brelb=100&bscr=11.346521&scr=11.346521",
-   "sector": "Diğer (toplayıcı)",
-   "first_seen": "2026-12-21T13:16:00+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "-  Construction, surveying, or civil engineering experience preferred, not required",
-    "- Hands-On Technology Experience"
-   ],
-   "role": "Diğer",
-   "cv": 19,
-   "eng": false
-  },
-  {
-   "id": "jooble:2202387271263388848",
-   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
-   "title": "Traveling Commercial HVAC Service Technician (AIR Control Concepts)",
-   "location": "Turkey, TX, Türkiye",
-   "posted": "2026-11-12",
-   "url": "https://jooble.org/desc/2202387271263388848?ckey=service+engineer&rgn=46417&pos=1&groupId=39625&elckey=-8710057838297972076&p=1&aq=-2202081194899327310&cid=27125&jobAge=943&brelb=100&bscr=23.0242&scr=23.0242",
-   "sector": "Diğer (toplayıcı)",
-   "first_seen": "2026-12-21T13:16:00+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Job Title : Traveling Commercial HVAC Service Technician",
-    "Job Location : Global (traveling position)",
-    "Pay Range : $30-60/hour DOE + travel stipends + premium benefits + potential sign-on bonus"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 9,
-   "eng": false
-  },
-  {
-   "id": "jooble:4970347013968436029",
-   "company": "Jooble (Kariyer.net, LinkedIn, Indeed vb. toplu)",
-   "title": "Independent Housing Occupancy Specialist (FAR Inspections)",
-   "location": "Silverton, TX, Türkiye",
-   "posted": "2026-09-25",
-   "url": "https://jooble.org/desc/4970347013968436029?ckey=technical+specialist&rgn=46417&pos=5&groupId=2065&elckey=-1655551883813489962&p=1&aq=-8134118945921682708&cid=27125&jobAge=2095&brelb=100&bscr=7.5161805&scr=7.5161805",
-   "sector": "Diğer (toplayıcı)",
-   "first_seen": "2026-12-21T13:16:00+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "Türkiye (şehir belirsiz)",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
   {
    "id": "amazon:10631788",
    "company": "Amazon / AWS",
@@ -205,6 +37,68 @@
    "role": "Diğer",
    "cv": 16,
    "eng": false
+  },
+  {
+   "id": "sr:BoschGroup:744000168225765",
+   "company": "Bosch",
+   "title": " Sales Logistics Smart Start ",
+   "location": "Manisa, tr (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168225765",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Excellent command of written and spoken English"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sr:BoschGroup:744000168224668",
+   "company": "Bosch",
+   "title": "Development Engineer Smart Start",
+   "location": "Manisa, tr (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168224668",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Good command of written and spoken English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 38,
+   "eng": true
   },
   {
    "id": "wd:jj:R-117409",
@@ -399,68 +293,6 @@
    "role": "Satış & Presales",
    "cv": 13,
    "eng": false
-  },
-  {
-   "id": "sr:BoschGroup:744000168225765",
-   "company": "Bosch",
-   "title": " Sales Logistics Smart Start ",
-   "location": "Manisa, tr (Türkiye)",
-   "posted": "2026-12-21",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168225765",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
-    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
-    "Excellent command of written and spoken English"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000168224668",
-   "company": "Bosch",
-   "title": "Development Engineer Smart Start",
-   "location": "Manisa, tr (Türkiye)",
-   "posted": "2026-12-21",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168224668",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
-    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
-    "Good command of written and spoken English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 38,
-   "eng": true
   },
   {
    "id": "wd:analogdevices:R261905",
@@ -1661,8 +1493,8 @@
    "id": "wd:pg:R000164898",
    "company": "Procter & Gamble",
    "title": "Advocacy & Influencer Manager",
-   "location": "ISTANBUL GENERAL OFFICE (Türkiye)",
-   "posted": "2026-12-16",
+   "location": "ISTANBUL GENERAL OFFICE",
+   "posted": "",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ISTANBUL-GENERAL-OFFICE/Advocacy---Influencer-Manager_R000164898",
    "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-19T12:15:54+00:00",
@@ -1683,12 +1515,7 @@
     }
    ],
    "years": null,
-   "req": [
-    "As Advocacy & Talkability Manager you’ll own end-to-end influencer partnerships, strategy and execution from insight generation and talent selection to content delivery, event management, gifting experiences and performa",
-    "- Previous experience in influencer marketing, social media, or creator partnerships is required",
-    "- Influencer Marketing Experience: Proven experience in hiring, developing and executing successful influencer and digital",
-    "Experienced Professionals"
-   ],
+   "req": [],
    "role": "Diğer",
    "cv": 13,
    "eng": false
@@ -2048,7 +1875,7 @@
    "company": "Abbott",
    "title": "Bölge Müdürü - Diyarbakır",
    "location": "Türkiye - Istanbul",
-   "posted": "2026-12-15",
+   "posted": "",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Blge-Mdr---Diyarbakr_31169794",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-18T22:01:56+00:00",
@@ -2066,21 +1893,12 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
     }
    ],
-   "years": 3,
-   "req": [
-    "Üniversite mezunu",
-    "İlaç sektöründe minimum 3 yıl satış deneyimine sahip",
-    "Seyahat engeli bulunmayan,",
-    "TRAVEL:"
-   ],
+   "years": null,
+   "req": [],
    "role": "Diğer",
-   "cv": 40,
+   "cv": 30,
    "eng": false
   },
   {
@@ -2763,43 +2581,6 @@
    "eng": true
   },
   {
-   "id": "wd:cisco:2033129",
-   "company": "Cisco",
-   "title": "Account Executive - Portfolio - Turkey",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-12-18",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Account-Executive---Portfolio---Turkey_2033129",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "Bachelor’s degree in Business, Computer Science, Engineering, or a related field",
-    "Minimum of 7+ years of experience in B2B Enterprise Sales, specifically selling networking, security, or cloud software solutions",
-    "Experience running a portfolio of Enterprise-level accounts",
-    "Professional fluency in both English and Turkish (written and verbal)",
-    "We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds"
-   ],
-   "role": "Satış & Presales",
-   "cv": 26,
-   "eng": true
-  },
-  {
    "id": "sr:BoschGroup:744000167811349",
    "company": "Bosch",
    "title": "SAP S/4HANA Transformation Project Specialist",
@@ -2837,6 +2618,43 @@
    "eng": true
   },
   {
+   "id": "wd:cisco:2033129",
+   "company": "Cisco",
+   "title": "Account Executive - Portfolio - Turkey",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-18",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Istanbul-Turkey/Account-Executive---Portfolio---Turkey_2033129",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "Bachelor’s degree in Business, Computer Science, Engineering, or a related field",
+    "Minimum of 7+ years of experience in B2B Enterprise Sales, specifically selling networking, security, or cloud software solutions",
+    "Experience running a portfolio of Enterprise-level accounts",
+    "Professional fluency in both English and Turkish (written and verbal)",
+    "We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds"
+   ],
+   "role": "Satış & Presales",
+   "cv": 26,
+   "eng": true
+  },
+  {
    "id": "ph:https://careers.gehealthcare.com/global/en:GEVGHLGLOBALR4050385EXTERNALENGLOBAL",
    "company": "GE HealthCare",
    "title": "Options, Upgrades and CPO Leader, TCA",
@@ -2870,6 +2688,40 @@
     "Willingness and ability to travel as required"
    ],
    "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sr:BoschGroup:744000167380310",
+   "company": "Bosch",
+   "title": "Project Purchasing Engineer ",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-12-16",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380310",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "German şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Foreign language English and German will be an asset,",
+    "Preferable 2 years experience in project purchasing"
+   ],
+   "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": false
   },
@@ -2950,40 +2802,6 @@
    "eng": false
   },
   {
-   "id": "sr:BoschGroup:744000167380310",
-   "company": "Bosch",
-   "title": "Project Purchasing Engineer ",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-12-16",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380310",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "German şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Foreign language English and German will be an asset,",
-    "Preferable 2 years experience in project purchasing"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:ing:REQ-10126314",
    "company": "ING",
    "title": "AI Risk & Model Risk Governance Expert",
@@ -3018,69 +2836,6 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:citi:26996593",
-   "company": "Citi",
-   "title": "AML CRIU HUB Junior Analyst",
-   "location": "Istanbul  Turkey (Türkiye)",
-   "posted": "2026-12-15",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/AML-CRIU-HUB-Junior-Analyst_26996593-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "0-4 years’ relevant experience",
-    "Both English and Turkish is required"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:mastercard:R-275137",
-   "company": "Mastercard",
-   "title": "Senior Managing Consultant, Cybersecurity Lead Generation",
-   "location": "Besiktas, Istanbul Turkey (Türkiye)",
-   "posted": "2026-12-15",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Senior-Managing-Consultant--Cybersecurity-Business-Development_R-275137",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "By expanding into areas such as fraud prevention, loyalty, personalisation, and data analytics, Mastercard now supports banks, merchants, and governments in delivering smarter, more secure, and highly personalised custom",
-    "Cybersecurity experience:",
-    "5+ years’ work experience which includes time spent in cybersecurity consulting with team management responsibility",
-    "Working experience with consulting and/or technologies such as cyber threat intelligence, security awareness and training, cloud security, crisis and incident response management, third party risk management, threat and ",
-    "Demonstrated experience managing cross-functional initiatives and aligning diverse stakeholders toward common goals"
-   ],
-   "role": "Diğer",
-   "cv": 8,
    "eng": false
   },
   {
@@ -3190,6 +2945,69 @@
    "role": "Mühendislik & Proje",
    "cv": 33,
    "eng": true
+  },
+  {
+   "id": "wd:mastercard:R-275137",
+   "company": "Mastercard",
+   "title": "Senior Managing Consultant, Cybersecurity Lead Generation",
+   "location": "Besiktas, Istanbul Turkey (Türkiye)",
+   "posted": "2026-12-15",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Senior-Managing-Consultant--Cybersecurity-Business-Development_R-275137",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "By expanding into areas such as fraud prevention, loyalty, personalisation, and data analytics, Mastercard now supports banks, merchants, and governments in delivering smarter, more secure, and highly personalised custom",
+    "Cybersecurity experience:",
+    "5+ years’ work experience which includes time spent in cybersecurity consulting with team management responsibility",
+    "Working experience with consulting and/or technologies such as cyber threat intelligence, security awareness and training, cloud security, crisis and incident response management, third party risk management, threat and ",
+    "Demonstrated experience managing cross-functional initiatives and aligning diverse stakeholders toward common goals"
+   ],
+   "role": "Diğer",
+   "cv": 8,
+   "eng": false
+  },
+  {
+   "id": "wd:citi:26996593",
+   "company": "Citi",
+   "title": "AML CRIU HUB Junior Analyst",
+   "location": "Istanbul  Turkey (Türkiye)",
+   "posted": "2026-12-15",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/AML-CRIU-HUB-Junior-Analyst_26996593-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "0-4 years’ relevant experience",
+    "Both English and Turkish is required"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 25,
+   "eng": false
   },
   {
    "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP101730EXTERNALENGLOBAL",
@@ -3458,37 +3276,37 @@
    "eng": false
   },
   {
-   "id": "wd:gevernova:R5058820",
-   "company": "GE Vernova",
-   "title": "Immigration Analyst",
-   "location": "Istanbul (Türkiye)",
+   "id": "sr:BoschGroup:744000166888218",
+   "company": "Bosch",
+   "title": "Smart Start Preventive Quality Engineer",
+   "location": "Bursa, tr (Türkiye)",
    "posted": "2026-12-14",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
-   "sector": "Enerji & Endüstri",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166888218",
+   "sector": "Teknoloji & IT",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
      "k": "ok"
     },
     {
-     "t": "5+ yıl deneyim",
+     "t": "German şartı",
      "k": "bad"
     }
    ],
-   "years": 5,
+   "years": null,
    "req": [
-    "Contribute to and influence the immigration strategy for your region or segment by identifying process improvement opportunities and proposing new initiatives based on operational experience",
-    "Minimum 5 years of experience in immigration case management, including high-complexity casework across multiple visa and permit types",
-    "Experience managing multiple concurrent immigration projects and priorities",
-    "Full professional proficiency in both Turkish and English",
-    "Customer-focused mindset with a strong commitment to delivering an exceptional employee experience"
+    "Very good command of English and Turkish"
    ],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": false
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:iqvia:R1533906",
@@ -3527,13 +3345,13 @@
    "eng": false
   },
   {
-   "id": "wd:citi:261013924",
-   "company": "Citi",
-   "title": "Payments Product Lead, Vice President",
-   "location": "Istanbul  Turkey (Türkiye)",
+   "id": "wd:gevernova:R5058820",
+   "company": "GE Vernova",
+   "title": "Immigration Analyst",
+   "location": "Istanbul (Türkiye)",
    "posted": "2026-12-14",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
-   "sector": "Bankacılık & Finans",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
+   "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
@@ -3543,24 +3361,20 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "6+ yıl deneyim",
+     "t": "5+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 6,
+   "years": 5,
    "req": [
-    "Participate in day-to-day product management for core products such as product delivery, client experience, and client communication strategies as well as help the team prioritize, negotiate, and remove obstacles to achi",
-    "6-10 years of relevant experience",
-    "Expertise for the Turkiye banking regulations, compliance and scheme rulebooks, experience in engagement with regulators and financial market infrastructure for payments and commercial cards",
-    "Bachelor’s degree/University degree",
-    "Master’s degree preferred"
+    "Contribute to and influence the immigration strategy for your region or segment by identifying process improvement opportunities and proposing new initiatives based on operational experience",
+    "Minimum 5 years of experience in immigration case management, including high-complexity casework across multiple visa and permit types",
+    "Experience managing multiple concurrent immigration projects and priorities",
+    "Full professional proficiency in both Turkish and English",
+    "Customer-focused mindset with a strong commitment to delivering an exceptional employee experience"
    ],
-   "role": "Bankacılık & Finans",
-   "cv": 8,
+   "role": "Diğer",
+   "cv": 23,
    "eng": false
   },
   {
@@ -3600,37 +3414,41 @@
    "eng": false
   },
   {
-   "id": "sr:BoschGroup:744000166888218",
-   "company": "Bosch",
-   "title": "Smart Start Preventive Quality Engineer",
-   "location": "Bursa, tr (Türkiye)",
+   "id": "wd:citi:261013924",
+   "company": "Citi",
+   "title": "Payments Product Lead, Vice President",
+   "location": "Istanbul  Turkey (Türkiye)",
    "posted": "2026-12-14",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166888218",
-   "sector": "Teknoloji & IT",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
+     "t": "İstanbul",
      "k": "ok"
     },
     {
-     "t": "German şartı",
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": null,
+   "years": 6,
    "req": [
-    "Very good command of English and Turkish"
+    "Participate in day-to-day product management for core products such as product delivery, client experience, and client communication strategies as well as help the team prioritize, negotiate, and remove obstacles to achi",
+    "6-10 years of relevant experience",
+    "Expertise for the Turkiye banking regulations, compliance and scheme rulebooks, experience in engagement with regulators and financial market infrastructure for payments and commercial cards",
+    "Bachelor’s degree/University degree",
+    "Master’s degree preferred"
    ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
+   "role": "Bankacılık & Finans",
+   "cv": 8,
+   "eng": false
   },
   {
    "id": "wd:ing:REQ-10126160",
@@ -3694,37 +3512,6 @@
    ],
    "role": "Diğer",
    "cv": 28,
-   "eng": false
-  },
-  {
-   "id": "wd:jci:WD30287856",
-   "company": "Johnson Controls",
-   "title": "Sert Lehimleme Operatörü | İzmir (İstanbul'dan Başvurulara Açık)",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-12-14",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Tercihen meslek lisesi veya ilgili teknik bölümlerden mezun",
-    "Sert lehimleme, kaynak veya metal işleme alanında deneyimli (tercih sebebi)",
-    "Sert lehimleme veya metal işleme alanında deneyiminiz varsa ve kariyerinize İzmir'de devam etmek istiyorsanız sizi Johnson Controls ekibine katılmaya davet ediyoruz!"
-   ],
-   "role": "Diğer",
-   "cv": 16,
    "eng": false
   },
   {
@@ -3831,43 +3618,6 @@
    "eng": false
   },
   {
-   "id": "wd:msd:R428656",
-   "company": "MSD",
-   "title": "Associate Director, Safety & Environment",
-   "location": "USA - New Jersey - Rahway, IRL - Dublin - Leopardstown (Red Oak), SGP - Singapore - Singapore (50 Tuas West Dr), TUR - Istanbul - Istanbul (Levent), USA - Pennsylvania - West Point (United States of America)",
-   "posted": "2026-12-11",
-   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Safety---Environment_R428656-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Extensive, progressively responsible process-safety experience in chemical, pharmaceutical, biochemical, petrochemical, manufacturing, or related process industries",
-    "Direct experience leading or participating in process hazard analysis, particularly HAZOP, and implementing process-safety program elements in a complex global organization",
-    "Bachelor's degree in a related field required",
-    "Master's degree preferred",
-    "We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds"
-   ],
-   "role": "Diğer",
-   "cv": 21,
-   "eng": false
-  },
-  {
    "id": "wd:novartis:REQ-10095066",
    "company": "Novartis",
    "title": "Satış Temsilcisi - İmmünoloji (İstanbul Anadolu)",
@@ -3941,6 +3691,76 @@
    "eng": true
   },
   {
+   "id": "wd:msd:R428656",
+   "company": "MSD",
+   "title": "Associate Director, Safety & Environment",
+   "location": "USA - New Jersey - Rahway, IRL - Dublin - Leopardstown (Red Oak), SGP - Singapore - Singapore (50 Tuas West Dr), TUR - Istanbul - Istanbul (Levent), USA - Pennsylvania - West Point (United States of America)",
+   "posted": "2026-12-11",
+   "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Safety---Environment_R428656-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Extensive, progressively responsible process-safety experience in chemical, pharmaceutical, biochemical, petrochemical, manufacturing, or related process industries",
+    "Direct experience leading or participating in process hazard analysis, particularly HAZOP, and implementing process-safety program elements in a complex global organization",
+    "Bachelor's degree in a related field required",
+    "Master's degree preferred",
+    "We are proud to be a company that embraces the value of bringing together, talented, and committed people with diverse experiences, perspectives, skills and backgrounds"
+   ],
+   "role": "Diğer",
+   "cv": 21,
+   "eng": false
+  },
+  {
+   "id": "wd:carrier:30223736",
+   "company": "Carrier",
+   "title": "Danışma ve İdari Destek Personeli - Engelli",
+   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
+   "posted": "2026-12-11",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Danma-ve-dari-Destek-Personeli---Engelli_30223736",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Şirketimize gelen ziyaretçi ve misafirleri karşılamak, profesyonel ve güler yüzlü bir karşılama deneyimi sunmak ve ilgili kişi veya birimlere yönlendirmek",
+    "İş seyahatleri kapsamında otel ve uçak rezervasyonlarını gerçekleştirmek",
+    "En az lise mezunu",
+    "tercihen ön lisans veya lisans mezunu",
+    "Tercihen temel veya orta seviyede İngilizce bilgisine sahip"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 16,
+   "eng": false
+  },
+  {
    "id": "wd:airliquidehr:R10106050",
    "company": "Air Liquide",
    "title": "Sales Representative",
@@ -3976,19 +3796,19 @@
    "eng": true
   },
   {
-   "id": "wd:carrier:30223736",
-   "company": "Carrier",
-   "title": "Danışma ve İdari Destek Personeli - Engelli",
-   "location": "TUR4770: Soylesi Sokak No: 39, Umraniye, 34775, Türkiye",
-   "posted": "2026-12-11",
-   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/TUR4770-Soylesi-Sokak-No-39-Umraniye-34775-Trkiye/Danma-ve-dari-Destek-Personeli---Engelli_30223736",
+   "id": "wd:jci:WD30287856",
+   "company": "Johnson Controls",
+   "title": "Sert Lehimleme Operatörü | İzmir (İstanbul'dan Başvurulara Açık)",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-14T05:52:59+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "Anadolu yakası",
+     "t": "Başlıkta başka şehir",
      "k": "bad"
     },
     {
@@ -3997,14 +3817,8 @@
     }
    ],
    "years": null,
-   "req": [
-    "Şirketimize gelen ziyaretçi ve misafirleri karşılamak, profesyonel ve güler yüzlü bir karşılama deneyimi sunmak ve ilgili kişi veya birimlere yönlendirmek",
-    "İş seyahatleri kapsamında otel ve uçak rezervasyonlarını gerçekleştirmek",
-    "En az lise mezunu",
-    "tercihen ön lisans veya lisans mezunu",
-    "Tercihen temel veya orta seviyede İngilizce bilgisine sahip"
-   ],
-   "role": "Teknik Servis & Destek",
+   "req": [],
+   "role": "Diğer",
    "cv": 16,
    "eng": false
   },
@@ -4081,6 +3895,47 @@
    "eng": true
   },
   {
+   "id": "garanti:0000007628",
+   "company": "Garanti BBVA (ve grup şirketleri)",
+   "title": "Avrupa 2 Bölge KOBİ Bankacılığı Müşteri İlişkileri Yöneticisi-Yönetmen",
+   "location": "İstanbul, Türkiye",
+   "posted": "2026-12-10",
+   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007710/0000007628/avrupa-2-bolge-kobi-bankaciligi-musteri-iliskileri-yoneticisi-yonetmen",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Yönetmen",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Deneyimi ve sürekli öğrenme ile artan bilgi birikimi ile müşteri ile uzun vadeli çalışma ortamı sağlamayı ve bağlılığını arttırmayı, aynı zamanda hizmet kalitesini geliştirmeye odaklı çalışmayı amaç edinir",
+    "Müşteriye daha iyi bir deneyim yaşatma, müşteri memnuniyetini arttırma ve müşterinin ana bankası olma hedefiyle ilerler",
+    "Üniversitelerin lisans bölümlerinden mezunsan,",
+    "5 yıl görev deneyimine sahipsen,",
+    "Mali veri ve finansal analiz konusunda deneyimliysen"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 8,
+   "eng": false
+  },
+  {
    "id": "wd:stryker:R579117",
    "company": "Stryker",
    "title": "Kitroom Specialist",
@@ -4149,47 +4004,6 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "garanti:0000007628",
-   "company": "Garanti BBVA (ve grup şirketleri)",
-   "title": "Avrupa 2 Bölge KOBİ Bankacılığı Müşteri İlişkileri Yöneticisi-Yönetmen",
-   "location": "İstanbul, Türkiye",
-   "posted": "2026-12-10",
-   "url": "https://kariyer.garantibbva.com.tr/ilan/R00000007710/0000007628/avrupa-2-bolge-kobi-bankaciligi-musteri-iliskileri-yoneticisi-yonetmen",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-11T06:11:45+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Yönetmen",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Deneyimi ve sürekli öğrenme ile artan bilgi birikimi ile müşteri ile uzun vadeli çalışma ortamı sağlamayı ve bağlılığını arttırmayı, aynı zamanda hizmet kalitesini geliştirmeye odaklı çalışmayı amaç edinir",
-    "Müşteriye daha iyi bir deneyim yaşatma, müşteri memnuniyetini arttırma ve müşterinin ana bankası olma hedefiyle ilerler",
-    "Üniversitelerin lisans bölümlerinden mezunsan,",
-    "5 yıl görev deneyimine sahipsen,",
-    "Mali veri ve finansal analiz konusunda deneyimliysen"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 8,
-   "eng": false
   },
   {
    "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Business-Support-Specialist-GEM/1457506400/",
@@ -5262,81 +5076,33 @@
    "eng": true
   },
   {
-   "id": "wd:abbott:31169156",
-   "company": "Abbott",
-   "title": "Sr. Financial Analyst / Financial Analyst",
-   "location": "Türkiye - İstanbul",
+   "id": "sr:BoschGroup:744000165695049",
+   "company": "Bosch",
+   "title": "Smart Start Maintenance Engineer",
+   "location": "Bursa, tr (Türkiye)",
    "posted": "2026-12-07",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
-   "sector": "Medikal Cihaz",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695049",
+   "sector": "Teknoloji & IT",
    "first_seen": "2026-12-07T13:34:37+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr",
+     "t": "İstanbul dışı",
      "k": "bad"
     },
     {
      "t": "Mühendislik mezunu kabul",
      "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
     }
    ],
-   "years": 2,
+   "years": null,
    "req": [
-    "University degree in Engineering, Economics, Business Administration or related disciplines",
-    "2-4 years’ experience in financial planning and analysis, with general accounting principles knowledge",
-    "Fluency in English, both in verbal and written communication",
-    "TRAVEL:"
+    "Very good command of English"
    ],
-   "role": "Diğer",
+   "role": "Teknik Servis & Destek",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:abbott:31169157",
-   "company": "Abbott",
-   "title": "Tıbbi Satış Temsilcisi- Bursa",
-   "location": "Türkiye - Istanbul",
-   "posted": "2026-12-07",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi--Bursa_31169157",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Üniversite veya Yüksekokul mezunu",
-    "Sağlık sektöründe minimum 2 yıl satış tecrübesine sahip",
-    "Minimum 2 yıl aktif sürüş deneyimi olan",
-    "Seyahat engeli bulunmayan",
-    "TRAVEL:"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
   },
   {
    "id": "wd:carrier:30223865",
@@ -5370,35 +5136,6 @@
    "role": "Teknik Servis & Destek",
    "cv": 16,
    "eng": false
-  },
-  {
-   "id": "sr:BoschGroup:744000165695049",
-   "company": "Bosch",
-   "title": "Smart Start Maintenance Engineer",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-12-07",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695049",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Very good command of English"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": true
   },
   {
    "id": "wd:ing:REQ-10125793",
@@ -5442,29 +5179,57 @@
    "eng": false
   },
   {
-   "id": "wd:maersk:R205711",
-   "company": "Maersk",
-   "title": "Air Freight Specialist",
-   "location": "Turkey, Istanbul, 34768 (Türkiye)",
-   "posted": "2026-12-07",
-   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Air-Freight-Specialist_R205711",
-   "sector": "Lojistik",
-   "first_seen": "2026-12-07T06:09:55+00:00",
+   "id": "wd:abbott:31169156",
+   "company": "Abbott",
+   "title": "Sr. Financial Analyst / Financial Analyst",
+   "location": "Türkiye - İstanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
    "applied": false,
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
     }
    ],
    "years": null,
-   "req": [
-    "·       Open to travel",
-    "·       Fluent in English, with excellent written and verbal communication skills"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31169157",
+   "company": "Abbott",
+   "title": "Tıbbi Satış Temsilcisi- Bursa",
+   "location": "Türkiye - Istanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---Istanbul/Tbbi-Sat-Temsilcisi--Bursa_31169157",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 40,
    "eng": false
   },
   {
@@ -5501,6 +5266,32 @@
     "English Language Development Support"
    ],
    "role": "Mühendislik & Proje",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:maersk:R205711",
+   "company": "Maersk",
+   "title": "Air Freight Specialist",
+   "location": "Turkey, Istanbul, 34768 (Türkiye)",
+   "posted": "2026-12-07",
+   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Air-Freight-Specialist_R205711",
+   "sector": "Lojistik",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "·       Open to travel",
+    "·       Fluent in English, with excellent written and verbal communication skills"
+   ],
+   "role": "Diğer",
    "cv": 30,
    "eng": false
   },
@@ -7119,45 +6910,6 @@
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
-   "posted": "2026-11-02",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Degree in Engineering, Business Administration, Information Technology, or related field",
-    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
-    "Proficiency in both spoken & written English language is required"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": true
-  },
-  {
    "id": "wd:iqvia:R1574655",
    "company": "IQVIA",
    "title": "Experienced Local Trial Manager - Sponsor Dedicated",
@@ -7197,6 +6949,45 @@
    "role": "Diğer",
    "cv": 25,
    "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "Maneja, Gujarat, India, Samut Prakan, Samut Prakan, Thailand, Istanbul, Turkey, Sharkia, Sharkia, Egypt, Bac Ninh, Bắc Ninh, Vietnam",
+   "posted": "2026-11-02",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Degree in Engineering, Business Administration, Information Technology, or related field",
+    "Minimum of 10-15 years of experience in operational roles related to business process management or digital program implementation in the manufacturing industry",
+    "Proficiency in both spoken & written English language is required"
+   ],
+   "role": "Diğer",
+   "cv": 26,
+   "eng": true
   },
   {
    "id": "wd:ing:REQ-10123616",
@@ -9595,6 +9386,37 @@
    "eng": true
   },
   {
+   "id": "sr:BoschGroup:744000163810946",
+   "company": "Bosch",
+   "title": "Quality Smart Start",
+   "location": "Manisa, tr (Türkiye)",
+   "posted": "2026-11-26",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163810946",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Excellent command in English"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
    "id": "wd:mdlz:R-182154",
    "company": "Mondelez",
    "title": "Senior Project Specialist / Product Change Management (PCM Specialist), Russian & English Speaking",
@@ -9638,77 +9460,6 @@
    "role": "Mühendislik & Proje",
    "cv": 38,
    "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000163810946",
-   "company": "Bosch",
-   "title": "Quality Smart Start",
-   "location": "Manisa, tr (Türkiye)",
-   "posted": "2026-11-26",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163810946",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
-    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
-    "Excellent command in English"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:hpe:1218562",
-   "company": "HPE",
-   "title": "Partner Business Manager",
-   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Education and Experience:",
-    "University or Bachelor's degree preferred, or equivalent experience",
-    "Typically 6-10+ years of selling experience at end-user account or partner level",
-    "Experience selling to partners in a complex environment"
-   ],
-   "role": "Diğer",
-   "cv": 11,
-   "eng": false
   },
   {
    "id": "wd:analogdevices:R266999",
@@ -9772,13 +9523,13 @@
    "eng": false
   },
   {
-   "id": "wd:jci:WD30285992",
-   "company": "Johnson Controls",
-   "title": "Sales Account Manager – BMS & Controls",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-11-24",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sales-Account-Manager---BMS---Controls_WD30285992",
-   "sector": "Enerji & Endüstri",
+   "id": "wd:hpe:1218562",
+   "company": "HPE",
+   "title": "Partner Business Manager",
+   "location": "Istanbul, İstanbul, Turkey (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/Partner-Business-Manager_1218562-2",
+   "sector": "Teknoloji & IT",
    "first_seen": "2026-12-03T14:19:18+00:00",
    "applied": false,
    "fit": false,
@@ -9792,25 +9543,24 @@
      "k": "bad"
     },
     {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
     },
     {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
+     "t": "10+ yıl deneyim",
+     "k": "bad"
     }
    ],
-   "years": null,
+   "years": 10,
    "req": [
-    "Bachelor's Degree in Electrical Engineering, Mechanical Engineering, Electronics Engineering, or a related technical field",
-    "Proven experience in Building Management Systems (BMS), Building Automation, Controls, or related industries",
-    "Strong sales and business development experience within multinational or technology-driven organizations",
-    "Experience working with channel partners, distributors, or system integrators",
-    "Fluency in English and Turkish"
+    "Education and Experience:",
+    "University or Bachelor's degree preferred, or equivalent experience",
+    "Typically 6-10+ years of selling experience at end-user account or partner level",
+    "Experience selling to partners in a complex environment"
    ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
+   "role": "Diğer",
+   "cv": 11,
+   "eng": false
   },
   {
    "id": "sr:BoschGroup:744000163386384",
@@ -10186,43 +9936,6 @@
    "eng": true
   },
   {
-   "id": "wd:analogdevices:R266035",
-   "company": "Analog Devices",
-   "title": "Associate Engineer, Product Applications",
-   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
-   "posted": "2026-11-05",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Product-Applications_R266035",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "1 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%10 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 1,
-   "req": [
-    "For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives",
-    "For more than 55 years, Analog Devices, Inc",
-    "Travel globally to engage with key partner customers and ADI internal design staff",
-    "Preferred Qualifications & Experience:",
-    "1+ years of automotive applications, electronics design, or product definition experience"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 44,
-   "eng": false
-  },
-  {
    "id": "sr:BoschGroup:744000159887118",
    "company": "Bosch",
    "title": "Smart Start Data Analytics & Digitalization Engineer",
@@ -10279,6 +9992,43 @@
    "role": "Mühendislik & Proje",
    "cv": 38,
    "eng": true
+  },
+  {
+   "id": "wd:analogdevices:R266035",
+   "company": "Analog Devices",
+   "title": "Associate Engineer, Product Applications",
+   "location": "Turkey, Istanbul, Bilisim Vadisi (Türkiye)",
+   "posted": "2026-11-05",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Associate-Engineer--Product-Applications_R266035",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "1 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 1,
+   "req": [
+    "For more than 55 years, Analog Devices has been inventing new breakthrough technologies that transform lives",
+    "For more than 55 years, Analog Devices, Inc",
+    "Travel globally to engage with key partner customers and ADI internal design staff",
+    "Preferred Qualifications & Experience:",
+    "1+ years of automotive applications, electronics design, or product definition experience"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 44,
+   "eng": false
   },
   {
    "id": "wd:analogdevices:R268140",
@@ -10572,6 +10322,40 @@
    "eng": true
   },
   {
+   "id": "sr:BoschGroup:744000157155355",
+   "company": "Bosch",
+   "title": "Smart Start Automation Engineer",
+   "location": "Bursa, tr (Türkiye)",
+   "posted": "2026-10-22",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157155355",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience with AI-related projects or tools is a plus",
+    "Very good command of English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 38,
+   "eng": true
+  },
+  {
    "id": "wd:analogdevices:R267537",
    "company": "Analog Devices",
    "title": "Principal  RF Application Engineer",
@@ -10614,40 +10398,6 @@
    ],
    "role": "Uygulama & Ürün Uzmanı",
    "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sr:BoschGroup:744000157155355",
-   "company": "Bosch",
-   "title": "Smart Start Automation Engineer",
-   "location": "Bursa, tr (Türkiye)",
-   "posted": "2026-10-22",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157155355",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Automation Engineer",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Experience with AI-related projects or tools is a plus",
-    "Very good command of English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 38,
    "eng": true
   },
   {
@@ -11263,6 +11013,37 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
+  },
+  {
+   "id": "wd:jci:WD30285992",
+   "company": "Johnson Controls",
+   "title": "Sales Account Manager – BMS & Controls",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sales-Account-Manager---BMS---Controls_WD30285992",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 31,
+   "eng": false
   },
   {
    "id": "wd:novartis:REQ-10077588",
@@ -12002,8 +11783,8 @@
    "id": "wd:thermofisher:R-01339813",
    "company": "Thermo Fisher",
    "title": "Clinical Trial Coordinator",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-09-04",
+   "location": "Istanbul, Turkey",
+   "posted": "",
    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Trial-Coordinator_R-01339813",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T13:01:26+00:00",
@@ -12016,51 +11797,8 @@
     }
    ],
    "years": null,
-   "req": [
-    "Education and Experience:",
-    "Life Science degree",
-    "Previous experience that provides the knowledge, skills, and abilities to perform the job",
-    "Good English and Turkish language and grammar skills and proficient local language skills as needed",
-    "#StartYourStory with PPD, part of Thermo Fisher Scientific, where diverse experiences, backgrounds and perspectives are valued"
-   ],
+   "req": [],
    "role": "Klinik Araştırma",
-   "cv": 45,
-   "eng": false
-  },
-  {
-   "id": "wd:abbott:31168815",
-   "company": "Abbott",
-   "title": "Senior Product Manager",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-12-01",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Senior-Product-Manager_31168815",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:38:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Minimum 3-5 years of experience in pharmaceutical/healthcare industry, with a proven track record in product/brand management,",
-    "Prior experience in Specialty Care or other specialized therapeutic areas (e",
-    "Experienced in development of brand strategy,",
-    "Experience in launching a brand for the sales team, executive committee",
-    "Excellent command of English,"
-   ],
-   "role": "Diğer",
    "cv": 40,
    "eng": false
   },
@@ -12096,6 +11834,33 @@
    ],
    "role": "Bankacılık & Finans",
    "cv": 18,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31168815",
+   "company": "Abbott",
+   "title": "Senior Product Manager",
+   "location": "Türkiye - İstanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Senior-Product-Manager_31168815",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:38:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 30,
    "eng": false
   },
   {
