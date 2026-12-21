@@ -1,0 +1,55 @@
+name: Tam tarama (PC)
+
+on:
+  workflow_dispatch: {}        # sadece elle: bilgisayardaki runner ile tam (Workday dahil) tarama
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Tarama kişisel bilgisayardaki runner'da yapılır (Workday, GitHub sunucularını engelliyor)
+    runs-on: self-hosted
+    timeout-minutes: 150
+    defaults:
+      run:
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command ". '{0}'"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python ortamı
+        run: |
+          $cands = @()
+          foreach ($c in 'python','py') { $g = Get-Command $c -ErrorAction SilentlyContinue; if ($g) { $cands += $g.Source } }
+          $cands += Get-ChildItem 'C:\Program Files\Python3*\python.exe','C:\Python3*\python.exe','C:\Users\*\AppData\Local\Programs\Python\Python3*\python.exe' -ErrorAction SilentlyContinue | ForEach-Object FullName
+          $py = $null
+          foreach ($c in $cands) {
+            if ($c -like '*WindowsApps*') { continue }
+            try { $v = & $c --version 2>&1; if ($LASTEXITCODE -eq 0) { $py = $c; break } } catch {}
+          }
+          $who = [Security.Principal.WindowsIdentity]::GetCurrent().Name
+          if (-not $py) { Write-Output "::error::Python not found. Account: $who. Candidates: $($cands -join ' ; ')"; exit 1 }
+          Write-Output "::notice::Python: $py ($v), account: $who"
+          & $py -m venv .venv
+          if ($LASTEXITCODE -ne 0) { Write-Output "::error::venv failed ($py)"; exit 1 }
+          .\.venv\Scripts\python -m pip install --quiet --disable-pip-version-check requests beautifulsoup4 truststore 2>&1 | Tee-Object -Variable pipout
+          if ($LASTEXITCODE -ne 0) { Write-Output "::error::pip error: $($pipout | Select-Object -Last 3)"; exit 1 }
+      - name: Tara
+        env:
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+        run: .\.venv\Scripts\python scraper\run.py
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) {
+            git commit -m "Ilanlar guncellendi"
+            git pull --rebase --autostash origin main
+            git push
+          }
+          exit 0
