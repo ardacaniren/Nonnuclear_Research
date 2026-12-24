@@ -1,349 +1,15 @@
 {
- "updated": "2026-12-24T01:29:54+00:00",
+ "updated": "2026-12-24T10:27:36+00:00",
  "jobs": [
   {
-   "id": "sf:https://jobs.bostonscientific.com:/job/San-Antonio-Interventional-Oncology-Associate-San-Antonio-TX-78201/1461162200/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Associate - San Antonio",
-   "location": "San Antonio, TX, US, 78201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/San-Antonio-Interventional-Oncology-Associate-San-Antonio-TX-78201/1461162200/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Conduct all sales activities in accordance with company travel and entertainment guidelines, applicable policies and integrity standards",
-    "Bachelor's degree or equivalent health care technical certification combined with relevant work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/New-Orleans-Interventional-Oncology-Consultant-New-Orleans-LA-70112/1461160600/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Consultant - New Orleans",
-   "location": "New Orleans, LA, US, 70112",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/New-Orleans-Interventional-Oncology-Consultant-New-Orleans-LA-70112/1461160600/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Minimum of 5 years' professional experience in sales, business development, health care or a related field",
-    "Minimum of 2 years' experience in medical sales clinical support, health care or a customer-facing business role",
-    "Bachelor's degree"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Chicago-Interventional-Oncology-Consultant-Chicago-North-IL-60290/1461164500/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Consultant - Chicago North",
-   "location": "Chicago, IL, US, 60290",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Chicago-Interventional-Oncology-Consultant-Chicago-North-IL-60290/1461164500/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Minimum of 5 years' professional experience in sales, business development, health care or a related field",
-    "Minimum of 2 years' experience in medical sales clinical support, health care or a customer-facing business role",
-    "Bachelor's degree"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Kansas-City-Interventional-Oncology-Associate-Sales-Kansas-City-MO-66101/1461163400/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Associate Sales - Kansas City",
-   "location": "Kansas City, MO, US, 66101",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Kansas-City-Interventional-Oncology-Associate-Sales-Kansas-City-MO-66101/1461163400/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Conduct all sales activities in accordance with company travel and entertainment guidelines, applicable policies and integrity standards",
-    "Bachelor's degree or equivalent health care technical certification combined with relevant work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Detroit-TheraSphere-Associate-Rep-Detroit-MI-48201/1461163700/",
-   "company": "Boston Scientific",
-   "title": "TheraSphere Associate Rep - Detroit",
-   "location": "Detroit, MI, US, 48201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Detroit-TheraSphere-Associate-Rep-Detroit-MI-48201/1461163700/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%30 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "Conduct all sales and clinical support activities in accordance with applicable regulatory requirements, company travel and entertainment guidelines, quality policies and integrity standards",
-    "Bachelor's degree in business, life sciences, health care or a related field, or equivalent work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role",
-    "Valid driver's license and ability to travel 30% to 40%"
-   ],
-   "role": "Diğer",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Sacramento-Interventional-Oncology-Associate-FresnoSacramento-CA-94203/1461160700/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Associate - Fresno/Sacramento",
-   "location": "Sacramento, CA, US, 94203",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Sacramento-Interventional-Oncology-Associate-FresnoSacramento-CA-94203/1461160700/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Conduct all sales activities in accordance with company travel and entertainment guidelines, applicable policies and integrity standards",
-    "Bachelor's degree or equivalent health care technical certification combined with relevant work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Indianapolis-Interventional-Oncology-Associate-Indianapolis-IN-46201/1461162300/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Associate - Indianapolis",
-   "location": "Indianapolis, IN, US, 46201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Indianapolis-Interventional-Oncology-Associate-Indianapolis-IN-46201/1461162300/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Conduct all sales activities in accordance with company travel and entertainment guidelines, applicable policies and integrity standards",
-    "Bachelor's degree or equivalent health care technical certification combined with relevant work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/St_-Louis-Interventional-Oncology-Associate-Sales-St_-Louis-TX-63101/1461163300/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Associate Sales - St. Louis",
-   "location": "St. Louis, TX, US, 63101",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/St_-Louis-Interventional-Oncology-Associate-Sales-St_-Louis-TX-63101/1461163300/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Conduct all sales activities in accordance with company travel and entertainment guidelines, applicable policies and integrity standards",
-    "Bachelor's degree or equivalent health care technical certification combined with relevant work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Los-Angeles-Interventional-Oncology-Consultant-North-Los-Angeles-CA-90001/1461162900/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Consultant - North Los Angeles",
-   "location": "Los Angeles, CA, US, 90001",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Los-Angeles-Interventional-Oncology-Consultant-North-Los-Angeles-CA-90001/1461162900/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Minimum of 5 years' professional experience in sales, business development, health care or a related field",
-    "Minimum of 2 years' experience in medical sales clinical support, health care or a customer-facing business role",
-    "Bachelor's degree"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Detroit-Interventional-Oncology-Consultant-Detroit-MI-48201/1461164000/",
-   "company": "Boston Scientific",
-   "title": "Interventional Oncology Consultant - Detroit",
-   "location": "Detroit, MI, US, 48201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Detroit-Interventional-Oncology-Consultant-Detroit-MI-48201/1461164000/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-24T01:29:54+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
-    "Minimum of 5 years' professional experience in sales, business development, health care or a related field",
-    "Minimum of 2 years' experience in medical sales clinical support, health care or a customer-facing business role",
-    "Bachelor's degree"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Retail-China/1451453933/",
+   "id": "sf:https://jobs.sonova.com:/job/Calgary-Audiologist-or-Hearing-Instrument-Practitioner-Calgary-%28Bowness%29%2C-AB-AB/1442079233/",
    "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "China",
-   "location": "Retail, China",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Retail-China/1451453933/",
+   "title": "Audiologist or Hearing Instrument Practitioner - Calgary (Bowness), AB",
+   "location": "Calgary, Canada",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Calgary-Audiologist-or-Hearing-Instrument-Practitioner-Calgary-%28Bowness%29%2C-AB-AB/1442079233/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -357,46 +23,122 @@
     }
    ],
    "years": null,
-   "req": [],
+   "req": [
+    "Providing an exceptional client experience focused on client counselling, product education, and recommendation",
+    ", depending on qualifications, experience, and internal equity"
+   ],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 35,
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Portage-%28MI%29-Audiologist-Hearing-Instrument-Specialist-Portage%2C-MI/1451315233/",
+   "id": "sf:https://jobs.sonova.com:/job/Tuart-Hill-Client-Care-Representative-Clinical-Administration-Tuart-Hill-%28WA%29/1451544833/",
    "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audiologist / Hearing Instrument Specialist - Portage, MI",
-   "location": "Portage (MI), United States",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Portage-%28MI%29-Audiologist-Hearing-Instrument-Specialist-Portage%2C-MI/1451315233/",
+   "title": "Client Care Representative | Clinical Administration | Tuart Hill (WA)",
+   "location": "Tuart Hill, Australia",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Tuart-Hill-Client-Care-Representative-Clinical-Administration-Tuart-Hill-%28WA%29/1451544833/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
      "t": "İstanbul dışı",
      "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
     }
    ],
    "years": null,
    "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
+    "We are passionate about helping people enjoy a better hearing experience so they can stay connected to the world they love",
+    "Welcoming our clients and managing their experience for optimal outcomes",
+    "Prior experience in face-to-face customer service and administration",
+    "A passion for delivering an amazing client experience"
    ],
    "role": "Diğer",
-   "cv": 37,
+   "cv": 35,
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Warrington-Senior-IT-Solution-Architect-%28SAP-SD%29/1460289333/",
+   "id": "sf:https://jobs.sonova.com:/job/Australia-AudiologistAudiometrist-Future-Opportunities-%28Australia%29/1381332933/",
    "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Senior IT Solution Architect (SAP SD)",
-   "location": "Warrington, United Kingdom",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Warrington-Senior-IT-Solution-Architect-%28SAP-SD%29/1460289333/",
+   "title": "Audiologist/Audiometrist | Future Opportunities (Australia)",
+   "location": "Australia, Australia",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Australia-AudiologistAudiometrist-Future-Opportunities-%28Australia%29/1381332933/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We’re a team on a mission to help people experience the joy of sound",
+    "Excellent levels of customer care and service, and a passion for delivering an amazing client experience"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Saint-John-Contract-Regional-Sales-Director%2C-New-Brunswick-NB/1460830833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Contract Regional Sales Director, New Brunswick",
+   "location": "Saint John, Canada",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Saint-John-Contract-Regional-Sales-Director%2C-New-Brunswick-NB/1460830833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Travel Required:",
+    "Experience/Education/Requirements",
+    "Eight to ten years of experience in sales management, preferably in Retail setting University Degree in Sales or equivalent in work experience",
+    "A degree in Audiology or a diploma in Hearing Sciences considered a strong asset",
+    "Experience in leading and managing a team"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Hannover-Senior-Manager-Logistics-EMEA%2C-Sennheiser-Consumer-Hearing-%28mfd%29/1414903233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior Manager Logistics EMEA, Sennheiser Consumer Hearing (m/f/d)",
+   "location": "Hannover, Germany",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Hannover-Senior-Manager-Logistics-EMEA%2C-Sennheiser-Consumer-Hearing-%28mfd%29/1414903233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -413,109 +155,68 @@
      "k": "bad"
     },
     {
-     "t": "8+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "German artı",
-     "k": "warn"
-    }
-   ],
-   "years": 8,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "8+ years of experience in SAP SD / Order-to-Cash environments",
-    "Strong experience in solution design, configuration, and business process mapping",
-    "Experience working with enterprise platforms (SAP, CRM, BI, S&OP etc",
-    "Experience with IT tools such as SAP Solution Manager, JIRA, Signavio, ServiceNow"
-   ],
-   "role": "IT & Altyapı",
-   "cv": 26,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Aurora-%28IL%29-Sr_-Manager%2C-Credit-and-Collections/1451414033/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Sr. Manager, Credit and Collections",
-   "location": "Aurora (IL), United States",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Aurora-%28IL%29-Sr_-Manager%2C-Credit-and-Collections/1451414033/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Sr",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
+     "t": "7+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 10,
+   "years": 7,
    "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Travel",
-    "We are seeking an experienced and strategic",
-    "Drive process improvement, simplification, and automation initiatives that enhance internal efficiency and the customer experience",
-    "Bachelor’s Degree or equivalent experience, Master’s degree or MBA preferred"
+    "Great sound has the power to transform everyday moments into extraordinary experiences",
+    "As part of the Sonova Group, we combine decades of audio expertise with a global innovation network and a shared passion for delivering exceptional listening experiences",
+    "Our teams create products that set standards for sound quality, design, and user experience",
+    "Join us and help shape the future of premium audio experiences",
+    "Sennheiser Consumer Hearing is looking for an experienced logistics leader to take ownership of our end-to-end logistics and warehousing operations across EMEA"
    ],
-   "role": "Bankacılık & Finans",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Kitchener-%28ON%29-IT-Cyber-Security-Specialist-Vulnerability-Management-Operations-ON/1460404033/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "IT Cyber Security Specialist - Vulnerability Management Operations",
-   "location": "Kitchener (ON), Canada",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-IT-Cyber-Security-Specialist-Vulnerability-Management-Operations-ON/1460404033/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Cyber",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Degree in Computer Science, Information Technology, Cybersecurity, or a related field, or equivalent experience",
-    "Experience",
-    "3-5 Hands-on experience in vulnerability management, cybersecurity operations, or security risk management",
-    "Experience working with vulnerability management tools such as Nessus, Qualys, or similar platforms"
-   ],
-   "role": "IT & Altyapı",
+   "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Staefa-Lehrstelle-Fachmann-frau-Betriebsunterhalt-EFZ-%28mfd%29/1421326833/",
+   "id": "sf:https://jobs.sonova.com:/job/Valencia-%28CA%29-Specialist-I%2C-Regulatory-Affairs/1442100733/",
    "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Lehrstelle Fachmann/-frau Betriebsunterhalt EFZ (m/f/d)",
-   "location": "Staefa, Switzerland",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Staefa-Lehrstelle-Fachmann-frau-Betriebsunterhalt-EFZ-%28mfd%29/1421326833/",
+   "title": "Specialist I, Regulatory Affairs",
+   "location": "Valencia (CA), United States",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Valencia-%28CA%29-Specialist-I%2C-Regulatory-Affairs/1442100733/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor’s degree in a scientific discipline, engineering, or equivalent experience required",
+    "Master’s degree in a scientific discipline, engineering, Regulatory Affairs, or equivalent experience preferred",
+    "At least 3 years of International Regulatory Affairs experience with a Bachelor’s degree, or at least 5 years with a Master’s degree in a directly related specialty",
+    "Experience with submissions and compliance for Class III medical device companies preferred"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Cahors-Audioproth%C3%A9siste-CDD-HF-DOURDAN-%2891%29/1451860233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Audioprothésiste CDD  H/F DOURDAN (91)",
+   "location": "Cahors, France",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Cahors-Audioproth%C3%A9siste-CDD-HF-DOURDAN-%2891%29/1451860233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -537,40 +238,14 @@
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Silverdale-%28WA%29-Audiologist-Hearing-Instrument-Specialist-Silverdale%2C-WA/1451339733/",
+   "id": "sf:https://jobs.sonova.com:/job/Cahors-Audioproth%C3%A9siste-HF-ANGOULEME-%2816%29/1451861533/",
    "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audiologist / Hearing Instrument Specialist - Silverdale, WA",
-   "location": "Silverdale (WA), United States",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Silverdale-%28WA%29-Audiologist-Hearing-Instrument-Specialist-Silverdale%2C-WA/1451339733/",
+   "title": "Audioprothésiste H/F ANGOULEME (16)",
+   "location": "Cahors, France",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Cahors-Audioproth%C3%A9siste-HF-ANGOULEME-%2816%29/1451861533/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
-   ],
-   "role": "Diğer",
-   "cv": 37,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Dunedin-HCP-MNZAS-Audiologist/1460041033/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "HCP - MNZAS Audiologist",
-   "location": "Dunedin, New Zealand",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Dunedin-HCP-MNZAS-Audiologist/1460041033/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -585,25 +260,21 @@
    ],
    "years": null,
    "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "At Triton Hearing we’re changing hearing, for good! We want all New Zealanders to be able to hear well and experience the difference better hearing will make to their lives",
-    "Outside of work, Dunedin offers a vibrant university city atmosphere, beautiful heritage architecture, incredible wildlife experiences, and some of New Zealand's most spectacular coastal scenery",
-    "Working across both our Dunedin and Mosgiel clinics, you will have a passion for helping clients to the best possible outcome and delivering an exceptional client experience by providing quality hearing assessments, fitt",
-    "Experience working with a client management system"
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
    ],
    "role": "Diğer",
-   "cv": 35,
+   "cv": 30,
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Amman-Senior-Manager-Sales/1460164333/",
+   "id": "sf:https://jobs.sonova.com:/job/Valencia-%28CA%29-Senior-Engineer%2C-Systems-Embedded-Electronics/1442045233/",
    "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Senior Manager Sales",
-   "location": "Amman, Jordan",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Amman-Senior-Manager-Sales/1460164333/",
+   "title": "Senior Engineer, Systems - Embedded Electronics",
+   "location": "Valencia (CA), United States",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Valencia-%28CA%29-Senior-Engineer%2C-Systems-Embedded-Electronics/1442045233/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -616,39 +287,99 @@
      "k": "bad"
     },
     {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
     },
     {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "French artı",
+     "t": "Yazılım/PLC geçiyor",
      "k": "warn"
     }
    ],
-   "years": 10,
+   "years": null,
    "req": [
     "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "We are looking for an experienced and commercially driven",
-    "10+ years of relevant commercial experience, including significant experience managing distributors, partners, and indirect sales channels",
-    "Experience in the",
-    "Experience or market exposure in"
+    "Bachelor’s degree in Electrical Engineering, Electronics Engineering, Biomedical Engineering or a related engineering field",
+    "At least five years of engineering experience with a bachelor’s degree, or at least three years of relevant experience with a master’s degree",
+    "At least three years of experience with analog circuits, digital circuits, FPGA platforms, embedded systems, digital signal processing, RF, control systems or integrated circuits",
+    "Experience working with complex ASICs or integrated circuits"
    ],
-   "role": "Satış & Presales",
+   "role": "Mühendislik & Proje",
    "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Melbourne-Client-Care-Representative-Clinical-Administration-Carlton-%28VIC%29/1460840033/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Client Care Representative | Clinical Administration - Carlton (VIC)",
+   "location": "Melbourne, Australia",
+   "posted": "Dec 24, 2026",
+   "url": "https://jobs.sonova.com/job/Melbourne-Client-Care-Representative-Clinical-Administration-Carlton-%28VIC%29/1460840033/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "At Connect Hearing, we believe better hearing helps people stay connected to the people, moments and experiences that matter most",
+    "We combine expert hearing care with a genuine commitment to providing an exceptional client experience",
+    "Welcoming our clients and managing their experience for optimal outcomes",
+    "Prior experience in face-to-face customer service and administration",
+    "A passion for delivering an amazing client experience"
+   ],
+   "role": "Diğer",
+   "cv": 35,
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Staefa-Solutions-Director-Global-Key-Accounts/1440132133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Solutions Director Global Key Accounts",
-   "location": "Staefa, Switzerland",
-   "posted": "Dec 23, 2026",
-   "url": "https://jobs.sonova.com/job/Staefa-Solutions-Director-Global-Key-Accounts/1440132133/",
+   "id": "sr:BoschGroup:744000168861279",
+   "company": "Bosch",
+   "title": "Production Engineer Smart Start",
+   "location": "manisa, tr (Türkiye)",
+   "posted": "2026-12-24",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168861279",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Every year, several thousands of young people on practical placements with Bosch experience daily work at first hand",
+    "The new specialist experience you gather will help you choose the future focus of your studies and the way you wish to launch your professional career",
+    "Minimum intermediate level of English, with the ability to communicate with international stakeholders"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Global-Medical-Director-Watchman-and-Electrophysiology-MN-55112/1396911200/",
+   "company": "Boston Scientific",
+   "title": "Global Medical Director-Watchman and Electrophysiology",
+   "location": "Arden Hills, MN, US, 55112",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Global-Medical-Director-Watchman-and-Electrophysiology-MN-55112/1396911200/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
+   "first_seen": "2026-12-24T10:27:36+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -661,23 +392,364 @@
      "k": "bad"
     },
     {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Boston Scientific is seeking an experienced cardiac electrophysiologist to serve as a Global Medical Director within the Cardiology division",
+    "15 on the Top 100 list, reflecting the culture our employees experience every day",
+    "Valid and unrestricted Medical Doctor (MD) degree or accepted international equivalent",
+    "Minimum of 5 years' experience as an independent cardiac electrophysiologist with expertise in complex arrhythmia management and advanced electrophysiology procedures",
+    "Proven experience as a clinical investigator or participation on an Institutional Review Board (IRB), Clinical Events Committee (CEC) or similar oversight body"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Penang-Manufacturing-Engineer-II/1443967700/",
+   "company": "Boston Scientific",
+   "title": "Manufacturing Engineer II",
+   "location": "Penang, MY",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Penang-Manufacturing-Engineer-II/1443967700/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
      "t": "Mühendislik mezunu kabul",
      "k": "ok"
     },
     {
-     "t": "7+ yıl deneyim",
+     "t": "5+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 7,
+   "years": 5,
    "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "University degree in Business, Marketing, Engineering, or a related discipline",
-    "7+ years of experience in solution management, solution marketing, business development, or related leadership roles within MedTech or the medical device industry",
-    "Experience working with complex customer organizations and global key account environments",
-    "Fluent in English, with additional language skills considered an advantage"
+    "Candidate required possess at least Bachelor's Degree in Engineering",
+    "Required at least 3 ~ 5 years of working experience in related field",
+    "As a global medical technology leader for more than 40 years, our mission at Boston Scientific (NYSE: BSX) is to transform lives through innovative medical solutions that improve the health of patients"
    ],
-   "role": "Satış & Presales",
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Maple-Grove-Fellow-Design-Assurance-Engineer-MN-55311/1444097500/",
+   "company": "Boston Scientific",
+   "title": "Fellow Design Assurance Engineer",
+   "location": "Maple Grove, MN, US, 55311",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Maple-Grove-Fellow-Design-Assurance-Engineer-MN-55311/1444097500/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Travel approximately 10% or as business needs require",
+    "Bachelor’s degree in Systems Engineering, Software Engineering, Electrical Engineering, Biomedical Engineering, Computer Engineering, or another related technical discipline",
+    "Minimum of 10 years of progressively responsible experience in medical device Design Assurance, Systems Engineering, Software Quality, medical electrical equipment, product development, or a related regulated environment",
+    "or an equivalent combination of education and experience",
+    "Extensive experience applying design controls and risk management across the full product lifecycle"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Senior-Product-Complaint-Analyst-MN-55112/1444236800/",
+   "company": "Boston Scientific",
+   "title": "Senior Product Complaint Analyst",
+   "location": "Arden Hills, MN, US, 55112",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Senior-Product-Complaint-Analyst-MN-55112/1444236800/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "15 on the Top 100 list, reflecting the culture our employees experience every day",
+    "Bachelor’s degree in a scientific, technical or related discipline",
+    "Minimum of 5 years' experience in the medical device industry",
+    "Experience supporting corrective and preventive action (CAPA) activities",
+    "Experience handling complaints for neuromodulation or implantable medical device products"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Kangnam-gu-FP&A-Analyst-%281-year-Contract%29/1453682200/",
+   "company": "Boston Scientific",
+   "title": "FP&A Analyst (1-year Contract)",
+   "location": "Kangnam-gu, KR",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Kangnam-gu-FP&A-Analyst-%281-year-Contract%29/1453682200/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor’s Degree or higher",
+    "A minimum of 5 years in a dedicated FP&A role, with hands-on responsibility for budgeting, forecasting, and long-range financial planning",
+    "Proficiency in Excel and hands-on experience with finance tools (e",
+    "Business-level proficiency in written and spoken English, with the ability to communicate effectively with regional stakeholders",
+    "Experience handling sales incentive or commission data"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Kangnam-gu-Principal-HR-People-Partner%2C-APAC/1453710200/",
+   "company": "Boston Scientific",
+   "title": "Principal HR People Partner, APAC",
+   "location": "Kangnam-gu, KR",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Kangnam-gu-Principal-HR-People-Partner%2C-APAC/1453710200/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Principal",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "Proactively review existing employment practices across APAC to identify gaps, outdated arrangements, compliance risks and inconsistencies in application, drawing on legislative developments, case experience and feedback",
+    "Bachelor's degree in Human Resources, Business or a related discipline, or equivalent experience",
+    "Typically 10+ years of relevant experience in broad-based HR generalist, business partnering, People Services, employee advisory or comparable roles, preferably across a regional, matrix or multinational environment",
+    "Demonstrated experience leading highly complex, sensitive, high-risk, precedent-setting and/or multi-country matters and significant workforce-change employment workstreams",
+    "Demonstrated experience in HR policy review, harmonization and employment-practice governance within a multinational environment"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Vice-President%2C-Global-Health-Economics-&-Market-Access-%28HEMA%29-MN-55112/1453718000/",
+   "company": "Boston Scientific",
+   "title": "Vice President, Global Health Economics & Market Access (HEMA)",
+   "location": "Arden Hills, MN, US, 55112",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Vice-President%2C-Global-Health-Economics-&-Market-Access-%28HEMA%29-MN-55112/1453718000/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Vice President",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans şartı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Conduct career and professional-development discussions, including career aspirations, capability mapping, training needs, developmental experiences, and action planning",
+    "Bachelor’s degree in health economics, healthcare administration, public health, health policy, business, economics, clinical science, life sciences, or related field",
+    "Significant progressive leadership experience in health economics and market access, reimbursement, payer strategy, healthcare policy, HEOR, medical technology, pharmaceuticals, biotechnology, or a related healthcare fie",
+    "Demonstrated experience leading senior professionals and multidisciplinary teams in a complex global matrix organization",
+    "Experience translating healthcare policy, payer, evidence, and market-access issues into business strategy"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Marlborough-Senior-Analyst%2C-Tax-MA-01752/1434563800/",
+   "company": "Boston Scientific",
+   "title": "Senior Analyst, Tax",
+   "location": "Marlborough, MA, US, 01752",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Marlborough-Senior-Analyst%2C-Tax-MA-01752/1434563800/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "This is an opportunity for a tax professional with a strong foundation in tax provision, compliance, or international tax to broaden their experience across multiple areas of corporate tax while developing deep expertise",
+    "Bachelor’s degree in Accounting, finance, or a related discipline",
+    "4+ yrs combined work experience in a multinational corporate tax department and/or public accounting",
+    "Prior experience with tax provision, AETR forecasting, and financial modeling",
+    "Experience using data visualization and analytics tools such as Alteryx and Tableau"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Birmingham-CRM-Senior-Field-Clinical-Representative-Birmingham%2C-AL-AL-35201/1453782300/",
+   "company": "Boston Scientific",
+   "title": "CRM Senior Field Clinical Representative - Birmingham, AL",
+   "location": "Birmingham, AL, US, 35201",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Birmingham-CRM-Senior-Field-Clinical-Representative-Birmingham%2C-AL-AL-35201/1453782300/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Minimum of a bachelor’s degree or equivalent technical work experience will be considered",
+    "Minimum of 3 years' clinical experience with at least 1 year in a cardiac setting",
+    "A degree in biomedical engineering, science, mathematics, business, or nursing is preferred",
+    "Previous experience working in an Electrophysiology (EP) Lab, device clinic and/or Cardiac Catheterization (Cath) Lab",
+    "Medical device sales, sales support, clinical education and/or clinical research experience"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Kerkrade-Data-&-Reporting-Intern-Inventory-Control-%28ICO%29-Kerkrade-%28Students-Only%29/1453747700/",
+   "company": "Boston Scientific",
+   "title": "Data & Reporting Intern Inventory Control (ICO) Kerkrade (Students Only)",
+   "location": "Kerkrade, NL",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Kerkrade-Data-&-Reporting-Intern-Inventory-Control-%28ICO%29-Kerkrade-%28Students-Only%29/1453747700/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-24T10:27:36+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Pursuing a bachelor’s degree in engineering, Supply Chain, Logistics, Data Science, Business Analytics, or a related field",
+    "Fluent in English",
+    "Opportunities to build your internal network and gain experience in a global medical-technology company"
+   ],
+   "role": "Diğer",
    "cv": 40,
    "eng": true
   },
@@ -1382,6 +1454,47 @@
    "eng": true
   },
   {
+   "id": "wd:icon:JR167103",
+   "company": "ICON",
+   "title": "Senior Clinical Research Associate",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR167103",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Relevant life sciences, healthcare or clinical research qualification, or equivalent relevant clinical research experience",
+    "Extensive experience as a Clinical Research Associate, with a strong understanding of clinical trial processes and regulatory requirements",
+    "Practical experience with site monitoring or site management appropriate to the level of role",
+    "Experience performing site qualification, initiation, monitoring and closeout activities as assigned"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 26,
+   "eng": false
+  },
+  {
    "id": "wd:roche:202612-132981",
    "company": "Roche",
    "title": "Clinical Research Engagement Lead",
@@ -1457,47 +1570,6 @@
    ],
    "role": "Satış & Presales",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR167103",
-   "company": "ICON",
-   "title": "Senior Clinical Research Associate",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-12-21",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR167103",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    },
-    {
-     "t": "%60 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Required qualifications and experience",
-    "Relevant life sciences, healthcare or clinical research qualification, or equivalent relevant clinical research experience",
-    "Extensive experience as a Clinical Research Associate, with a strong understanding of clinical trial processes and regulatory requirements",
-    "Practical experience with site monitoring or site management appropriate to the level of role",
-    "Experience performing site qualification, initiation, monitoring and closeout activities as assigned"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 26,
    "eng": false
   },
   {
@@ -1680,47 +1752,6 @@
    "eng": false
   },
   {
-   "id": "wd:shell:R204856",
-   "company": "Shell",
-   "title": "Corporate IT Lead",
-   "location": "Istanbul - Esentepe (Türkiye)",
-   "posted": "2026-12-17",
-   "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Istanbul---Esentepe/Helpdesk-Supervisor_R204856-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "Experience Level:",
-    "Experienced Professionals",
-    "Professional qualification Minimum 7 years relevant IT experience",
-    "Experience and knowledge of company systems and software essential or ability to learn quickly",
-    "Has prior experience in managing a small team"
-   ],
-   "role": "IT & Altyapı",
-   "cv": 16,
-   "eng": false
-  },
-  {
    "id": "wd:philips:590649",
    "company": "Philips",
    "title": "Clinical Application Specialist IGT-S",
@@ -1755,6 +1786,37 @@
    ],
    "role": "Uygulama & Ürün Uzmanı",
    "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:shell:R204856",
+   "company": "Shell",
+   "title": "Corporate IT Lead",
+   "location": "Istanbul - Esentepe",
+   "posted": "",
+   "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Istanbul---Esentepe/Helpdesk-Supervisor_R204856-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "IT & Altyapı",
+   "cv": 16,
    "eng": false
   },
   {
@@ -2942,6 +3004,29 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR166836",
+   "company": "ICON",
+   "title": "Clinical Research Associate II",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Research-Associate-II_JR166836",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
    "id": "wd:hpe:1219624",
    "company": "HPE",
    "title": "Category Manager - Storage",
@@ -3024,29 +3109,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR166836",
-   "company": "ICON",
-   "title": "Clinical Research Associate II",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Clinical-Research-Associate-II_JR166836",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
    "eng": false
   },
   {
@@ -4586,35 +4648,49 @@
    "id": "wd:zeissgroup:JR_1054967",
    "company": "ZEISS",
    "title": "Field Service Specialist",
-   "location": "2 Locations",
-   "posted": "",
+   "location": "Istanbul, Ankara (Türkiye)",
+   "posted": "2026-11-10",
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Field-Service-Specialist_JR_1054967",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-08T12:55:49+00:00",
    "applied": true,
-   "fit": false,
+   "fit": true,
    "tags": [
     {
-     "t": "İstanbul dışı",
-     "k": "bad"
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "1 yıl deneyim",
+     "k": "ok"
     },
     {
      "t": "Saha işi",
      "k": "warn"
     }
    ],
-   "years": null,
-   "req": [],
+   "years": 1,
+   "req": [
+    "We’re looking for a Field Service Specialist to join us in Istanbul or Ankara, Türkiye, with frequent travel to customer sites",
+    "Your Experience",
+    "Bachelor’s degree in Electrical & Electronics Engineering, Electronics Engineering, Mechatronics Engineering, Physics, Physics Engineering or a related technical discipline",
+    "1–3 years of experience in a technical service, field service or similar engineering role, preferably within an international organisation",
+    "Good command of written and spoken English, with the ability to communicate effectively with international technical teams"
+   ],
    "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
+   "cv": 96,
+   "eng": true
   },
   {
    "id": "wd:zeissgroup:JR_1052813",
    "company": "ZEISS",
    "title": "Application Specialist",
-   "location": "Istanbul",
-   "posted": "",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-09-10",
    "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Application-Specialist_JR_1052813",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-08T12:55:49+00:00",
@@ -4624,13 +4700,23 @@
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
     }
    ],
    "years": null,
-   "req": [],
+   "req": [
+    "We’re looking for an Application Specialist to join us in Istanbul, Türkiye , with frequent travel to customer sites",
+    "Your Experience",
+    "Bachelor’s or master’s degree in Biomedical Engineering or a related technical engineering discipline",
+    "At least four years of experience in the medical device industry",
+    "Preferably experienced in diagnostic, treatment, anterior segment surgery, and posterior segment surgery products"
+   ],
    "role": "Uygulama & Ürün Uzmanı",
-   "cv": 70,
-   "eng": false
+   "cv": 95,
+   "eng": true
   },
   {
    "id": "wd:carrier:30223761",
@@ -6446,6 +6532,43 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR154095",
+   "company": "ICON",
+   "title": "Site Engagement Liaison",
+   "location": "Turkey, Istanbul, Turkey, Ankara (Türkiye)",
+   "posted": "2026-06-22",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "You will bring relevant clinical research experience, along with the following qualifications and skills",
+    "Required qualifications and experience:",
+    "Bachelor's degree in life sciences or a related field",
+    "Previous experience in clinical research, site management, or a related field preferred",
+    "Willingness to travel as required (approximately 60%)"
+   ],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
    "id": "wd:elekta:R2026-0924",
    "company": "Elekta",
    "title": "Service Operations Intern",
@@ -7753,6 +7876,60 @@
    "eng": false
   },
   {
+   "id": "wd:icon:JR158356",
+   "company": "ICON",
+   "title": "Clinical Research Associate",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR134568",
+   "company": "ICON",
+   "title": "Clinical Python Developer",
+   "location": "29 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Developer",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
    "id": "wd:ing:REQ-10121914",
    "company": "ING",
    "title": "Technical Business Analyst",
@@ -8224,87 +8401,6 @@
    "req": [],
    "role": "Diğer",
    "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR154095",
-   "company": "ICON",
-   "title": "Site Engagement Liaison",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Site-Engagement-Liasion_JR154095",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR158356",
-   "company": "ICON",
-   "title": "Clinical Research Associate",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR134568",
-   "company": "ICON",
-   "title": "Clinical Python Developer",
-   "location": "29 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Developer",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 25,
    "eng": false
   },
   {
