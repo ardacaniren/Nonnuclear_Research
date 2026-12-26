@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-26T17:41:37+00:00",
+ "updated": "2026-12-26T21:53:50+00:00",
  "jobs": [
+  {
+   "id": "wd:roche:202612-133113",
+   "company": "Roche",
+   "title": "Trade, Revenue Management & Supply Chain Lead",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-12-22",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Trade--Revenue-Management---Supply-Chain-Lead_202612-133113",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-26T21:53:50+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "● Bachelor’s degree in Business Administration, Economics, Supply Chain Management, Engineering or a related field",
+    "MBA or relevant post graduate degree is a plus",
+    "● 10+ years progressive experşence in Pharmaceutical / Healthcare industry with substantial exposure to trade and revenue management, commercial operations and/or supply chain management",
+    "● Demonstrated experience in people leadership, proven ability to develop talent, build high performing teams",
+    "● Fluency in Turkish and English, both written and spoken"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:astrazeneca:R-267288",
+   "company": "AstraZeneca",
+   "title": "Ürün Tanıtım Uzmanı – Solunum & İmmünoloji (İstanbul Anadolu)",
+   "location": "Turkey - Istanbul - Atasehir",
+   "posted": "",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul---Atasehir/rn-Tantm-Uzman---Solunum---mmnoloji--stanbul-Anadolu-_R-267288",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-26T21:53:50+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 27,
+   "eng": false
+  },
+  {
+   "id": "wd:astrazeneca:R-267291",
+   "company": "AstraZeneca",
+   "title": "AZ201 – AstraZeneca Internship Program – Marketing Intern (Oncology&Hematology)",
+   "location": "Turkey - Istanbul",
+   "posted": "",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201---AstraZeneca-Internship-Program---Marketing-Intern--Oncology-Hematology-_R-267291",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-26T21:53:50+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:astrazeneca:R-267241",
+   "company": "AstraZeneca",
+   "title": "Lawyer - Temporary (10 months)",
+   "location": "Turkey - Istanbul",
+   "posted": "",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Lawyer---Temporary--10-months-_R-267241",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-26T21:53:50+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lawyer",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
   {
    "id": "wd:solenis:R0034693",
    "company": "Solenis",
@@ -846,47 +968,6 @@
    "eng": false
   },
   {
-   "id": "wd:abbott:31170365",
-   "company": "Abbott",
-   "title": "Procurement Manager",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-12-25",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Procurement-Manager_31170365-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-25T10:39:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "University degree in Engineering, Economics, Business Administration or related disciplines",
-    "7 years of progressive experience in procurement, strategic sourcing, or supply chain management, preferably within the pharmaceutical industry",
-    "Solid experience in Supply Agreements with Suppliers, including CDA and SLA",
-    "Fluency in English, both in verbal and written communication",
-    "TRAVEL:"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:pfizer:4963166",
    "company": "Pfizer",
    "title": "Senior Clinical Research Associate",
@@ -955,6 +1036,37 @@
    ],
    "role": "Diğer",
    "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31170365",
+   "company": "Abbott",
+   "title": "Procurement Manager",
+   "location": "Türkiye - İstanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Procurement-Manager_31170365-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-25T10:39:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Operasyon & Tedarik",
+   "cv": 30,
    "eng": false
   },
   {
@@ -1940,47 +2052,6 @@
    "eng": true
   },
   {
-   "id": "wd:roche:202612-132981",
-   "company": "Roche",
-   "title": "Clinical Research Engagement Lead",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-12-21",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Clinical-Research-Engagement-Lead_202612-132981",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    ") to deliver a streamlined, efficient, and high-impact site-facing customer experience",
-    "You hold a degree in life sciences or an equivalent field",
-    "You are an experienced professional with at least 5 years of relevant experience in pharmaceutical drug development and Clinical Operations—including at least 2–3 years of hands-on clinical trials project management—brin",
-    "You demonstrate strong leadership capabilities—leading cross-functional teams, mentoring and coaching less experienced colleagues, providing strategic guidance, and effectively leading through ambiguity and change",
-    "You are fluent in both written and spoken English and the language(s) of the host country, and are able to travel domestically and internationally as required to establish and maintain strong site relationships"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
    "id": "wd:mastercard:R-296537",
    "company": "Mastercard",
    "title": "Manager, Regional Commercialization, Digital Assets (EEMEA Region)",
@@ -2190,6 +2261,43 @@
    "eng": false
   },
   {
+   "id": "wd:roche:202612-132675",
+   "company": "Roche",
+   "title": "AI, Content Ecosystem, Insights Partner",
+   "location": "Istanbul (Türkiye)",
+   "posted": "2026-12-17",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/AI--Content-Ecosystem--Insights-Partner_202612-132675",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "Industry & Commercial Background: 3–5 years of experience in fast-paced commercial environments within FMCG and Pharma, with strong exposure to AI & Data Architecture, Business Insights, Commercial Excellence, Digital En",
+    "Data & AI Integration Expertise: Proven hands-on experience integrating data pipelines with AI ecosystems, building custom Agents, and deploying scalable AI solutions across enterprise platforms",
+    "Creative Mastery of LLMs, SEO & GEO: Demonstrated creativity and practical experience using Large Language Models (LLMs), Search Engine Optimization (SEO), and Generative Engine Optimization (GEO) to understand audience ",
+    "Education & Language: Bachelor’s degree in Computer/Industrial Engineering, Data Science, Statistics, Mathematics, Business Administration, Life Sciences, or a related quantitative field",
+    "full professional fluency in English"
+   ],
+   "role": "Diğer",
+   "cv": 45,
+   "eng": true
+  },
+  {
    "id": "wd:philips:590649",
    "company": "Philips",
    "title": "Clinical Application Specialist IGT-S",
@@ -2233,60 +2341,6 @@
    "location": "Istanbul",
    "posted": "",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Communications-Partner_202612-131056",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:roche:202612-132760",
-   "company": "Roche",
-   "title": "Clinical Operations Study Start Up Lead",
-   "location": "Istanbul",
-   "posted": "",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Clinical-Operations-Study-Start-Up-Lead_202612-132760",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:roche:202612-132675",
-   "company": "Roche",
-   "title": "AI, Content Ecosystem, Insights Partner",
-   "location": "Istanbul",
-   "posted": "",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/AI--Content-Ecosystem--Insights-Partner_202612-132675",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-21T09:02:12+00:00",
    "applied": false,
@@ -2396,8 +2450,8 @@
    "id": "wd:astrazeneca:R-266515",
    "company": "AstraZeneca",
    "title": "Medical Science Liaison (Rare Neurology)",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-12-15",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Science-Liaison--Rare-Neurology-_R-266515",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-21T00:25:08+00:00",
@@ -2418,14 +2472,9 @@
     }
    ],
    "years": null,
-   "req": [
-    "Essential : Bachelor’s degree or equivalent with ongoing professional development",
-    "Extensive knowledge of the pharmaceutical industry, ideally with in-depth experience in medical science liaison roles",
-    "Minimum 2 (to 4) years’ experience in oncology or rare disease research in an academic or clinical environment",
-    "Desirable : Advanced scientific degree (MD, PhD, Pharm D or equivalent)"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 25,
+   "cv": 20,
    "eng": false
   },
   {
@@ -2463,9 +2512,9 @@
    "id": "wd:parexel:R0000048605",
    "company": "Parexel",
    "title": "Site Care Partner - FSP",
-   "location": "Turkey-Remote",
-   "posted": "",
-   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/Turkey-Remote/Site-Care-Partner---FSP_R0000048605",
+   "location": "Turkey-Remote (Türkiye)",
+   "posted": "2026-12-14",
+   "url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Turkey-Remote/Site-Care-Partner---FSP_R0000048605",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-19T05:16:56+00:00",
    "applied": false,
@@ -2478,12 +2527,22 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
     }
    ],
-   "years": null,
-   "req": [],
+   "years": 7,
+   "req": [
+    "Experience in project management",
+    "Solid audit experience",
+    "Experience working in clinical research site start-up, conduct, and closeout in a regulated environment",
+    "Bachelor's degree or Registered Nurse designation in a related field, or equivalent combination of education, training, and experience (at least 7 years of experience)",
+    "Demonstrated experience in site management with prior experience as a site monitor"
+   ],
    "role": "Diğer",
-   "cv": 16,
+   "cv": 21,
    "eng": false
   },
   {
@@ -2703,33 +2762,6 @@
    "eng": false
   },
   {
-   "id": "wd:boeing:JR2026532313",
-   "company": "Boeing",
-   "title": "Structural & Payload Design Engineer (Payload Systems Design)",
-   "location": "TUR - Istanbul, Turkey",
-   "posted": "",
-   "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/TUR---Istanbul-Turkey/Structural---Payload-Design-Engineer--Payload-Systems-Design-_JR2026532313-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-18T17:44:20+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Design Engineer",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 23,
-   "eng": false
-  },
-  {
    "id": "wd:hpe:1219116",
    "company": "HPE",
    "title": "Key Account Manager - Vodafone Turkey",
@@ -2758,6 +2790,70 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:boeing:JR2026532313",
+   "company": "Boeing",
+   "title": "Structural & Payload Design Engineer (Payload Systems Design)",
+   "location": "TUR - Istanbul, Turkey",
+   "posted": "",
+   "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/TUR---Istanbul-Turkey/Structural---Payload-Design-Engineer--Payload-Systems-Design-_JR2026532313-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-18T17:44:20+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Design Engineer",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1577338",
+   "company": "IQVIA",
+   "title": "Associate Director Finance BPO Türkiye",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-17",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director-Finance-BPO-Trkiye_R1577338",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-18T14:29:42+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "We are seeking an experienced Associate Director, Finance to serve as the strategic finance leader supporting IQVIA Turkey’s Business Process Outsourcing (BPO)’s unit responsible for Contract Sales Organization (CSO), Pa",
+    "Required Experience",
+    "Bachelor's degree in Finance, Accounting, Economics, Business Administration, or related field",
+    "10+ years of significant finance experience, including leadership responsibilities, within Pharma industry",
+    "Proven experience supporting Contract Sales Organization (CSO), Commercial Outsourcing, Business Process Outsourcing (BPO), or similar service-based pharmaceutical operations under large Pharma companies (international e"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 25,
    "eng": false
   },
   {
@@ -2804,43 +2900,6 @@
    "role": "Satış & Presales",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:iqvia:R1577338",
-   "company": "IQVIA",
-   "title": "Associate Director Finance BPO Türkiye",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-12-17",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director-Finance-BPO-Trkiye_R1577338",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "We are seeking an experienced Associate Director, Finance to serve as the strategic finance leader supporting IQVIA Turkey’s Business Process Outsourcing (BPO)’s unit responsible for Contract Sales Organization (CSO), Pa",
-    "Required Experience",
-    "Bachelor's degree in Finance, Accounting, Economics, Business Administration, or related field",
-    "10+ years of significant finance experience, including leadership responsibilities, within Pharma industry",
-    "Proven experience supporting Contract Sales Organization (CSO), Commercial Outsourcing, Business Process Outsourcing (BPO), or similar service-based pharmaceutical operations under large Pharma companies (international e"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 25,
-   "eng": false
   },
   {
    "id": "wd:iqvia:R1577691",
@@ -3713,29 +3772,6 @@
    "eng": false
   },
   {
-   "id": "wd:gevernova:R5058820",
-   "company": "GE Vernova",
-   "title": "Immigration Analyst",
-   "location": "Istanbul",
-   "posted": "",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Istanbul/Immigration-Analyst_R5058820-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1533906",
    "company": "IQVIA",
    "title": "Associate Medical Safety Director- Sponsor Dedicated",
@@ -3794,6 +3830,38 @@
    "eng": false
   },
   {
+   "id": "wd:jci:WD30287856",
+   "company": "Johnson Controls",
+   "title": "İklimlendirme ve Soğutma Sistemleri Üretim Personeli | İzmir (İstanbul'dan Başvurulara Açık)",
+   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
+   "posted": "2026-12-23",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "İzmir Gaziemir'de bulunan üretim tesisimizde görevlendirilmek üzere, İstanbul'da yaşayan ve İzmir'e taşınmaya açık, iklimlendirme ve soğutma sistemleri alanında deneyimli veya bu alanda kendini geliştirmek isteyen ekip a",
+    "Tercihen meslek liselerinin veya üniversitelerin ön lisans programlarının İklimlendirme ve Soğutma Teknolojisi, Tesisat Teknolojisi, Metal Teknolojisi, Makine veya ilgili bölümlerinden mezun,",
+    "Klima, chiller, ısı pompası, soğutma sistemleri veya HVAC sektörlerinde üretim, montaj, bakım ya da teknik servis deneyimi bulunan,",
+    "Bakır boru işleme, sert lehimleme veya kaynak işlemlerinde deneyimli ya da bu alanlarda kendini geliştirmeye istekli,"
+   ],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
    "id": "sr:BoschGroup:744000166875548",
    "company": "Bosch",
    "title": "Smart Start Logistics Engineer",
@@ -3821,33 +3889,6 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:roche:202612-132052",
-   "company": "Roche",
-   "title": "Patient Journey Partner (Rare Disease)",
-   "location": "Istanbul",
-   "posted": "",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Patient-Journey-Partner--Rare-Disease-_202612-132052",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
   },
   {
    "id": "wd:jj:R-114029",
@@ -3982,33 +4023,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 31,
-   "eng": false
-  },
-  {
-   "id": "wd:jci:WD30287856",
-   "company": "Johnson Controls",
-   "title": "İklimlendirme ve Soğutma Sistemleri Üretim Personeli | İzmir (İstanbul'dan Başvurulara Açık)",
-   "location": "Istanbul-Istanbul-Turkey",
-   "posted": "",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
    "eng": false
   },
   {
@@ -4741,56 +4755,6 @@
    "eng": true
   },
   {
-   "id": "wd:zeissgroup:JR_1054967",
-   "company": "ZEISS",
-   "title": "Field Service Specialist",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Field-Service-Specialist_JR_1054967",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": true,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:zeissgroup:JR_1052813",
-   "company": "ZEISS",
-   "title": "Application Specialist",
-   "location": "Istanbul",
-   "posted": "",
-   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Application-Specialist_JR_1052813",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-08T12:55:49+00:00",
-   "applied": true,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 70,
-   "eng": false
-  },
-  {
    "id": "wd:tsys:R0075893",
    "company": "Global Payments",
    "title": "Mobile Android Developer",
@@ -4842,6 +4806,56 @@
    "req": [],
    "role": "Teknik Servis & Destek",
    "cv": 31,
+   "eng": false
+  },
+  {
+   "id": "wd:zeissgroup:JR_1054967",
+   "company": "ZEISS",
+   "title": "Field Service Specialist",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Field-Service-Specialist_JR_1054967",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": true,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:zeissgroup:JR_1052813",
+   "company": "ZEISS",
+   "title": "Application Specialist",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Istanbul/Application-Specialist_JR_1052813",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-08T12:55:49+00:00",
+   "applied": true,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 70,
    "eng": false
   },
   {
@@ -4993,46 +5007,6 @@
    "eng": false
   },
   {
-   "id": "wd:abbott:31169156",
-   "company": "Abbott",
-   "title": "Sr. Financial Analyst / Financial Analyst",
-   "location": "Türkiye - İstanbul",
-   "posted": "2026-12-07",
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-07T13:34:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "University degree in Engineering, Economics, Business Administration or related disciplines",
-    "2-4 years’ experience in financial planning and analysis, with general accounting principles knowledge",
-    "Fluency in English, both in verbal and written communication",
-    "TRAVEL:"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:carrier:30223865",
    "company": "Carrier",
    "title": "IT Support Responsible",
@@ -5063,6 +5037,33 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:abbott:31169156",
+   "company": "Abbott",
+   "title": "Sr. Financial Analyst / Financial Analyst",
+   "location": "Türkiye - İstanbul",
+   "posted": "",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Trkiye---stanbul/Sr-Financial-Analyst---Financial-Analyst_31169156",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-07T13:34:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 37,
    "eng": false
   },
   {
@@ -6938,6 +6939,51 @@
    "eng": false
   },
   {
+   "id": "wd:hitachi:R0101446",
+   "company": "Hitachi",
+   "title": "Sales & Marketing Training Manager",
+   "location": "Maneja, Gujarat, India, New Cairo, Cairo, Egypt, Samut Prakan, Samut Prakan, Thailand, Istanbul, Marmara, Turkey, Seoul, Seoul, South Korea, Bac Ninh, Bắc Ninh, Vietnam",
+   "posted": "2025-08-26",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Sales---Marketing-Training-Manager_R0101446",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "8+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%25 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": 8,
+   "req": [
+    "Collaborate and comply with the requirements of BU Marketing & Sales Training with a clear objective to provide value adding learning experience for APMEA Marketing & Sales employees, by conducting training sessions, bot",
+    "Bachelor’s degree in engineering, marketing, education, or related field",
+    "8-10 years of proven experience as a Training Specialist or similar role, preferably in a similar manufacturing industry",
+    "Deep experience in sales or sales training",
+    "Empathetic people developer, with international experience and strong intercultural sensitivity"
+   ],
+   "role": "Satış & Presales",
+   "cv": 32,
+   "eng": true
+  },
+  {
    "id": "wd:pwc:582682WD",
    "company": "PwC",
    "title": "Internal Firm Services/Experienced Positions/General Applications",
@@ -7947,37 +7993,6 @@
    "req": [],
    "role": "Mühendislik & Proje",
    "cv": 23,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0101446",
-   "company": "Hitachi",
-   "title": "Sales & Marketing Training Manager",
-   "location": "6 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Sales---Marketing-Training-Manager_R0101446",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 31,
    "eng": false
   },
   {
@@ -9115,6 +9130,47 @@
    "eng": true
   },
   {
+   "id": "wd:gevernova:R5047716",
+   "company": "GE Vernova",
+   "title": "Automation & Digitalization Maintenance Engineer",
+   "location": "Gebze, Istanbul TR 4 (Türkiye)",
+   "posted": "2026-10-15",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Bachelor's degree in electrical and/or electronics engineering, automation engineering, robotics engineering, or a related engineering discipline",
+    "Minimum 5 years of experience implementing industrial automation systems in a manufacturing environment",
+    "Good oral and written language skills in English",
+    "Experience managing automation projects from design through commissioning",
+    "Experience integrating OT and IT systems"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 34,
+   "eng": true
+  },
+  {
    "id": "sr:BoschGroup:744000154037659",
    "company": "Bosch",
    "title": "Senior Application Software Engineer",
@@ -9599,29 +9655,6 @@
    "role": "Operasyon & Tedarik",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:gevernova:R5047716",
-   "company": "GE Vernova",
-   "title": "Automation & Digitalization Maintenance Engineer",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 23,
-   "eng": false
   },
   {
    "id": "wd:analogdevices:R265546",
@@ -10609,165 +10642,6 @@
    "eng": false
   },
   {
-   "id": "wd:baxter:JR-214021",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (Diyarbakır or Malatya)",
-   "location": "İstanbul (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Diyarbakr-or-Malatya-_JR-214021-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Take ownership of customer portfolio with regular travel required across the assigned territory, including Elazığ, Mardin, Van, Şanlıurfa, Muş , working with customers and healthcare professionals to improve commercial g",
-    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
-    "Minimum 4 years of sales experience in related field",
-    "Communicative level of English is preferred",
-    "Candidates should have a driving license with two years of driving experience"
-   ],
-   "role": "Satış & Presales",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213740",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (Ankara)",
-   "location": "İstanbul (Türkiye)",
-   "posted": "2026-11-26",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Take ownership of customer portfolio and territory in Ankara with regular travel required across the assigned territory, including Kırıkkale, Kırşehir, Çankırı, Bolu, Düzce, Zonguldak, Kastamonu , working with customers ",
-    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
-    "Minimum 4 years of sales experience in related field",
-    "Communicative level of English is preferred",
-    "Candidates should have a driving license with two years of driving experience"
-   ],
-   "role": "Satış & Presales",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213523",
-   "company": "Baxter",
-   "title": "Account Manager - Infusion Therapies (Diyarbakır)",
-   "location": "İstanbul (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---ITP--Diyarbakr-_JR-213523-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "A bachelor’s degree in pharmacy, Life Sciences, Medicine or Business Administration",
-    "A master’s degree is preferred, not required",
-    "At least six years of pharmaceutical sales experience, with a track record of managing complex accounts and growing business in specialty care or hospital markets",
-    "A valid driver’s license and the ability to travel extensively across Eastern Anatolia"
-   ],
-   "role": "Satış & Presales",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213258",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (İzmir)",
-   "location": "İstanbul (Türkiye)",
-   "posted": "2026-11-21",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "Take ownership of customer portfolio or territory in İzmir with regular travel required across the assigned territory, including Manisa, Aydın, Muğla, Denizli, Uşak , working with customers and healthcare professionals t",
-    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
-    "Minimum 4 years of sales experience in related field",
-    "Communicative level of English is preferred",
-    "Candidates should have a driving license with two years of driving experience"
-   ],
-   "role": "Satış & Presales",
-   "cv": 35,
-   "eng": false
-  },
-  {
    "id": "wd:medtronic:R81959",
    "company": "Medtronic",
    "title": "Consultant Integrated Health Solutions",
@@ -10811,6 +10685,130 @@
    "role": "Diğer",
    "cv": 40,
    "eng": true
+  },
+  {
+   "id": "wd:baxter:JR-214021",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (Diyarbakır or Malatya)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Diyarbakr-or-Malatya-_JR-214021-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213740",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (Ankara)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213523",
+   "company": "Baxter",
+   "title": "Account Manager - Infusion Therapies (Diyarbakır)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---ITP--Diyarbakr-_JR-213523-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213258",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (İzmir)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
   },
   {
    "id": "wd:danaher:R1320869",
@@ -10947,8 +10945,8 @@
    "id": "wd:astrazeneca:R-264965",
    "company": "AstraZeneca",
    "title": "Regulatory Affairs Manager",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-11-30",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Regulatory-Affairs-Manager_R-264965",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -10962,34 +10960,20 @@
     {
      "t": "Başlık: Manager",
      "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
     }
    ],
-   "years": 10,
-   "req": [
-    "Essential Skills/Experience :",
-    "Bachelor’s degree from a reputable university, preferably in Pharmacy, Chemical Engineering, Chemistry, or Biology",
-    "Minimum 10 years of experience in the pharmaceutical industry, with strong understanding of regulatory strategy’s commercial impact",
-    "Advanced command of written and spoken English",
-    "No restrictions on frequent travel and a valid driving license"
-   ],
+   "years": null,
+   "req": [],
    "role": "Kalite & Regülasyon",
    "cv": 40,
-   "eng": true
+   "eng": false
   },
   {
    "id": "wd:astrazeneca:R-265214",
    "company": "AstraZeneca",
    "title": "AZ201 – AstraZeneca Internship Program - Human Resources Intern",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-11-27",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201---AstraZeneca-Internship-Program---Human-Resources-Intern_R-265214",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11010,21 +10994,17 @@
     }
    ],
    "years": null,
-   "req": [
-    "Advanced command of written and spoken English",
-    "High degree of analytical thinking skills and the ability to analyze,",
-    "Supporting employee experience and engagement initiatives"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 20,
    "eng": false
   },
   {
    "id": "wd:astrazeneca:R-264679",
    "company": "AstraZeneca",
    "title": "AZ201 AstraZeneca Internship Program – Regulatory Intern",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-11-20",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201-AstraZeneca-Internship-Program---Regulatory-Intern_R-264679",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11038,27 +11018,20 @@
     {
      "t": "Başlık: Intern",
      "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
     }
    ],
    "years": null,
-   "req": [
-    "- Good command of written and spoken English",
-    "- High degree of analytical thinking skills and the ability to analyze,"
-   ],
+   "req": [],
    "role": "Kalite & Regülasyon",
    "cv": 40,
-   "eng": true
+   "eng": false
   },
   {
    "id": "wd:astrazeneca:R-264690",
    "company": "AstraZeneca",
    "title": "AZ201 – AstraZeneca Internship Program – Marketing Intern (CVRM)",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-11-20",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201---AstraZeneca-Internship-Program---Marketing-Intern--CVRM-_R-264690",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11079,20 +11052,17 @@
     }
    ],
    "years": null,
-   "req": [
-    "Good command of written and spoken English",
-    "High degree of analytical thinking skills and the ability to analyze,"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 20,
    "eng": false
   },
   {
    "id": "wd:astrazeneca:R-264681",
    "company": "AstraZeneca",
    "title": "AZ201 AstraZeneca Internship Program – Market Access Intern",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-11-20",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/AZ201-AstraZeneca-Internship-Program---Market-Access-Intern_R-264681",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11113,20 +11083,17 @@
     }
    ],
    "years": null,
-   "req": [
-    "Good command of written and spoken English",
-    "High degree of analytical thinking skills and the ability to analyze,"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 20,
    "eng": false
   },
   {
    "id": "wd:astrazeneca:R-264249",
    "company": "AstraZeneca",
    "title": "Head of AI & Digital Excellence",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-11-13",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Head-of-AI---Digital-Excellence_R-264249",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11147,23 +11114,17 @@
     }
    ],
    "years": null,
-   "req": [
-    "Education, Qualifications, Skills and Experience",
-    "Significant experience in pharmaceutical, biotech, or healthcare commercial roles, with a strong understanding of the end-to-end commercial model",
-    "Experience in Data, Insight and Analytics (including forecasting, performance analytics and data visualisation), and familiarity with digital health / EMR-enabled deployment",
-    "Demonstrated leadership experience in digital, commercial excellence, or transformation functions",
-    "Experience managing cross-functional programmes and external partners/vendors"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 25,
+   "cv": 20,
    "eng": false
   },
   {
    "id": "wd:astrazeneca:R-262840",
    "company": "AstraZeneca",
    "title": "Medical Diagnostics Manager (Histopathology & Molecular)",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-10-27",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Diagnostics-Manager--Histopathology---Molecular-_R-262840",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11181,29 +11142,20 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
     }
    ],
-   "years": 2,
-   "req": [
-    "University degree from Medical Faculty",
-    "At least 2 years of experience in pharma sector",
-    "Advanced command of written and spoken English",
-    "No restriction to travel frequently and must have a valid driving license"
-   ],
+   "years": null,
+   "req": [],
    "role": "Diğer",
-   "cv": 35,
+   "cv": 20,
    "eng": false
   },
   {
    "id": "wd:astrazeneca:R-262770",
    "company": "AstraZeneca",
    "title": "Head of Diagnostics",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-10-27",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Head-of-Diagnostics_R-262770",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11221,57 +11173,20 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "Essential Skills/Experience",
-    "University degree from a Medical Faculty",
-    "Minimum 5 years of Medical Affairs experience , including at least 2 years within the pharmaceutical industry",
-    "Advanced command of written and spoken English",
-    "No restrictions on frequent travel and a valid driving licence"
-   ],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:astrazeneca:R-262436",
-   "company": "AstraZeneca",
-   "title": "Ürün Tanıtım Uzmanı / Onkoloji (Dönemsel 6 ay) / İstanbul (Anadolu)",
-   "location": "Turkey - Istanbul - Atasehir (Türkiye)",
-   "posted": "2026-10-22",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul---Atasehir/rn-Tantm-Uzman---Onkoloji--Dnemsel-6-ay----stanbul--Anadolu-_R-262436",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-03T11:47:11+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
     }
    ],
    "years": null,
-   "req": [
-    "4 yıllık üniversite mezunu",
-    "Üniversitelerin Fen Bilimi bölümlerinden mezun ya da ilaç sektöründe   Onkoloji alanında deneyime sahip",
-    "Seyahat engeli olmayan"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 32,
+   "cv": 20,
    "eng": false
   },
   {
    "id": "wd:astrazeneca:R-252906",
    "company": "AstraZeneca",
    "title": "Medical Science Manager (GU & GYN Cancers)",
-   "location": "Turkey - Istanbul (Türkiye)",
-   "posted": "2026-05-22",
+   "location": "Turkey - Istanbul",
+   "posted": "",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Turkey---Istanbul/Medical-Science-Manager--GU---GYN-Cancers-_R-252906",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-03T11:47:11+00:00",
@@ -11292,15 +11207,9 @@
     }
    ],
    "years": null,
-   "req": [
-    "University degree from Medical Faculty",
-    "At least 2-year experience in in pharma sector",
-    "At least 1 year experience in oncology therapeutic area",
-    "Good command of written and spoken English",
-    "No restriction to travel frequently and must have a valid driving license"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 30,
+   "cv": 20,
    "eng": false
   }
  ]
