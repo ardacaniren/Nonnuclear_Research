@@ -1,6 +1,325 @@
 {
- "updated": "2026-12-26T21:53:50+00:00",
+ "updated": "2026-12-27T05:50:27+00:00",
  "jobs": [
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Valencia-%28CA%29-Clerk%2C-Finished-Goods-Shipping/1453073733/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Clerk, Finished Goods/ Shipping",
+   "location": "Valencia (CA), United States",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Valencia-%28CA%29-Clerk%2C-Finished-Goods-Shipping/1453073733/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Two to three years of experience in distribution, material handling, or inventory control preferred"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Warrington-QARA-Manager-for-UK/1461549533/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "QARA Manager for UK",
+   "location": "Warrington, United Kingdom",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Warrington-QARA-Manager-for-UK/1461549533/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "You are an experienced quality professional who combines strong technical judgement with a practical, business-partner mindset",
+    "You bring regulated medical-device experience and are comfortable balancing strategic QMS ownership with hands-on operational quality activities",
+    "Technical degree in engineering, science, manufacturing, quality management or a comparable discipline",
+    "At least 5 years of relevant quality-management experience in a Class I or Class II medical-device or comparable regulated environment"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Westfield-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Westfield%2C-NY/1382418133/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Audiologist / Hearing Instrument Specialist - Westfield, NY",
+   "location": "Westfield (NY), United States",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Westfield-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Westfield%2C-NY/1382418133/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Cahors-Assistant-audioproth%C3%A9siste-en-Alternance-Paris-%2875%29-HF/1443166433/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Assistant audioprothésiste en Alternance Paris (75) H/F",
+   "location": "Cahors, France",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Cahors-Assistant-audioproth%C3%A9siste-en-Alternance-Paris-%2875%29-HF/1443166433/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Michigan-Audiologist-Hearing-Instrument-Specialist-Chelsea%2C-MI/1411978833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Audiologist / Hearing Instrument Specialist - Chelsea, MI",
+   "location": "Michigan, United States",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Michigan-Audiologist-Hearing-Instrument-Specialist-Chelsea%2C-MI/1411978833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Warszawa-Python-Software-Engineer-Test-Automation-Framework-%28Embedded%29/1443417833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Python Software Engineer - Test Automation Framework (Embedded)",
+   "location": "Warszawa, Poland",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Warszawa-Python-Software-Engineer-Test-Automation-Framework-%28Embedded%29/1443417833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Software",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "We are looking for a professional with several years of experience in Python and in designing and building automation frameworks",
+    "Hands-on experience in designing and building automation frameworks",
+    "5+ years of overall industrial experience, preferably in software verification/quality assurance",
+    "Excellent communication skills in English"
+   ],
+   "role": "Mühendislik & Proje",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Kingston-QP-Clinical-Audiologist-Audiometrist-Kingston-%28ACT%29/1391753333/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "QP Clinical Audiologist | Audiometrist - Kingston (ACT)",
+   "location": "Kingston, Australia",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Kingston-QP-Clinical-Audiologist-Audiometrist-Kingston-%28ACT%29/1391753333/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We’re a team on a mission to help people experience the joy of sound",
+    "Excellent levels of customer care and service, and a passion for delivering an amazing client experience"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Warszawa-Product-Cybersecurity-Expert/1443353133/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Product Cybersecurity Expert",
+   "location": "Warszawa, Poland",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Warszawa-Product-Cybersecurity-Expert/1443353133/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Cyber",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor's or Master's degree in Computer Science, Software Engineering, Engineering, or a related technical discipline (or equivalent practical experience)",
+    "5+ years of experience in software engineering, software architecture, product development, Secure SDLC, or a comparable software development environment",
+    "At least 3 years of hands-on experience in product cybersecurity or application security",
+    "Experience working closely with software development teams throughout the product lifecycle"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Florida-Hearing-Instrument-Specialist-OR-Audiologist-Central-Florida/1432674333/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Hearing Instrument Specialist OR Audiologist - Central Florida",
+   "location": "Florida, United States",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Florida-Hearing-Instrument-Specialist-OR-Audiologist-Central-Florida/1432674333/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Cicero-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Cicero%2C-NY/1432724033/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Audiologist / Hearing Instrument Specialist - Cicero, NY",
+   "location": "Cicero (NY), United States",
+   "posted": "Dec 27, 2026",
+   "url": "https://jobs.sonova.com/job/Cicero-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Cicero%2C-NY/1432724033/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T05:50:27+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
   {
    "id": "wd:roche:202612-133113",
    "company": "Roche",
@@ -199,378 +518,6 @@
    "role": "Satış & Presales",
    "cv": 51,
    "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Retail-China/1461226433/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "China",
-   "location": "Retail, China",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Retail-China/1461226433/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Fellbach-Oeffingen-Wholesale-Channel-Marketing-Director-%28mfd%29/1461456733/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Wholesale Channel Marketing Director (m/f/d)",
-   "location": "Fellbach-Oeffingen, Germany",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Fellbach-Oeffingen-Wholesale-Channel-Marketing-Director-%28mfd%29/1461456733/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "German şartı",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    },
-    {
-     "t": "%20 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Strong leadership experience, including managing, coaching and developing other leaders",
-    "Strategic and creative brand-building mindset, with demonstrated experience in developing new channels, business models or value-added services beyond traditional consumer advertising",
-    "Experience collaborating with central or global headquarters teams and translating global brand strategies into effective local-market execution"
-   ],
-   "role": "Diğer",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Valencia-%28CA%29-Material-Group-Manager/1452687533/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Material Group Manager",
-   "location": "Valencia (CA), United States",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Valencia-%28CA%29-Material-Group-Manager/1452687533/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Spanish artı",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "We are seeking an experienced strategic commodity professional who understands suppliers, products, markets, negotiations, forecasting, and vendor relationships and can develop and execute effective commodity strategies",
-    "Bachelor’s degree and 7+ years of procurement or relevant supply chain experience within a cross-functional environment",
-    "Experience developing and executing strategic sourcing or commodity strategies, preferably within the medical device industry and with Class II or Class III products",
-    "Proficiency in Microsoft Office, particularly Excel, and experience with SAP or another ERP system"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Valencia-%28CA%29-Manager%2C-Purchasing/1452686933/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Manager, Purchasing",
-   "location": "Valencia (CA), United States",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Valencia-%28CA%29-Manager%2C-Purchasing/1452686933/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "We are seeking an experienced operational purchasing leader who can drive material availability, supplier performance, purchasing execution, ERP discipline, issue resolution, and continuous improvement",
-    "Bachelor’s degree in Business, Supply Chain, or a relevant field and 7+ years of procurement or relevant supply chain experience within a cross-functional environment",
-    "Previous experience leading purchasing or procurement professionals and driving a culture of accountability and continuous improvement",
-    "Strong operational purchasing experience supporting manufacturing, material availability, supplier performance, inventory optimization, and issue resolution"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Paris-Responsable-Int%C3%A9gration-Commerciale-Post-Acquisition-PARIS-HF/1461492133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Responsable Intégration Commerciale Post-Acquisition PARIS H/F",
-   "location": "Paris, France",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Paris-Responsable-Int%C3%A9gration-Commerciale-Post-Acquisition-PARIS-HF/1461492133/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Chapec%C3%B3-Santa-Catarina-Fonoaudi%C3%B3logo-%28a%29-Chapec%C3%B3/1461193533/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Fonoaudiólogo (a) - Chapecó",
-   "location": "Chapecó - Santa Catarina, Brazil",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Chapec%C3%B3-Santa-Catarina-Fonoaudi%C3%B3logo-%28a%29-Chapec%C3%B3/1461193533/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Erfurt-Material-Planner-%28mfd%29/1452599133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Material Planner (m/f/d)",
-   "location": "Erfurt , Germany",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Erfurt-Material-Planner-%28mfd%29/1452599133/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "German şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "At least 3 years of relevant professional experience within Supply Chain, ideally in Material Planning, Supply Planning, Inventory Planning, Disposition or a comparable field",
-    "Experience with SAP is a strong advantage",
-    "experience with o9 or comparable supply chain planning tools is also beneficial",
-    "Fluent English and good German communication skills"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Alicante-Finance-&-Controlling-local/1461474133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Finance & Controlling local",
-   "location": "Alicante, Spain",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Alicante-Finance-&-Controlling-local/1461474133/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "Spanish şartı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "This is a great opportunity for someone who already has initial finance or accounting experience and is looking to broaden their expertise in a dynamic, international environment",
-    "Degree in Business Administration, Economics, Finance, Accounting or a related field",
-    "At least 1 year of experience within a Finance Department, accounting firm or similar environment",
-    "Experience with Spanish tax preparation and filing, particularly VAT and SII, is highly valued"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Berlin-Director-Global-Regulatory-Affairs-and-Compliance-AI-and-Digital-Health/1461440333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Director Global Regulatory Affairs and Compliance - AI and Digital Health",
-   "location": "Berlin, Germany",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Berlin-Director-Global-Regulatory-Affairs-and-Compliance-AI-and-Digital-Health/1461440333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "A relevant university degree in law, regulatory affairs, computer science, engineering, life sciences or a related discipline",
-    "Significant senior-level experience in regulatory strategy, digital compliance, technology governance or enterprise-wide compliance risk management within a complex, regulated environment",
-    "Experience designing policies or frameworks, assessing regulatory risk and translating evolving or ambiguous requirements into workable business controls",
-    "Strong communication and judgment, with very good written and spoken English"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Hilton-Head-%28SC%29-Patient-Care-Coordinator-Hilton-Head%2C-SC/1442989333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Patient Care Coordinator-Hilton Head, SC",
-   "location": "Hilton Head (SC), United States",
-   "posted": "Dec 26, 2026",
-   "url": "https://jobs.sonova.com/job/Hilton-Head-%28SC%29-Patient-Care-Coordinator-Hilton-Head%2C-SC/1442989333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-26T10:05:57+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Head",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Associates degree, preferred",
-    "Prior experience/knowledge with hearing aids is a plus",
-    "Experience with Microsoft Office and Outlook",
-    "EMR/EHR experience a plus"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
   },
   {
    "id": "sf:https://jobs.bostonscientific.com:/job/Penang-Associate-Engineering-Manager-%28Equipment%29/1454078600/",
@@ -1317,6 +1264,37 @@
    "eng": false
   },
   {
+   "id": "wd:mdlz:R-183031",
+   "company": "Mondelez",
+   "title": "Commercial Finance Manager",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Istanbul-Turkey/Commercial-Finance-Manager_R-183031-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-24T18:47:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:jci:WD30288411",
    "company": "Johnson Controls",
    "title": "Senior HVAC Sales Engineer- Marmara Region",
@@ -1368,37 +1346,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 31,
-   "eng": false
-  },
-  {
-   "id": "wd:mdlz:R-183031",
-   "company": "Mondelez",
-   "title": "Commercial Finance Manager",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Istanbul-Turkey/Commercial-Finance-Manager_R-183031-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-24T18:47:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
    "eng": false
   },
   {
@@ -2052,43 +1999,6 @@
    "eng": true
   },
   {
-   "id": "wd:mastercard:R-296537",
-   "company": "Mastercard",
-   "title": "Manager, Regional Commercialization, Digital Assets (EEMEA Region)",
-   "location": "Besiktas, Istanbul Turkey (Türkiye)",
-   "posted": "2026-12-21",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Regional-Commercialization--Digital-Assets--EEMEA-Region-_R-296537",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Experience in business development, strategic partnerships, sales, product commercialization, or growth within payments, fintech, digital assets, or financial technology",
-    "Experience engaging senior business leaders and key decision-makers",
-    "Willingness to travel across the region",
-    "Experience with digital assets, stablecoins, blockchain-enabled payments, or crypto-financial infrastructure",
-    "Experience supporting the commercialization of emerging payment technologies"
-   ],
-   "role": "Satış & Presales",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:icon:JR167103",
    "company": "ICON",
    "title": "Senior Clinical Research Associate",
@@ -2233,6 +2143,37 @@
    "eng": false
   },
   {
+   "id": "wd:mastercard:R-296537",
+   "company": "Mastercard",
+   "title": "Manager, Regional Commercialization, Digital Assets (EEMEA Region)",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Manager--Regional-Commercialization--Digital-Assets--EEMEA-Region-_R-296537",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:iqvia:R1587878",
    "company": "IQVIA",
    "title": "Site Contracts Analyst, RWE",
@@ -2335,33 +2276,6 @@
    "eng": false
   },
   {
-   "id": "wd:roche:202612-131056",
-   "company": "Roche",
-   "title": "Communications Partner",
-   "location": "Istanbul",
-   "posted": "",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Communications-Partner_202612-131056",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
    "id": "wd:shell:R204856",
    "company": "Shell",
    "title": "Corporate IT Lead",
@@ -2444,6 +2358,33 @@
    "req": [],
    "role": "Bankacılık & Finans",
    "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "wd:roche:202612-131056",
+   "company": "Roche",
+   "title": "Communications Partner",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Communications-Partner_202612-131056",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
    "eng": false
   },
   {
@@ -2976,56 +2917,6 @@
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0155967",
-   "company": "Hitachi",
-   "title": "Service Engineer",
-   "location": "Istanbul, Marmara, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Service-Engineer_R0155967",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 56,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0152242",
-   "company": "Hitachi",
-   "title": "Senior PMO Specialist",
-   "location": "9 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/Senior-PMO-Specialist_R0152242",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": false
-  },
-  {
    "id": "wd:novartis:REQ-10095281",
    "company": "Novartis",
    "title": "Procurement Specialist",
@@ -3092,6 +2983,56 @@
    "req": [],
    "role": "Teknik Servis & Destek",
    "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0155967",
+   "company": "Hitachi",
+   "title": "Service Engineer",
+   "location": "Istanbul, Marmara, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Service-Engineer_R0155967",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T14:29:42+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 56,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0152242",
+   "company": "Hitachi",
+   "title": "Senior PMO Specialist",
+   "location": "9 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/Senior-PMO-Specialist_R0152242",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T14:29:42+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 23,
    "eng": false
   },
   {
@@ -3772,33 +3713,6 @@
    "eng": false
   },
   {
-   "id": "wd:iqvia:R1533906",
-   "company": "IQVIA",
-   "title": "Associate Medical Safety Director- Sponsor Dedicated",
-   "location": "11 Locations",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Belgrade-Serbia/Associate-Medical-Safety-Director--Sponsor-Dedicated_R1533906",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
    "id": "wd:mastercard:R-293807",
    "company": "Mastercard",
    "title": "Manager, Fraud Attack Response & Insights - EEMEA",
@@ -3827,6 +3741,33 @@
    "req": [],
    "role": "Bankacılık & Finans",
    "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1533906",
+   "company": "IQVIA",
+   "title": "Associate Medical Safety Director- Sponsor Dedicated",
+   "location": "11 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Belgrade-Serbia/Associate-Medical-Safety-Director--Sponsor-Dedicated_R1533906",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
    "eng": false
   },
   {
@@ -3888,6 +3829,41 @@
    ],
    "role": "Operasyon & Tedarik",
    "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:airliquidehr:R10106050",
+   "company": "Air Liquide",
+   "title": "Sales Representative",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-11",
+   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Turkey-Istanbul/Sales-Representative_R10106050-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Education: Bachelor's degree in Engineering, Business Administration, Marketing, or an equivalent field",
+    "Experience: 2+ years of commercial / sales experience",
+    "Location & Mobility: Residing in Istanbul (preferably on the European side) and holding a valid driver's license (with active driving experience)"
+   ],
+   "role": "Satış & Presales",
+   "cv": 46,
    "eng": true
   },
   {
@@ -3996,33 +3972,6 @@
    "req": [],
    "role": "Teknik Servis & Destek",
    "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:airliquidehr:R10106050",
-   "company": "Air Liquide",
-   "title": "Sales Representative",
-   "location": "Turkey, Istanbul",
-   "posted": "",
-   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Turkey-Istanbul/Sales-Representative_R10106050-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 31,
    "eng": false
   },
   {
@@ -4759,7 +4708,7 @@
    "company": "Global Payments",
    "title": "Mobile Android Developer",
    "location": "ISTANBUL, , TÜRKIYE",
-   "posted": "",
+   "posted": "2026-11-19",
    "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/ISTANBUL--TRKIYE/Mobile-Android-Developer_R0075893",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-08T12:55:49+00:00",
@@ -4777,12 +4726,26 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
     }
    ],
-   "years": null,
-   "req": [],
+   "years": 6,
+   "req": [
+    "Ensure product quality end-to-end by developing and maintaining unit tests, supporting functional and automated testing initiatives, resolving technical issues independently, and partnering with QA to deliver a seamless ",
+    "6+ years of Android development experience with strong proficiency in Kotlin, Java, and the Android SDK, building and supporting production-grade mobile applications",
+    "Ability to communicate in English",
+    "Strong experience integrating APIs, SDKs, and third-party libraries, with a focus on performance, maintainability, and seamless mobile user experiences",
+    "Experience fostering high-performing, collaborative teams, ideally in cross-functional or distributed environments, promoting inclusivity, psychological safety, and a “one team” mentality"
+   ],
    "role": "Diğer",
-   "cv": 13,
+   "cv": 19,
    "eng": false
   },
   {
@@ -6984,72 +6947,6 @@
    "eng": true
   },
   {
-   "id": "wd:pwc:582682WD",
-   "company": "PwC",
-   "title": "Internal Firm Services/Experienced Positions/General Applications",
-   "location": "Istanbul, Ankara, Eskisehir Office, Bursa, Izmir (Türkiye)",
-   "posted": "2024-11-14",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "As a PwC professional, you’ll work as part of a team of problem solvers with extensive people experience, helping our clients solve their complex business issues from strategy to execution",
-    "Bachelor or Masters degree from a reputable university with a relevant background,",
-    "Good command of English both written and spoken,",
-    "Education (if blank, degree and/or field of study not specified)",
-    "Degrees/Field of Study required:"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 14,
-   "eng": false
-  },
-  {
-   "id": "wd:pwc:581998WD",
-   "company": "PwC",
-   "title": "PwC Turkey Advisory Services General Application",
-   "location": "Istanbul, Ankara, Izmir Office (Türkiye)",
-   "posted": "2024-11-12",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:",
-    "Education (if blank, degree and/or field of study not specified)",
-    "Degrees/Field of Study required:",
-    "Degrees/Field of Study preferred:",
-    "Travel Requirements"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1389998",
    "company": "IQVIA",
    "title": "Client Services Representative",
@@ -7170,6 +7067,56 @@
    ],
    "role": "Uygulama & Ürün Uzmanı",
    "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:582682WD",
+   "company": "PwC",
+   "title": "Internal Firm Services/Experienced Positions/General Applications",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:581998WD",
+   "company": "PwC",
+   "title": "PwC Turkey Advisory Services General Application",
+   "location": "3 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
    "eng": false
   },
   {
@@ -7754,245 +7701,6 @@
    ],
    "role": "Diğer",
    "cv": 26,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0127401",
-   "company": "Hitachi",
-   "title": "Order Management Specialist (Disability role)",
-   "location": "Istanbul, Marmara, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Order-Management-Specialist--Disability-role-_R0127401",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "İhale & Teklif",
-   "cv": 41,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0087897",
-   "company": "Hitachi",
-   "title": "HSE Specialist",
-   "location": "Istanbul, Marmara, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/HSE-Specialist_R0087897",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0089483",
-   "company": "Hitachi",
-   "title": "ERP SAP Solution Architect - Issue to Resolution",
-   "location": "4 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0147324",
-   "company": "Hitachi",
-   "title": "Final Assembler",
-   "location": "Kocaeli, Kocaeli, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0137173",
-   "company": "Hitachi",
-   "title": "High Voltage Transformer Assembler",
-   "location": "Kocaeli, Kocaeli, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0040833",
-   "company": "Hitachi",
-   "title": "HUB Supply Quality & Development Manager",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Kalite & Regülasyon",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0132977",
-   "company": "Hitachi",
-   "title": "R&D Transformers Domain Expert",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/R-D-Transformers-Domain-Expert_R0132977",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0087804",
-   "company": "Hitachi",
-   "title": "Engineering End to End Process Lead – Transformers (f/m/d)",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Engineering-End-to-End-Process-Lead---Transformers--f-m-d-_R0087804",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 23,
    "eng": false
   },
   {
@@ -8644,6 +8352,245 @@
    "req": [],
    "role": "Diğer",
    "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0127401",
+   "company": "Hitachi",
+   "title": "Order Management Specialist (Disability role)",
+   "location": "Istanbul, Marmara, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Order-Management-Specialist--Disability-role-_R0127401",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "İhale & Teklif",
+   "cv": 41,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0087897",
+   "company": "Hitachi",
+   "title": "HSE Specialist",
+   "location": "Istanbul, Marmara, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/HSE-Specialist_R0087897",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0089483",
+   "company": "Hitachi",
+   "title": "ERP SAP Solution Architect - Issue to Resolution",
+   "location": "4 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0147324",
+   "company": "Hitachi",
+   "title": "Final Assembler",
+   "location": "Kocaeli, Kocaeli, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0137173",
+   "company": "Hitachi",
+   "title": "High Voltage Transformer Assembler",
+   "location": "Kocaeli, Kocaeli, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0040833",
+   "company": "Hitachi",
+   "title": "HUB Supply Quality & Development Manager",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Kalite & Regülasyon",
+   "cv": 36,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0132977",
+   "company": "Hitachi",
+   "title": "R&D Transformers Domain Expert",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/R-D-Transformers-Domain-Expert_R0132977",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0087804",
+   "company": "Hitachi",
+   "title": "Engineering End to End Process Lead – Transformers (f/m/d)",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Engineering-End-to-End-Process-Lead---Transformers--f-m-d-_R0087804",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 23,
    "eng": false
   },
   {
@@ -10687,130 +10634,6 @@
    "eng": true
   },
   {
-   "id": "wd:baxter:JR-214021",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (Diyarbakır or Malatya)",
-   "location": "İstanbul",
-   "posted": "",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Diyarbakr-or-Malatya-_JR-214021-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213740",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (Ankara)",
-   "location": "İstanbul",
-   "posted": "",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213523",
-   "company": "Baxter",
-   "title": "Account Manager - Infusion Therapies (Diyarbakır)",
-   "location": "İstanbul",
-   "posted": "",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---ITP--Diyarbakr-_JR-213523-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213258",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (İzmir)",
-   "location": "İstanbul",
-   "posted": "",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "wd:danaher:R1320869",
    "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "title": "Regulatory Affairs Specialist",
@@ -10939,6 +10762,130 @@
    "req": [],
    "role": "Operasyon & Tedarik",
    "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-214021",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (Diyarbakır or Malatya)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Diyarbakr-or-Malatya-_JR-214021-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213740",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (Ankara)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213523",
+   "company": "Baxter",
+   "title": "Account Manager - Infusion Therapies (Diyarbakır)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---ITP--Diyarbakr-_JR-213523-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213258",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (İzmir)",
+   "location": "İstanbul",
+   "posted": "",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 30,
    "eng": false
   },
   {
