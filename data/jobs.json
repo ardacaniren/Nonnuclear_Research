@@ -1,6 +1,469 @@
 {
- "updated": "2026-12-28T01:10:57+00:00",
+ "updated": "2026-12-28T11:37:38+00:00",
  "jobs": [
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Kitchener-%28ON%29-Senior-LEWMEWM-Consultant-ON/1444078833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior LE/WM/EWM Consultant",
+   "location": "Kitchener (ON), Canada",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-Senior-LEWMEWM-Consultant-ON/1444078833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "8+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 8,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Travelling Requirements:",
+    "University degree in a relevant field or comparable qualification, with 8+ years of SAP Logistics Execution and Warehouse Management experience, including at least 5 years of hands-on SAP EWM experience across multiple i",
+    "Strong SAP EWM configuration and functional implementation experience, with the ability to independently analyze requirements, configure solutions, prepare functional specifications, and support testing and deployment",
+    "decentralized EWM experience is a plus"
+   ],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Nottingham-Marketing-Assistant-Nottingham/1443990433/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Marketing Assistant- Nottingham",
+   "location": "Nottingham, United Kingdom",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Nottingham-Marketing-Assistant-Nottingham/1443990433/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "You’ll have the opportunity to develop your experience across brand campaigns, retail marketing, local activity, product launches, agency management and customer communications",
+    "The opportunity to contribute to wider Marketing projects as your experience develops",
+    "Previous experience working within marketing, ideally in a multi-site retail, consumer healthcare or business-to-consumer environment",
+    "Experience working with agencies to develop printed marketing materials"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Umina-Beach-Client-Care-Representative-Clinical-Administration-PT-Tuggerah/1461581633/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Client Care Representative | Clinical Administration | PT - Tuggerah",
+   "location": "Umina Beach, Australia",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Umina-Beach-Client-Care-Representative-Clinical-Administration-PT-Tuggerah/1461581633/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Welcoming our clients and managing their experience for optimal outcomes",
+    "Prior experience in face to face customer service and/or administration role",
+    "A passion for delivering an amazing client experience",
+    "Availability and willingness to travel between our Nedlands and Como clinic locations as part of a fixed weekly roster"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Kitchener-%28ON%29-Senior-Software-Developer%2C-Manufacturing-Data-Solutions-%28PythonSQL%29-ON/1422812933/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior Software Developer, Manufacturing Data Solutions (Python/SQL)",
+   "location": "Kitchener (ON), Canada",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-Senior-Software-Developer%2C-Manufacturing-Data-Solutions-%28PythonSQL%29-ON/1422812933/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor's or master's degree in Computer Science, Software Engineering, or a related field",
+    "At least five years of professional software development experience",
+    "Strong experience in backend development, including Python, C# and databases",
+    "Strong experience with microservices and event-driven architectures"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Singapore-Supplier-Quality-Engineer-Mechanics/1412052833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Supplier Quality Engineer - Mechanics",
+   "location": "Singapore, Singapore",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Singapore-Supplier-Quality-Engineer-Mechanics/1412052833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "German artı",
+     "k": "warn"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Education: A graduate degree in engineering, science, quality, or another technical field, or 10+ years of work experience in supplier quality management",
+    "Experience: Minimum of 6 years of experience in a medical device manufacturing environment in a quality-related role, with practical experience in supplier quality management and contract manufacturing",
+    "Experience with 8D/SCAR methodologies, quality reports, improvement programs, and supplier audits is essential",
+    "Language & IT: Fluent English skills (written and spoken) are mandatory"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Singapore-Supplier-Quality-Engineer-Electronics/1412054833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Supplier Quality Engineer - Electronics",
+   "location": "Singapore, Singapore",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Singapore-Supplier-Quality-Engineer-Electronics/1412054833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "8+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "German artı",
+     "k": "warn"
+    }
+   ],
+   "years": 8,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Education: A graduate degree in engineering, science, quality, or another technical field, or 8+ years of work experience in supplier quality management",
+    "Experience: Minimum of 6 years of experience in a medical device manufacturing environment in a quality-related role, with practical experience in supplier quality management and contract manufacturing",
+    "Experience with 8D/SCAR methodologies, quality reports, improvement programs, and supplier audits is essential",
+    "Language & IT: Fluent English skills (written and spoken) are mandatory"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Singapore-Senior-Manager-Design-Quality-Assurance/1412051133/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior Manager Design Quality Assurance",
+   "location": "Singapore, Singapore",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Singapore-Senior-Manager-Design-Quality-Assurance/1412051133/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "10+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": 10,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Education: Bachelor's degree in engineering, science, or quality with 10+ years of relevant work experience (or a Master's degree with 8+ years of experience)",
+    "Experience: Over a decade of experience in a regulated environment, preferably within the Medical Devices industry",
+    "Technical Skills: Practical experience with Design Control, Product Risk Management, and Medical Device Development (including software like SaMD)",
+    "Leadership: Experience in leading teams toward challenging but achievable goals and a commitment to developing and motivating people"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Remote-Tirocinante-Saronno/1469414533/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Tirocinante Saronno",
+   "location": "Remote, Italy",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Remote-Tirocinante-Saronno/1469414533/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Remote-Tirocinante-Mestre/1469415533/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Tirocinante Mestre",
+   "location": "Remote, Italy",
+   "posted": "Dec 28, 2026",
+   "url": "https://jobs.sonova.com/job/Remote-Tirocinante-Mestre/1469415533/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Central-SCS-Clinical-Specialist-II-Vicksburg%2C-MS-MS-39200/1431504200/",
+   "company": "Boston Scientific",
+   "title": "SCS Clinical Specialist II - Vicksburg, MS",
+   "location": "Central, MS, US, 39200",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Central-SCS-Clinical-Specialist-II-Vicksburg%2C-MS-MS-39200/1431504200/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "This position requires frequent travel throughout the assigned region, primarily day trips, with some overnight stays depending on business needs",
+    "Bachelor’s degree or an equivalent combination of education and experience",
+    "Minimum of 2 years’ work experience in a sales and/or clinical role",
+    "Medical device sales and/or clinical education experience",
+    "Bachelor’s degree in Nursing, Biology, Kinesiology or other science field"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Monterrey-Technician-Urology-Monterrey-NLE/1416303600/",
+   "company": "Boston Scientific",
+   "title": "Technician Urology | Monterrey",
+   "location": "Monterrey, NLE, MX",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Monterrey-Technician-Urology-Monterrey-NLE/1416303600/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Travel within the assigned territory is required",
+    "Bachelor’s degree in Biomedical Engineering, Nursing, Business Administration, Healthcare Administration, or a related field",
+    "Previous experience in endoscopy, operating room support, medical devices, or healthcare environments preferred",
+    "English proficiency preferred",
+    "Availability to travel locally when required"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "koc:8a9e5db9-7778-4643-8ca2-a42b3efda5f1",
+   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
+   "title": "Otokoç Parça Hadımköy - Depo Ekip Lideri (Otokoç Otomotiv)",
+   "location": "İstanbul, Türkiye",
+   "posted": "",
+   "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-otokoC-parCa-hadimkOy-depo-ekip-lideri/8a9e5db9-7778-4643-8ca2-a42b3efda5f1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Sen de, aday ve çalışan deneyiminde fırsat eşitliğine ve kapsayıcılığa önem veren, organizasyonel olarak çevik çalışma prensiplerini benimsemiş",
+    "Üniversitelerin dört yıllık eğitim veren bölümlerinden mezun",
+    "Yedek parça sektörü hakkında bilgi sahibi, en az 2 yıl deneyimli"
+   ],
+   "role": "Diğer",
+   "cv": 21,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0148920",
+   "company": "Hitachi",
+   "title": "Contract Manager",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Contract-Manager_R0148920",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-28T11:37:38+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
   {
    "id": "wd:solenis:Istanbul, Türkiye",
    "company": "Solenis",
@@ -124,6 +587,51 @@
    "eng": false
   },
   {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Indianapolis-Facilities-Manager-Plainfield%2C-IN-IN-46201/1426011100/",
+   "company": "Boston Scientific",
+   "title": "Facilities Manager - Plainfield, IN",
+   "location": "Indianapolis, IN, US, 46201",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Indianapolis-Facilities-Manager-Plainfield%2C-IN-IN-46201/1426011100/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-27T13:24:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans şartı",
+     "k": "bad"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "15 on the Top 100 list, reflecting the culture our employees experience every day",
+    "Bachelor's degree in engineering, facilities management, construction management, industrial technology or a related technical discipline",
+    "Minimum of 7 years' experience in facilities management, maintenance leadership, engineering, manufacturing support, warehouse operations support or a related technical environment",
+    "Minimum of 3 years' experience leading employees, contractors and external service providers",
+    "Experience managing building infrastructure, including HVAC, electrical systems, fire protection systems and building automation systems"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
+  },
+  {
    "id": "sf:https://jobs.bostonscientific.com:/job/San-Jose-Principal-Software-Engineer-Mobile-Applications-CA-95101/1446439200/",
    "company": "Boston Scientific",
    "title": "Principal Software Engineer - Mobile Applications",
@@ -171,154 +679,6 @@
    "role": "Uygulama & Ürün Uzmanı",
    "cv": 39,
    "eng": true
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Indianapolis-Facilities-Manager-Plainfield%2C-IN-IN-46201/1426011100/",
-   "company": "Boston Scientific",
-   "title": "Facilities Manager - Plainfield, IN",
-   "location": "Indianapolis, IN, US, 46201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Indianapolis-Facilities-Manager-Plainfield%2C-IN-IN-46201/1426011100/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T13:24:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "Bachelor's degree in engineering, facilities management, construction management, industrial technology or a related technical discipline",
-    "Minimum of 7 years' experience in facilities management, maintenance leadership, engineering, manufacturing support, warehouse operations support or a related technical environment",
-    "Minimum of 3 years' experience leading employees, contractors and external service providers",
-    "Experience managing building infrastructure, including HVAC, electrical systems, fire protection systems and building automation systems"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/San-Jose-Clinical-Trainer-I-CA-95101/1446387200/",
-   "company": "Boston Scientific",
-   "title": "Clinical Trainer I",
-   "location": "San Jose, CA, US, 95101",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/San-Jose-Clinical-Trainer-I-CA-95101/1446387200/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T13:24:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Bachelor's degree or equivalent work experience",
-    "Minimum of 2 years of experience building Holter reports",
-    "LearnWorlds experience",
-    "CDx/Preventice experience",
-    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Quality-Technician-II-2nd-shift-MN-55112/1446490400/",
-   "company": "Boston Scientific",
-   "title": "Quality Technician II - 2nd shift",
-   "location": "Arden Hills, MN, US, 55112",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Quality-Technician-II-2nd-shift-MN-55112/1446490400/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T13:24:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "2 years of experience with a high school diploma/degree/equivalent, or an equivalent combination of education/work experience",
-    "Associate’s degree in technical discipline (or equivalent)",
-    "Experience with product/component inspection and testing and Manufacturing Execution System (MES)",
-    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs",
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Quality-Technician-II-1st-shift-MN-55112/1446492900/",
-   "company": "Boston Scientific",
-   "title": "Quality Technician II - 1st shift",
-   "location": "Arden Hills, MN, US, 55112",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Quality-Technician-II-1st-shift-MN-55112/1446492900/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T13:24:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "2 years of experience with a high school diploma/degree/equivalent, or an equivalent combination of education/work experience",
-    "Associate’s degree in technical discipline (or equivalent)",
-    "Experience with product/component inspection and testing and Manufacturing Execution System (MES)",
-    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs",
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": false
   },
   {
    "id": "sf:https://jobs.bostonscientific.com:/job/Maple-Grove-Senior-Supplier-Quality-Engineer-SFMD-MN-55311/1406023900/",
@@ -370,12 +730,12 @@
    "eng": true
   },
   {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Penang-Manufacturing-Engineer-II/1445255900/",
+   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Quality-Technician-II-2nd-shift-MN-55112/1446490400/",
    "company": "Boston Scientific",
-   "title": "Manufacturing Engineer II",
-   "location": "Penang, MY",
+   "title": "Quality Technician II - 2nd shift",
+   "location": "Arden Hills, MN, US, 55112",
    "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Penang-Manufacturing-Engineer-II/1445255900/",
+   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Quality-Technician-II-2nd-shift-MN-55112/1446490400/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-27T13:24:14+00:00",
    "applied": false,
@@ -386,74 +746,31 @@
      "k": "bad"
     },
     {
-     "t": "Mühendislik mezunu kabul",
+     "t": "2 yıl deneyim",
      "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
     }
    ],
-   "years": 5,
+   "years": 2,
    "req": [
-    "Candidate required possess at least Bachelor's Degree in Engineering",
-    "Required at least 3 ~ 5 years of working experience in related field",
-    "As a global medical technology leader for more than 40 years, our mission at Boston Scientific (NYSE: BSX) is to transform lives through innovative medical solutions that improve the health of patients"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Marlborough-Supplier-QA-Engineer-II-External-Operations-ENDO-MA-01752/1446454100/",
-   "company": "Boston Scientific",
-   "title": "Supplier QA Engineer II - External Operations ENDO",
-   "location": "Marlborough, MA, US, 01752",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Marlborough-Supplier-QA-Engineer-II-External-Operations-ENDO-MA-01752/1446454100/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T13:24:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%25 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "BS degree in engineering with minimum of 1+ years of relevant experience in supplier interaction, quality systems, or regulated processes",
-    "Experience in medical device, automotive, aeronautical, semiconductor, or other regulated industry",
-    "Experience in process validation, design controls, risk management, CAPA, SCAR",
-    "Domestic and international travel up to 25%",
-    "MS Degree in engineering"
+    "2 years of experience with a high school diploma/degree/equivalent, or an equivalent combination of education/work experience",
+    "Associate’s degree in technical discipline (or equivalent)",
+    "Experience with product/component inspection and testing and Manufacturing Execution System (MES)",
+    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
    ],
    "role": "Kalite & Regülasyon",
    "cv": 40,
-   "eng": true
+   "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Valencia-%28CA%29-Clerk%2C-Finished-Goods-Shipping/1453073733/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Clerk, Finished Goods/ Shipping",
-   "location": "Valencia (CA), United States",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Valencia-%28CA%29-Clerk%2C-Finished-Goods-Shipping/1453073733/",
+   "id": "sf:https://jobs.bostonscientific.com:/job/San-Jose-Clinical-Trainer-I-CA-95101/1446387200/",
+   "company": "Boston Scientific",
+   "title": "Clinical Trainer I",
+   "location": "San Jose, CA, US, 95101",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/San-Jose-Clinical-Trainer-I-CA-95101/1446387200/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
+   "first_seen": "2026-12-27T13:24:14+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -464,93 +781,33 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Two to three years of experience in distribution, material handling, or inventory control preferred"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Warrington-QARA-Manager-for-UK/1461549533/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "QARA Manager for UK",
-   "location": "Warrington, United Kingdom",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Warrington-QARA-Manager-for-UK/1461549533/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
     },
     {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
+     "t": "2 yıl deneyim",
      "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
     }
    ],
-   "years": 5,
+   "years": 2,
    "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "You are an experienced quality professional who combines strong technical judgement with a practical, business-partner mindset",
-    "You bring regulated medical-device experience and are comfortable balancing strategic QMS ownership with hands-on operational quality activities",
-    "Technical degree in engineering, science, manufacturing, quality management or a comparable discipline",
-    "At least 5 years of relevant quality-management experience in a Class I or Class II medical-device or comparable regulated environment"
+    "Bachelor's degree or equivalent work experience",
+    "Minimum of 2 years of experience building Holter reports",
+    "LearnWorlds experience",
+    "CDx/Preventice experience",
+    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs"
    ],
    "role": "Diğer",
    "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Westfield-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Westfield%2C-NY/1382418133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audiologist / Hearing Instrument Specialist - Westfield, NY",
-   "location": "Westfield (NY), United States",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Westfield-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Westfield%2C-NY/1382418133/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 37,
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Cahors-Assistant-audioproth%C3%A9siste-en-Alternance-Paris-%2875%29-HF/1443166433/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Assistant audioprothésiste en Alternance Paris (75) H/F",
-   "location": "Cahors, France",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Cahors-Assistant-audioproth%C3%A9siste-en-Alternance-Paris-%2875%29-HF/1443166433/",
+   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Quality-Technician-II-1st-shift-MN-55112/1446492900/",
+   "company": "Boston Scientific",
+   "title": "Quality Technician II - 1st shift",
+   "location": "Arden Hills, MN, US, 55112",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Quality-Technician-II-1st-shift-MN-55112/1446492900/",
    "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
+   "first_seen": "2026-12-27T13:24:14+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -559,217 +816,28 @@
      "k": "bad"
     },
     {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Michigan-Audiologist-Hearing-Instrument-Specialist-Chelsea%2C-MI/1411978833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audiologist / Hearing Instrument Specialist - Chelsea, MI",
-   "location": "Michigan, United States",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Michigan-Audiologist-Hearing-Instrument-Specialist-Chelsea%2C-MI/1411978833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
-   ],
-   "role": "Diğer",
-   "cv": 37,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Warszawa-Python-Software-Engineer-Test-Automation-Framework-%28Embedded%29/1443417833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Python Software Engineer - Test Automation Framework (Embedded)",
-   "location": "Warszawa, Poland",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Warszawa-Python-Software-Engineer-Test-Automation-Framework-%28Embedded%29/1443417833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Software",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "We are looking for a professional with several years of experience in Python and in designing and building automation frameworks",
-    "Hands-on experience in designing and building automation frameworks",
-    "5+ years of overall industrial experience, preferably in software verification/quality assurance",
-    "Excellent communication skills in English"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Kingston-QP-Clinical-Audiologist-Audiometrist-Kingston-%28ACT%29/1391753333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "QP Clinical Audiologist | Audiometrist - Kingston (ACT)",
-   "location": "Kingston, Australia",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Kingston-QP-Clinical-Audiologist-Audiometrist-Kingston-%28ACT%29/1391753333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We’re a team on a mission to help people experience the joy of sound",
-    "Excellent levels of customer care and service, and a passion for delivering an amazing client experience"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Warszawa-Product-Cybersecurity-Expert/1443353133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Product Cybersecurity Expert",
-   "location": "Warszawa, Poland",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Warszawa-Product-Cybersecurity-Expert/1443353133/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Cyber",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
+     "t": "2 yıl deneyim",
      "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
     }
    ],
-   "years": 5,
+   "years": 2,
    "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Bachelor's or Master's degree in Computer Science, Software Engineering, Engineering, or a related technical discipline (or equivalent practical experience)",
-    "5+ years of experience in software engineering, software architecture, product development, Secure SDLC, or a comparable software development environment",
-    "At least 3 years of hands-on experience in product cybersecurity or application security",
-    "Experience working closely with software development teams throughout the product lifecycle"
+    "2 years of experience with a high school diploma/degree/equivalent, or an equivalent combination of education/work experience",
+    "Associate’s degree in technical discipline (or equivalent)",
+    "Experience with product/component inspection and testing and Manufacturing Execution System (MES)",
+    "Compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, among other relevant business or organizational needs",
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
    ],
-   "role": "Diğer",
+   "role": "Kalite & Regülasyon",
    "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Florida-Hearing-Instrument-Specialist-OR-Audiologist-Central-Florida/1432674333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Hearing Instrument Specialist OR Audiologist - Central Florida",
-   "location": "Florida, United States",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Florida-Hearing-Instrument-Specialist-OR-Audiologist-Central-Florida/1432674333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 37,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Cicero-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Cicero%2C-NY/1432724033/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audiologist / Hearing Instrument Specialist - Cicero, NY",
-   "location": "Cicero (NY), United States",
-   "posted": "Dec 27, 2026",
-   "url": "https://jobs.sonova.com/job/Cicero-%28NY%29-Audiologist-Hearing-Instrument-Specialist-Cicero%2C-NY/1432724033/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T05:50:27+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Whether you're an experienced audiologist, a licensed hearing instrument specialist, or a 4th-year Extern, AudioNova offers a supportive, dynamic environment where you can thrive and u"
-   ],
-   "role": "Diğer",
-   "cv": 37,
    "eng": false
   },
   {
    "id": "wd:roche:202612-133113",
    "company": "Roche",
    "title": "Trade, Revenue Management & Supply Chain Lead",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-12-22",
+   "location": "Istanbul",
+   "posted": "",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/Trade--Revenue-Management---Supply-Chain-Lead_202612-133113",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-26T21:53:50+00:00",
@@ -785,21 +853,15 @@
      "k": "bad"
     },
     {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
     }
    ],
    "years": null,
-   "req": [
-    "● Bachelor’s degree in Business Administration, Economics, Supply Chain Management, Engineering or a related field",
-    "MBA or relevant post graduate degree is a plus",
-    "● 10+ years progressive experşence in Pharmaceutical / Healthcare industry with substantial exposure to trade and revenue management, commercial operations and/or supply chain management",
-    "● Demonstrated experience in people leadership, proven ability to develop talent, build high performing teams",
-    "● Fluency in Turkish and English, both written and spoken"
-   ],
+   "req": [],
    "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": true
+   "cv": 35,
+   "eng": false
   },
   {
    "id": "wd:astrazeneca:R-267288",
@@ -1076,33 +1138,6 @@
    "eng": false
   },
   {
-   "id": "wd:mastercard:R-295681",
-   "company": "Mastercard",
-   "title": "Director, Marketing & Media, Services Business Development",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Marketing---Media--Services-Business-Development_R-295681-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-25T01:22:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:unilever:R-1193064",
    "company": "Unilever",
    "title": "Production Engineer",
@@ -1292,14 +1327,14 @@
    "eng": false
   },
   {
-   "id": "wd:mdlz:R-183031",
-   "company": "Mondelez",
-   "title": "Commercial Finance Manager",
-   "location": "Istanbul, Turkey",
+   "id": "wd:mastercard:R-295681",
+   "company": "Mastercard",
+   "title": "Director, Marketing & Media, Services Business Development",
+   "location": "Besiktas, Istanbul Turkey",
    "posted": "",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Istanbul-Turkey/Commercial-Finance-Manager_R-183031-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-24T18:47:48+00:00",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Marketing---Media--Services-Business-Development_R-295681-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-25T01:22:14+00:00",
    "applied": false,
    "fit": false,
    "tags": [
@@ -1308,17 +1343,13 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
+     "t": "Başlık: Director",
      "k": "bad"
     }
    ],
    "years": null,
    "req": [],
-   "role": "Bankacılık & Finans",
+   "role": "Teknik Servis & Destek",
    "cv": 13,
    "eng": false
   },
@@ -1374,6 +1405,37 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 31,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-183031",
+   "company": "Mondelez",
+   "title": "Commercial Finance Manager",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Istanbul-Turkey/Commercial-Finance-Manager_R-183031-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-24T18:47:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
    "eng": false
   },
   {
@@ -2151,6 +2213,33 @@
    "eng": true
   },
   {
+   "id": "wd:jj:R-117144",
+   "company": "Johnson & Johnson",
+   "title": "Health Economics & Market Access Senior Specialist, ICE EMEA",
+   "location": "7 Locations",
+   "posted": "",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Health-Economics---Market-Access-Senior-Specialist--ICE-EMEA_R-117144",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
    "id": "wd:mastercard:R-296537",
    "company": "Mastercard",
    "title": "Manager, Regional Commercialization, Digital Assets (EEMEA Region)",
@@ -2179,33 +2268,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:jj:R-117144",
-   "company": "Johnson & Johnson",
-   "title": "Health Economics & Market Access Senior Specialist, ICE EMEA",
-   "location": "7 Locations",
-   "posted": "",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Health-Economics---Market-Access-Senior-Specialist--ICE-EMEA_R-117144",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 37,
    "eng": false
   },
   {
@@ -2272,111 +2334,6 @@
    "eng": false
   },
   {
-   "id": "wd:roche:202612-132675",
-   "company": "Roche",
-   "title": "AI, Content Ecosystem, Insights Partner",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-12-17",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/AI--Content-Ecosystem--Insights-Partner_202612-132675",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Industry & Commercial Background: 3–5 years of experience in fast-paced commercial environments within FMCG and Pharma, with strong exposure to AI & Data Architecture, Business Insights, Commercial Excellence, Digital En",
-    "Data & AI Integration Expertise: Proven hands-on experience integrating data pipelines with AI ecosystems, building custom Agents, and deploying scalable AI solutions across enterprise platforms",
-    "Creative Mastery of LLMs, SEO & GEO: Demonstrated creativity and practical experience using Large Language Models (LLMs), Search Engine Optimization (SEO), and Generative Engine Optimization (GEO) to understand audience ",
-    "Education & Language: Bachelor’s degree in Computer/Industrial Engineering, Data Science, Statistics, Mathematics, Business Administration, Life Sciences, or a related quantitative field",
-    "full professional fluency in English"
-   ],
-   "role": "Diğer",
-   "cv": 45,
-   "eng": true
-  },
-  {
-   "id": "wd:philips:597223",
-   "company": "Philips",
-   "title": "Credit and Collection Specialist",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-12-17",
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Credit-and-Collection-Specialist_597223",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "3 years' experience in Collections",
-    "Fluent in English addition to local language",
-    "If you’re interested in this role and have many, but not all, of the experiences needed, we encourage you to apply"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 52,
-   "eng": false
-  },
-  {
-   "id": "wd:philips:590649",
-   "company": "Philips",
-   "title": "Clinical Application Specialist IGT-S",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-12-16",
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Clinical-Application-Specialist-IGT-S_590649",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%70 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "To succeed in this role, you should have the following skills and experience:",
-    "University degree in radiology technology, Allied Health Sciences, or related clinical discipline",
-    "Minimum of 5 years experience in Interventional Radiology or Interventional Cardiology",
-    "Proven experience in delivering clinical training, ideally in a hospital or medical technology setting",
-    "Willingness to travel within Türkiye or other countries in META as required by the role"
-   ],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:roche:202612-131056",
    "company": "Roche",
    "title": "Communications Partner",
@@ -2401,6 +2358,79 @@
    "req": [],
    "role": "Diğer",
    "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:roche:202612-132675",
+   "company": "Roche",
+   "title": "AI, Content Ecosystem, Insights Partner",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Istanbul/AI--Content-Ecosystem--Insights-Partner_202612-132675",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:philips:590649",
+   "company": "Philips",
+   "title": "Clinical Application Specialist IGT-S",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Clinical-Application-Specialist-IGT-S_590649",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 75,
+   "eng": false
+  },
+  {
+   "id": "wd:philips:597223",
+   "company": "Philips",
+   "title": "Credit and Collection Specialist",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Credit-and-Collection-Specialist_597223",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 37,
    "eng": false
   },
   {
@@ -2805,42 +2835,6 @@
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0152242",
-   "company": "Hitachi",
-   "title": "Senior PMO Specialist",
-   "location": "Bac Ninh, Bắc Ninh, Vietnam, Samut Prakan, Samut Prakan, Thailand, Kocaeli, Kocaeli, Turkey, Seoul, Seoul, South Korea, Petaling Jaya, Selangor,Malaysia, Jakarta, Jakarta Raya, Indonesia, Maneja, Gujarat, India, Istanbul, Marmara, Turkey, Cheonan-si, Chungcheongnam-do, Republic of Korea",
-   "posted": "2026-12-18",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/Senior-PMO-Specialist_R0152242",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "At Hitachi Energy, we are looking for an experienced and proactive Senior PMO Specialist to join our APMEA Hub team",
-    "Bachelor's degree in Business Administration, Project Management, Information Technology, or a related discipline",
-    "Minimum 7 years of experience in project management or PMO functions, including at least 3 years in a senior or leadership capacity",
-    "Possibility to gain experience in international environment and work with an industry leader in green energy solutions"
-   ],
-   "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
    "id": "wd:medtronic:R82954",
    "company": "Medtronic",
    "title": "Sales Lead  – Structural Heart & Aortic and Cardiac Surgery- Central Asia",
@@ -2956,6 +2950,33 @@
    "eng": false
   },
   {
+   "id": "wd:hitachi:R0152242",
+   "company": "Hitachi",
+   "title": "Senior PMO Specialist",
+   "location": "9 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/Senior-PMO-Specialist_R0152242",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-18T14:29:42+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 23,
+   "eng": false
+  },
+  {
    "id": "wd:novartis:REQ-10095281",
    "company": "Novartis",
    "title": "Procurement Specialist",
@@ -3022,29 +3043,6 @@
    "req": [],
    "role": "Teknik Servis & Destek",
    "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0155967",
-   "company": "Hitachi",
-   "title": "Service Engineer",
-   "location": "Istanbul, Marmara, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Service-Engineer_R0155967",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 56,
    "eng": false
   },
   {
@@ -3755,6 +3753,33 @@
    "eng": false
   },
   {
+   "id": "wd:citi:261013924",
+   "company": "Citi",
+   "title": "Payments Product Lead, Vice President",
+   "location": "Istanbul  Turkey",
+   "posted": "",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:mastercard:R-293807",
    "company": "Mastercard",
    "title": "Manager, Fraud Attack Response & Insights - EEMEA",
@@ -3783,65 +3808,6 @@
    "req": [],
    "role": "Bankacılık & Finans",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:citi:261013924",
-   "company": "Citi",
-   "title": "Payments Product Lead, Vice President",
-   "location": "Istanbul  Turkey",
-   "posted": "",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:jci:WD30287856",
-   "company": "Johnson Controls",
-   "title": "İklimlendirme ve Soğutma Sistemleri Üretim Personeli | İzmir (İstanbul'dan Başvurulara Açık)",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-12-23",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "İzmir Gaziemir'de bulunan üretim tesisimizde görevlendirilmek üzere, İstanbul'da yaşayan ve İzmir'e taşınmaya açık, iklimlendirme ve soğutma sistemleri alanında deneyimli veya bu alanda kendini geliştirmek isteyen ekip a",
-    "Tercihen meslek liselerinin veya üniversitelerin ön lisans programlarının İklimlendirme ve Soğutma Teknolojisi, Tesisat Teknolojisi, Metal Teknolojisi, Makine veya ilgili bölümlerinden mezun,",
-    "Klima, chiller, ısı pompası, soğutma sistemleri veya HVAC sektörlerinde üretim, montaj, bakım ya da teknik servis deneyimi bulunan,",
-    "Bakır boru işleme, sert lehimleme veya kaynak işlemlerinde deneyimli ya da bu alanlarda kendini geliştirmeye istekli,"
-   ],
-   "role": "Diğer",
-   "cv": 16,
    "eng": false
   },
   {
@@ -3907,6 +3873,33 @@
    "role": "Satış & Presales",
    "cv": 46,
    "eng": true
+  },
+  {
+   "id": "wd:jci:WD30287856",
+   "company": "Johnson Controls",
+   "title": "İklimlendirme ve Soğutma Sistemleri Üretim Personeli | İzmir (İstanbul'dan Başvurulara Açık)",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
   },
   {
    "id": "wd:novartis:REQ-10095066",
@@ -4394,7 +4387,7 @@
    "company": "Sonova (Phonak, Advanced Bionics)",
    "title": "Regional Sales Executive-Aegean",
    "location": "Istanbul, Turkey",
-   "posted": "Nov 29, 2026",
+   "posted": "Dec 28, 2026",
    "url": "https://jobs.sonova.com/job/Istanbul-Regional-Sales-Executive-Aegean/1444031333/",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-09T11:55:47+00:00",
@@ -6213,36 +6206,6 @@
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0147324",
-   "company": "Hitachi",
-   "title": "Final Assembler",
-   "location": "Kocaeli, Kocaeli, Turkey (Türkiye)",
-   "posted": "2026-11-20",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "·       Meslek Lisesi ve/veya Meslek Yüksekokullarının Elektrik Bölümünden mezun,",
-    "·       Pano ve kablaj konusunda tecrübeli,"
-   ],
-   "role": "Diğer",
-   "cv": 21,
-   "eng": false
-  },
-  {
    "id": "wd:cisco:2030083",
    "company": "Cisco",
    "title": "Solutions Engineer",
@@ -7641,6 +7604,326 @@
    "eng": false
   },
   {
+   "id": "wd:pwc:582682WD",
+   "company": "PwC",
+   "title": "Internal Firm Services/Experienced Positions/General Applications",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:581998WD",
+   "company": "PwC",
+   "title": "PwC Turkey Advisory Services General Application",
+   "location": "3 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0127401",
+   "company": "Hitachi",
+   "title": "Order Management Specialist (Disability role)",
+   "location": "Istanbul, Marmara, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Order-Management-Specialist--Disability-role-_R0127401",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "İhale & Teklif",
+   "cv": 41,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0087897",
+   "company": "Hitachi",
+   "title": "HSE Specialist",
+   "location": "Istanbul, Marmara, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/HSE-Specialist_R0087897",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0089483",
+   "company": "Hitachi",
+   "title": "ERP SAP Solution Architect - Issue to Resolution",
+   "location": "4 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0147324",
+   "company": "Hitachi",
+   "title": "Final Assembler",
+   "location": "Kocaeli, Kocaeli, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0040833",
+   "company": "Hitachi",
+   "title": "HUB Supply Quality & Development Manager",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Kalite & Regülasyon",
+   "cv": 36,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0132977",
+   "company": "Hitachi",
+   "title": "R&D Transformers Domain Expert",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/R-D-Transformers-Domain-Expert_R0132977",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0149453",
+   "company": "Hitachi",
+   "title": "Hub Digital Transformation Lead - Transformers",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0087804",
+   "company": "Hitachi",
+   "title": "Engineering End to End Process Lead – Transformers (f/m/d)",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Engineering-End-to-End-Process-Lead---Transformers--f-m-d-_R0087804",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0101446",
+   "company": "Hitachi",
+   "title": "Sales & Marketing Training Manager",
+   "location": "6 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Sales---Marketing-Training-Manager_R0101446",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 31,
+   "eng": false
+  },
+  {
+   "id": "wd:spgi:331843",
+   "company": "S&P Global",
+   "title": "Principal Analyst - Metals and Mining Research",
+   "location": "Istanbul, TR",
+   "posted": "",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Principal-Analyst---Metals-and-Mining-Research_331843-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Principal",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
    "id": "wd:ing:REQ-10121914",
    "company": "ING",
    "title": "Technical Business Analyst",
@@ -8119,272 +8402,6 @@
    "eng": false
   },
   {
-   "id": "wd:pwc:582682WD",
-   "company": "PwC",
-   "title": "Internal Firm Services/Experienced Positions/General Applications",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:pwc:581998WD",
-   "company": "PwC",
-   "title": "PwC Turkey Advisory Services General Application",
-   "location": "3 Locations",
-   "posted": "",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0127401",
-   "company": "Hitachi",
-   "title": "Order Management Specialist (Disability role)",
-   "location": "Istanbul, Marmara, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/Order-Management-Specialist--Disability-role-_R0127401",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "İhale & Teklif",
-   "cv": 41,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0087897",
-   "company": "Hitachi",
-   "title": "HSE Specialist",
-   "location": "Istanbul, Marmara, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Istanbul-Marmara-Turkey/HSE-Specialist_R0087897",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 23,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0089483",
-   "company": "Hitachi",
-   "title": "ERP SAP Solution Architect - Issue to Resolution",
-   "location": "4 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0040833",
-   "company": "Hitachi",
-   "title": "HUB Supply Quality & Development Manager",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Kalite & Regülasyon",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0132977",
-   "company": "Hitachi",
-   "title": "R&D Transformers Domain Expert",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/R-D-Transformers-Domain-Expert_R0132977",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0149453",
-   "company": "Hitachi",
-   "title": "Hub Digital Transformation Lead - Transformers",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Hub-Digital-Transformation-Lead---Transformers_R0149453",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0087804",
-   "company": "Hitachi",
-   "title": "Engineering End to End Process Lead – Transformers (f/m/d)",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lodz-Lodz-Poland/Engineering-End-to-End-Process-Lead---Transformers--f-m-d-_R0087804",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 23,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0101446",
-   "company": "Hitachi",
-   "title": "Sales & Marketing Training Manager",
-   "location": "6 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Sales---Marketing-Training-Manager_R0101446",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 31,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1260180",
    "company": "IQVIA",
    "title": "Panel Administrator Specialist",
@@ -8583,33 +8600,6 @@
     },
     {
      "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:spgi:331843",
-   "company": "S&P Global",
-   "title": "Principal Analyst - Metals and Mining Research",
-   "location": "Istanbul, TR",
-   "posted": "",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Principal-Analyst---Metals-and-Mining-Research_331843-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Principal",
      "k": "bad"
     }
    ],
@@ -10019,8 +10009,8 @@
    "id": "wd:philips:584098",
    "company": "Philips",
    "title": "Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)",
-   "location": "Istanbul (Türkiye)",
-   "posted": "2026-11-02",
+   "location": "Istanbul",
+   "posted": "",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Istanbul/Service-and-Solution-Delivery-Specialist---Resource-Planning_584098-1",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
@@ -10034,24 +10024,10 @@
     {
      "t": "Başlık: Arabic",
      "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Arabic şartı",
-     "k": "bad"
     }
    ],
-   "years": 2,
-   "req": [
-    "High School Diploma, Vocational Education/ Bachelor's Degree in Business Operations, Supply Chain Management, Operations or equivalent",
-    "Minimum required Experience:",
-    "Minimum 2 years of experience in Operations Coordinator, Supply Chain Management or Customer Services, Resource Planning or equivalent with Vocational Education OR no prior experience with Bachelor's Degree",
-    "Receiving customer requests and ensuring all the capabilities are available to answer on time with the right quality for the right Customer experience",
-    "University Degree,"
-   ],
+   "years": null,
+   "req": [],
    "role": "Teknik Servis & Destek",
    "cv": 40,
    "eng": false
@@ -10435,6 +10411,78 @@
    "eng": false
   },
   {
+   "id": "wd:alcon:R-2026-47238",
+   "company": "Alcon",
+   "title": "Sr.Associate, Surgical Field Sales",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-11-12",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": 3,
+   "req": [
+    "·        Minimum 3 years of experience in Medical Devices Sales",
+    "·        Ophthalmology experience would be an advantage",
+    "·        Fluent English and Turkish (Written and spoken)"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:thermofisher:R-01340398",
+   "company": "Thermo Fisher",
+   "title": "Clinical Research Associate (CRA) - Multiple Levels",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-12",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----All-Levels_R-01340398",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Our Clinical Operations team is searching for an experienced Clinical Research Associate (CRA) - Multiple Levels !",
+    "Education and Experience:",
+    "Bachelor's degree in a life science-related field",
+    "Minimal clinical monitoring experience that provides the knowledge, skills, and abilities to perform the job (comparable to 2+ years independent on-site monitoring experience as clinical research monitor ) in a clinical ",
+    "Fluent in English and Turkish"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "ph:https://careers.siemens-healthineers.com/global/en:SHDSHWUSP100516EXTERNALENGLOBAL",
    "company": "Siemens Healthineers",
    "title": "Product Specialist",
@@ -10507,60 +10555,6 @@
    "role": "Satış & Presales",
    "cv": 40,
    "eng": true
-  },
-  {
-   "id": "wd:alcon:R-2026-47238",
-   "company": "Alcon",
-   "title": "Sr.Associate, Surgical Field Sales",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr.",
-     "k": "bad"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:thermofisher:R-01340398",
-   "company": "Thermo Fisher",
-   "title": "Clinical Research Associate (CRA) - Multiple Levels",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----All-Levels_R-01340398",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
   },
   {
    "id": "wd:citi:26999998",
