@@ -1,6 +1,553 @@
 {
- "updated": "2026-12-28T22:31:43+00:00",
+ "updated": "2026-12-29T07:13:44+00:00",
  "jobs": [
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Rio-Grande-do-Sul-Fonoaudi%C3%B3logo-%28a%29-Santa-Maria/1461904433/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Fonoaudiólogo (a) - Santa Maria",
+   "location": "Rio Grande do Sul, Brazil",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Rio-Grande-do-Sul-Fonoaudi%C3%B3logo-%28a%29-Santa-Maria/1461904433/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Retail-China/1461968433/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "China",
+   "location": "Retail, China",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Retail-China/1461968433/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Norwich-Castle-Mall-%28in-Boot-Cluster-Manager-Norfolk/1461886233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Cluster Manager- Norfolk",
+   "location": "Norwich - Castle Mall (in Boot, United Kingdom",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Norwich-Castle-Mall-%28in-Boot-Cluster-Manager-Norfolk/1461886233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Experience in retail, healthcare, or customer-led environments"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Round-Lake-Beach-%28IL%29-Hearing-Instrument-Specialist-OR-Audiologist-Round-Lake-Beach%2C-IL/1433542133/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Hearing Instrument Specialist OR Audiologist - Round Lake Beach, IL",
+   "location": "Round Lake Beach (IL), United States",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Round-Lake-Beach-%28IL%29-Hearing-Instrument-Specialist-OR-Audiologist-Round-Lake-Beach%2C-IL/1433542133/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
+   ],
+   "role": "Diğer",
+   "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Berlin-Senior-Manager%2C-Digital-Portfolio-&-Prioritization-%28mfd%29/1461769833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Senior Manager, Digital Portfolio & Prioritization (m/f/d)",
+   "location": "Berlin, Germany",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Berlin-Senior-Manager%2C-Digital-Portfolio-&-Prioritization-%28mfd%29/1461769833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "5+ years of experience in strategy consulting, corporate strategy, digital transformation or a comparable environment",
+    "Experience with digital transformation and strategic or technology initiatives",
+    "Excellent communication and presentation skills, with experience preparing materials for senior stakeholders",
+    "Fluent English and a relevant university degree"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Jersey-Hearing-Aid-Audiologist-Jersey/1461745033/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Hearing Aid Audiologist- Jersey",
+   "location": "Jersey, United Kingdom",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Jersey-Hearing-Aid-Audiologist-Jersey/1461745033/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "If you're an experienced Hearing Aid Audiologist looking for greater clinical autonomy, the opportunity to make a real commercial impact, and access to the latest hearing technology, this could be your next career move",
+    "2+ years’ post-qualification experience"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Fellbach-Oeffingen-Technical-Customer-Service-Specialist-Im-Ohr-H%C3%B6rsysteme-%28mwd%29/1461696033/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Technical Customer Service Specialist - Im-Ohr-Hörsysteme (m/w/d)",
+   "location": "Fellbach-Oeffingen, Deutschland",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Fellbach-Oeffingen-Technical-Customer-Service-Specialist-Im-Ohr-H%C3%B6rsysteme-%28mwd%29/1461696033/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Deutsch şartı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Warrington-IT-Service-Manager-End-User-Services-%28mfd%29/1461817633/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "IT Service Manager - End User Services (m/f/d)",
+   "location": "Warrington, United Kingdom",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Warrington-IT-Service-Manager-End-User-Services-%28mfd%29/1461817633/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Take ownership of our Global Help Desk, ensuring reliable, high-quality IT services and a consistent user experience across regions",
+    "Proven experience in IT Service Management and End User Services, ideally within an international or multi-country organisation",
+    "Experience managing external IT service providers, including service performance, SLAs, KPIs and continuous improvement initiatives",
+    "Experience driving IT transformation, service improvement or the consolidation of technologies, tools and suppliers"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Toowoomba-QP-AudiologistAudiometrist-FT-or-PT-Mermaid-Waters/1461590833/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "QP Audiologist/Audiometrist | FT or PT - Mermaid Waters",
+   "location": "Toowoomba, Australia",
+   "posted": "Dec 29, 2026",
+   "url": "https://jobs.sonova.com/job/Toowoomba-QP-AudiologistAudiometrist-FT-or-PT-Mermaid-Waters/1461590833/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We have a fantastic opportunity for an experienced and passionate",
+    "We’re a team on a mission to help people experience the joy of sound",
+    "Excellent levels of customer care and service, and a passion for delivering an amazing client experience"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Nanjing-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E5%8D%97%E4%BA%AC-JS/1461526500/",
+   "company": "Boston Scientific",
+   "title": "神经调控-高级产品专员-南京",
+   "location": "Nanjing, JS, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Nanjing-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E5%8D%97%E4%BA%AC-JS/1461526500/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Ji&apos;nan-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%B5%8E%E5%8D%97-SD/1461526600/",
+   "company": "Boston Scientific",
+   "title": "神经调控-高级产品专员-济南",
+   "location": "Ji'nan, SD, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Ji&apos;nan-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%B5%8E%E5%8D%97-SD/1461526600/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Shenyang-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%B2%88%E9%98%B3-LN/1461526800/",
+   "company": "Boston Scientific",
+   "title": "神经调控-高级产品专员-沈阳",
+   "location": "Shenyang, LN, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Shenyang-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%B2%88%E9%98%B3-LN/1461526800/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Wuhan-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%AD%A6%E6%B1%89-HB/1461526700/",
+   "company": "Boston Scientific",
+   "title": "神经调控-高级产品专员-武汉",
+   "location": "Wuhan, HB, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Wuhan-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%AD%A6%E6%B1%89-HB/1461526700/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Hangzhou-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86-%E6%9D%AD%E5%B7%9E-ZJ/1461526900/",
+   "company": "Boston Scientific",
+   "title": "神经调控-客户经理-杭州",
+   "location": "Hangzhou, ZJ, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Hangzhou-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86-%E6%9D%AD%E5%B7%9E-ZJ/1461526900/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Shanghai-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E4%B8%B4%E5%BA%8A%E5%9F%B9%E8%AE%AD%E5%89%AF%E7%BB%8F%E7%90%86-SH/1461527000/",
+   "company": "Boston Scientific",
+   "title": "神经调控-临床培训副经理",
+   "location": "Shanghai, SH, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Shanghai-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E4%B8%B4%E5%BA%8A%E5%9F%B9%E8%AE%AD%E5%89%AF%E7%BB%8F%E7%90%86-SH/1461527000/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/Chengdu-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%88%90%E9%83%BD-SC/1461526300/",
+   "company": "Boston Scientific",
+   "title": "神经调控-高级产品专员-成都",
+   "location": "Chengdu, SC, CN",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/Chengdu-%E7%A5%9E%E7%BB%8F%E8%B0%83%E6%8E%A7-%E9%AB%98%E7%BA%A7%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98-%E6%88%90%E9%83%BD-SC/1461526300/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.bostonscientific.com:/job/PensacolaPanama-City-Interventional-Oncology-Consultant-MobilePensacola-FL-32501/1461505600/",
+   "company": "Boston Scientific",
+   "title": "Interventional Oncology Consultant - Mobile/Pensacola",
+   "location": "Pensacola/Panama City, FL, US, 32501",
+   "posted": "",
+   "url": "https://jobs.bostonscientific.com/job/PensacolaPanama-City-Interventional-Oncology-Consultant-MobilePensacola-FL-32501/1461505600/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "15 on the Top 100 list, reflecting the culture our employees experience every day",
+    "This is a remote, field-based role that requires regular travel within the assigned territory to support customer engagement and procedural coverage",
+    "Minimum of 5 years' professional experience in sales, business development, health care or a related field",
+    "Minimum of 2 years' experience in medical sales clinical support, health care or a customer-facing business role",
+    "Bachelor's degree"
+   ],
+   "role": "Diğer",
+   "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:sanofi:R2884000",
+   "company": "Sanofi",
+   "title": "Workplace Experience Head, Eurasia MCO",
+   "location": "Istanbul",
+   "posted": "",
+   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Istanbul/Workplace-Experience-Head--Eurasia-MCO_R2884000-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-29T07:13:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Head",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
   {
    "id": "sr:BoschGroup:744000169105419",
    "company": "Bosch",
@@ -80,310 +627,6 @@
    "eng": false
   },
   {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Delaware-Territory-Manager%2C-SCS-Delaware-DE-19901/1461435600/",
-   "company": "Boston Scientific",
-   "title": "Territory Manager, SCS - Delaware",
-   "location": "Delaware, DE, US, 19901",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Delaware-Territory-Manager%2C-SCS-Delaware-DE-19901/1461435600/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Bachelor’s degree",
-    "Minimum of 2 years’ work experience in a sales’ and/or clinical role or an equivalent combination of education and experience",
-    "Medical device sales experience",
-    "Bachelor’s degree in Nursing, Biology, Kinesiology or other science field",
-    "Actual compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, and other relevant business or organizational needs"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Principal-Preclinical-Research-Veterinarian-MN-55112/1461447800/",
-   "company": "Boston Scientific",
-   "title": "Principal Preclinical Research Veterinarian",
-   "location": "Arden Hills, MN, US, 55112",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Principal-Preclinical-Research-Veterinarian-MN-55112/1461447800/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Principal",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "4+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 4,
-   "req": [
-    "We welcome candidates with strong surgical and regulated research experience who are eager to learn new medical device technologies and implantation techniques",
-    "Doctor of Veterinary Medicine (DVM/VMD) or equivalent veterinary degree",
-    "Minimum of 4 years of professional experience following completion of a veterinary degree",
-    "Demonstrated hands-on surgical proficiency and experience with large-animal research models (e",
-    "Experience conducting or supporting GLP nonclinical studies in a highly regulated research environment"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/S%C3%A3o-Paulo%2C-SP-Sales-Performance-Specialist-SP/1461456400/",
-   "company": "Boston Scientific",
-   "title": "Sales Performance Specialist",
-   "location": "São Paulo, SP, SP, BR",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/S%C3%A3o-Paulo%2C-SP-Sales-Performance-Specialist-SP/1461456400/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Boston-Principal-Territory-Manager%2C-Interventional-Solutions-Boston%2C-MA-MA-02101/1461427300/",
-   "company": "Boston Scientific",
-   "title": "Principal Territory Manager, Interventional Solutions - Boston, MA",
-   "location": "Boston, MA, US, 02101",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Boston-Principal-Territory-Manager%2C-Interventional-Solutions-Boston%2C-MA-MA-02101/1461427300/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "A bachelor’s degree or equivalent work experience",
-    "A minimum of 7 years previous experience in sales",
-    "A four year degree with a background in sales and a proven track record of success will help in making this position a successful team approach to selling in the catheterization lab and to our physicians",
-    "Actual compensation will be commensurate with demonstrable level of experience and training, pertinent education including licensure and certifications, and other relevant business or organizational needs",
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/S%C3%A3o-Paulo%2C-SP-Principal-Commercial-Intelligence-SP/1461457800/",
-   "company": "Boston Scientific",
-   "title": "Principal Commercial Intelligence",
-   "location": "São Paulo, SP, SP, BR",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/S%C3%A3o-Paulo%2C-SP-Principal-Commercial-Intelligence-SP/1461457800/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Principal",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Satış & Presales",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/S%C3%A3o-Paulo%2C-SP-Account-Executive-SR_-Neuromodula%C3%A7%C3%A3o-SP/1461454400/",
-   "company": "Boston Scientific",
-   "title": "Account Executive SR. - Neuromodulação",
-   "location": "São Paulo, SP, SP, BR",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/S%C3%A3o-Paulo%2C-SP-Account-Executive-SR_-Neuromodula%C3%A7%C3%A3o-SP/1461454400/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: SR",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare"
-   ],
-   "role": "Satış & Presales",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Arden-Hills-Group-Marketing-Manager%2C-FARAPULSE-MN-55112/1461396900/",
-   "company": "Boston Scientific",
-   "title": "Group Marketing Manager, FARAPULSE",
-   "location": "Arden Hills, MN, US, 55112",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Arden-Hills-Group-Marketing-Manager%2C-FARAPULSE-MN-55112/1461396900/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans şartı",
-     "k": "bad"
-    },
-    {
-     "t": "%30 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "Bachelor’s degree",
-    "Minimum of 7 years' professional experience in the medical device industry",
-    "Experience in commercial launch planning within competitive markets",
-    "Experience managing complex, cross-functional projects"
-   ],
-   "role": "Diğer",
-   "cv": 26,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Nashville-TheraSphere-Associate-Rep-NashvilleBham-TN-37201/1461500600/",
-   "company": "Boston Scientific",
-   "title": "TheraSphere Associate Rep - Nashville/Bham",
-   "location": "Nashville, TN, US, 37201",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Nashville-TheraSphere-Associate-Rep-NashvilleBham-TN-37201/1461500600/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T22:31:43+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "%30 seyahat",
-     "k": "warn"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "15 on the Top 100 list, reflecting the culture our employees experience every day",
-    "Conduct all sales and clinical support activities in accordance with applicable regulatory requirements, company travel and entertainment guidelines, quality policies and integrity standards",
-    "Bachelor's degree in business, life sciences, health care or a related field, or equivalent work experience",
-    "Minimum of 2 years' experience in sales, clinical support, health care or a customer-facing business role",
-    "Valid driver's license and ability to travel 30% to 40%"
-   ],
-   "role": "Diğer",
-   "cv": 36,
-   "eng": false
-  },
-  {
    "id": "wd:maersk:R208246",
    "company": "Maersk",
    "title": "Customer Experience Intern (3 Months)",
@@ -408,337 +651,6 @@
    "req": [],
    "role": "Diğer",
    "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Kitchener-%28ON%29-Senior-LEWMEWM-Consultant-ON/1444078833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Senior LE/WM/EWM Consultant",
-   "location": "Kitchener (ON), Canada",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-Senior-LEWMEWM-Consultant-ON/1444078833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "8+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 8,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Travelling Requirements:",
-    "University degree in a relevant field or comparable qualification, with 8+ years of SAP Logistics Execution and Warehouse Management experience, including at least 5 years of hands-on SAP EWM experience across multiple i",
-    "Strong SAP EWM configuration and functional implementation experience, with the ability to independently analyze requirements, configure solutions, prepare functional specifications, and support testing and deployment",
-    "decentralized EWM experience is a plus"
-   ],
-   "role": "Diğer",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Nottingham-Marketing-Assistant-Nottingham/1443990433/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Marketing Assistant- Nottingham",
-   "location": "Nottingham, United Kingdom",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Nottingham-Marketing-Assistant-Nottingham/1443990433/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "You’ll have the opportunity to develop your experience across brand campaigns, retail marketing, local activity, product launches, agency management and customer communications",
-    "The opportunity to contribute to wider Marketing projects as your experience develops",
-    "Previous experience working within marketing, ideally in a multi-site retail, consumer healthcare or business-to-consumer environment",
-    "Experience working with agencies to develop printed marketing materials"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Umina-Beach-Client-Care-Representative-Clinical-Administration-PT-Tuggerah/1461581633/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Client Care Representative | Clinical Administration | PT - Tuggerah",
-   "location": "Umina Beach, Australia",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Umina-Beach-Client-Care-Representative-Clinical-Administration-PT-Tuggerah/1461581633/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Welcoming our clients and managing their experience for optimal outcomes",
-    "Prior experience in face to face customer service and/or administration role",
-    "A passion for delivering an amazing client experience",
-    "Availability and willingness to travel between our Nedlands and Como clinic locations as part of a fixed weekly roster"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Kitchener-%28ON%29-Senior-Software-Developer%2C-Manufacturing-Data-Solutions-%28PythonSQL%29-ON/1422812933/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Senior Software Developer, Manufacturing Data Solutions (Python/SQL)",
-   "location": "Kitchener (ON), Canada",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Kitchener-%28ON%29-Senior-Software-Developer%2C-Manufacturing-Data-Solutions-%28PythonSQL%29-ON/1422812933/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Bachelor's or master's degree in Computer Science, Software Engineering, or a related field",
-    "At least five years of professional software development experience",
-    "Strong experience in backend development, including Python, C# and databases",
-    "Strong experience with microservices and event-driven architectures"
-   ],
-   "role": "Diğer",
-   "cv": 37,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Singapore-Supplier-Quality-Engineer-Mechanics/1412052833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Supplier Quality Engineer - Mechanics",
-   "location": "Singapore, Singapore",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Singapore-Supplier-Quality-Engineer-Mechanics/1412052833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "German artı",
-     "k": "warn"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Education: A graduate degree in engineering, science, quality, or another technical field, or 10+ years of work experience in supplier quality management",
-    "Experience: Minimum of 6 years of experience in a medical device manufacturing environment in a quality-related role, with practical experience in supplier quality management and contract manufacturing",
-    "Experience with 8D/SCAR methodologies, quality reports, improvement programs, and supplier audits is essential",
-    "Language & IT: Fluent English skills (written and spoken) are mandatory"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Singapore-Supplier-Quality-Engineer-Electronics/1412054833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Supplier Quality Engineer - Electronics",
-   "location": "Singapore, Singapore",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Singapore-Supplier-Quality-Engineer-Electronics/1412054833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "8+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "German artı",
-     "k": "warn"
-    }
-   ],
-   "years": 8,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Education: A graduate degree in engineering, science, quality, or another technical field, or 8+ years of work experience in supplier quality management",
-    "Experience: Minimum of 6 years of experience in a medical device manufacturing environment in a quality-related role, with practical experience in supplier quality management and contract manufacturing",
-    "Experience with 8D/SCAR methodologies, quality reports, improvement programs, and supplier audits is essential",
-    "Language & IT: Fluent English skills (written and spoken) are mandatory"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Singapore-Senior-Manager-Design-Quality-Assurance/1412051133/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Senior Manager Design Quality Assurance",
-   "location": "Singapore, Singapore",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Singapore-Senior-Manager-Design-Quality-Assurance/1412051133/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Education: Bachelor's degree in engineering, science, or quality with 10+ years of relevant work experience (or a Master's degree with 8+ years of experience)",
-    "Experience: Over a decade of experience in a regulated environment, preferably within the Medical Devices industry",
-    "Technical Skills: Practical experience with Design Control, Product Risk Management, and Medical Device Development (including software like SaMD)",
-    "Leadership: Experience in leading teams toward challenging but achievable goals and a commitment to developing and motivating people"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Remote-Tirocinante-Saronno/1469414533/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Tirocinante Saronno",
-   "location": "Remote, Italy",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Remote-Tirocinante-Saronno/1469414533/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Remote-Tirocinante-Mestre/1469415533/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Tirocinante Mestre",
-   "location": "Remote, Italy",
-   "posted": "Dec 28, 2026",
-   "url": "https://jobs.sonova.com/job/Remote-Tirocinante-Mestre/1469415533/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-28T11:37:38+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them"
-   ],
-   "role": "Diğer",
-   "cv": 30,
    "eng": false
   },
   {
@@ -939,38 +851,6 @@
    "req": [],
    "role": "Satış & Presales",
    "cv": 31,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.bostonscientific.com:/job/Penang-Production-Supervisor-I/1415775500/",
-   "company": "Boston Scientific",
-   "title": "Production Supervisor I",
-   "location": "Penang, MY",
-   "posted": "",
-   "url": "https://jobs.bostonscientific.com/job/Penang-Production-Supervisor-I/1415775500/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-27T13:24:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Administration duties which include Time and Attendance system, Holiday planning, Build Plan review Back Order review, Travel planning etc",
-    "Bachelor's Degree in a relevant discipline",
-    "Fresh graduates or candidates with up to 2 years of relevant working experience are encouraged to apply",
-    "As a global medical technology leader for more than 40 years, our mission at Boston Scientific (NYSE: BSX) is to transform lives through innovative medical solutions that improve the health of patients"
-   ],
-   "role": "Diğer",
-   "cv": 40,
    "eng": false
   },
   {
@@ -1293,33 +1173,6 @@
    "eng": false
   },
   {
-   "id": "wd:mastercard:R-295681",
-   "company": "Mastercard",
-   "title": "Director, Marketing & Media, Services Business Development",
-   "location": "Besiktas, Istanbul Turkey",
-   "posted": "",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Marketing---Media--Services-Business-Development_R-295681-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-25T01:22:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:unilever:R-1193064",
    "company": "Unilever",
    "title": "Production Engineer",
@@ -1509,6 +1362,33 @@
    "eng": false
   },
   {
+   "id": "wd:mastercard:R-295681",
+   "company": "Mastercard",
+   "title": "Director, Marketing & Media, Services Business Development",
+   "location": "Besiktas, Istanbul Turkey",
+   "posted": "",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Besiktas-Istanbul-Turkey/Director--Marketing---Media--Services-Business-Development_R-295681-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-25T01:22:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 13,
+   "eng": false
+  },
+  {
    "id": "wd:jci:WD30288411",
    "company": "Johnson Controls",
    "title": "Senior HVAC Sales Engineer- Marmara Region",
@@ -1649,6 +1529,47 @@
    "eng": true
   },
   {
+   "id": "wd:danaher:R1324887",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Sales Specialist - Life Sciences",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-23",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Sales-Specialist---Life-Sciences_R1324887",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-23T19:01:44+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    },
+    {
+     "t": "%70 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Cross-functional Collaboration – Partner with Applications, Marketing, Technical Service, Customer Service and Logistics teams to deliver product demonstrations, scientific workshops and an outstanding customer experienc",
+    "Bachelor’s degree in Molecular Biology and Genetics, Biology, Biotechnology, Biochemistry, Biomedical Engineering or a related scientific discipline",
+    "Demonstrated sales or business development experience within the Life Sciences, scientific instrumentation or laboratory equipment industry",
+    "Experience managing direct customer relationships and indirect sales channels",
+    "Fluency in Turkish and English, both written and spoken"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": true
+  },
+  {
    "id": "wd:icon:JR167102",
    "company": "ICON",
    "title": "Clinical Trial Manager",
@@ -1687,29 +1608,6 @@
    ],
    "role": "Klinik Araştırma",
    "cv": 21,
-   "eng": false
-  },
-  {
-   "id": "wd:danaher:R1324887",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Sales Specialist - Life Sciences",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Sales-Specialist---Life-Sciences_R1324887",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-23T19:01:44+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 45,
    "eng": false
   },
   {
@@ -2419,41 +2317,6 @@
    "eng": false
   },
   {
-   "id": "wd:iqvia:R1587709",
-   "company": "IQVIA",
-   "title": "Site Contracts Manager, RWE",
-   "location": "Sofia, Bulgaria, Belgrade, Serbia, Lisbon, Portugal, Prague, Czech Republic, Istanbul, Turkey",
-   "posted": "2026-12-24",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Sofia-Bulgaria/Site-Contracts-Manager--RWE_R1587709",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T09:02:12+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Qualification, Experience and Skills",
-    "Bachelor's Degree in Life Sciences or related field",
-    "7 years’ relevant sponsor or CRO clinical site contracting experience, including demonstrable experience acting as an international contract expert"
-   ],
-   "role": "Diğer",
-   "cv": 25,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1587878",
    "company": "IQVIA",
    "title": "Site Contracts Analyst, RWE",
@@ -2479,6 +2342,37 @@
    ],
    "role": "Diğer",
    "cv": 37,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1587709",
+   "company": "IQVIA",
+   "title": "Site Contracts Manager, RWE",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Sofia-Bulgaria/Site-Contracts-Manager--RWE_R1587709",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T09:02:12+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
    "eng": false
   },
   {
@@ -2678,9 +2572,9 @@
    "id": "wd:parexel:R0000048605",
    "company": "Parexel",
    "title": "Site Care Partner - FSP",
-   "location": "Turkey-Remote",
-   "posted": "",
-   "url": "https://parexel.wd1.myworkdayjobs.com/Parexel_External_Careers/job/Turkey-Remote/Site-Care-Partner---FSP_R0000048605",
+   "location": "Turkey-Remote (Türkiye)",
+   "posted": "2026-12-14",
+   "url": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/Turkey-Remote/Site-Care-Partner---FSP_R0000048605",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-19T05:16:56+00:00",
    "applied": false,
@@ -2693,12 +2587,22 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
     }
    ],
-   "years": null,
-   "req": [],
+   "years": 7,
+   "req": [
+    "Experience in project management",
+    "Solid audit experience",
+    "Experience working in clinical research site start-up, conduct, and closeout in a regulated environment",
+    "Bachelor's degree or Registered Nurse designation in a related field, or equivalent combination of education, training, and experience (at least 7 years of experience)",
+    "Demonstrated experience in site management with prior experience as a site monitor"
+   ],
    "role": "Diğer",
-   "cv": 16,
+   "cv": 21,
    "eng": false
   },
   {
@@ -3013,12 +2917,12 @@
    "eng": true
   },
   {
-   "id": "wd:iqvia:R1577338",
+   "id": "wd:iqvia:R1577691",
    "company": "IQVIA",
-   "title": "Associate Director Finance BPO Türkiye",
+   "title": "Local Trial Manager - Sponsor Dedicated",
    "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-12-17",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director-Finance-BPO-Trkiye_R1577338",
+   "posted": "2026-12-15",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Local-Trial-Manager---Sponsor-Dedicated_R1577691-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-18T14:29:42+00:00",
    "applied": false,
@@ -3029,23 +2933,27 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Director",
+     "t": "Başlık: Manager",
      "k": "bad"
     },
     {
-     "t": "10+ yıl deneyim",
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "5+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 10,
+   "years": 5,
    "req": [
-    "We are seeking an experienced Associate Director, Finance to serve as the strategic finance leader supporting IQVIA Turkey’s Business Process Outsourcing (BPO)’s unit responsible for Contract Sales Organization (CSO), Pa",
-    "Required Experience",
-    "Bachelor's degree in Finance, Accounting, Economics, Business Administration, or related field",
-    "10+ years of significant finance experience, including leadership responsibilities, within Pharma industry",
-    "Proven experience supporting Contract Sales Organization (CSO), Commercial Outsourcing, Business Process Outsourcing (BPO), or similar service-based pharmaceutical operations under large Pharma companies (international e"
+    "Master’s or higher-level degree in life science is preferred",
+    "Minimum of 5 years of clinical research experience in the pharmaceutical industry or CRO plus greater than 1 year of local clinical trial management experience",
+    "Fluent languages skills in Turkish at least C1 level and good command of English",
+    "Willingness to travel 2 to 3 times per week during audits and inspections",
+    "Please apply with your English CV"
    ],
-   "role": "Bankacılık & Finans",
+   "role": "Diğer",
    "cv": 25,
    "eng": false
   },
@@ -3080,6 +2988,33 @@
    ],
    "role": "Operasyon & Tedarik",
    "cv": 60,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1577338",
+   "company": "IQVIA",
+   "title": "Associate Director Finance BPO Türkiye",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director-Finance-BPO-Trkiye_R1577338",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-18T14:29:42+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 20,
    "eng": false
   },
   {
@@ -3175,37 +3110,6 @@
    "years": null,
    "req": [],
    "role": "Teknik Servis & Destek",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1577691",
-   "company": "IQVIA",
-   "title": "Local Trial Manager - Sponsor Dedicated",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Local-Trial-Manager---Sponsor-Dedicated_R1577691-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
    "cv": 20,
    "eng": false
   },
@@ -3786,75 +3690,6 @@
    "eng": true
   },
   {
-   "id": "wd:ing:REQ-10126160",
-   "company": "ING",
-   "title": "Test Coordinator",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-14",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Coordinator_REQ-10126160",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "We are looking for an experienced Test Coordinator to join our E2E Test Team",
-    "5+ years experiences as Test coordinator/Lead, Technical Product Manager or IT Integrator (and preferably working within Banking & Financial domain)",
-    "Good communication skills in English (C1 level)",
-    "Experienced with financial institutions and/or payment systems, having held roles such as business analyst, project manager, functional analyst, architect, or engineer",
-    "Holder of a bachelor’s or post-graduate degree"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 28,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1533906",
-   "company": "IQVIA",
-   "title": "Associate Medical Safety Director- Sponsor Dedicated",
-   "location": "Belgrade, Serbia, Lisbon, Portugal, Budapest, Hungary, Bloemfontein, South Africa, Zagreb, Croatia, Centurion, South Africa, Prague, Czech Republic, Sofia, Bulgaria, New Cairo, Egypt, Bellville, South Africa, Istanbul, Turkey",
-   "posted": "2026-12-14",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Belgrade-Serbia/Associate-Medical-Safety-Director--Sponsor-Dedicated_R1533906",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Do you have the skills, experience and qualification required for the role:",
-    "A medical degree from an accredited and internationally recognized medical school",
-    "Around three years of clinical practice experience with two additional years in the pharmaceutical or associated industry, or equivalent combination of education, training and required experience",
-    "Experience in Signal detection, Aggregate reports and Risk management"
-   ],
-   "role": "Diğer",
-   "cv": 21,
-   "eng": false
-  },
-  {
    "id": "koc:c9a48b6c-e957-4d60-8103-c76c3cc5a7ad",
    "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
    "title": "Warehouse Specialist (KoçZer)",
@@ -3886,30 +3721,53 @@
    "eng": false
   },
   {
-   "id": "wd:citi:261013924",
-   "company": "Citi",
-   "title": "Payments Product Lead, Vice President",
-   "location": "Istanbul  Turkey",
+   "id": "wd:ing:REQ-10126160",
+   "company": "ING",
+   "title": "Test Coordinator",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
    "posted": "",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Coordinator_REQ-10126160",
    "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Operasyon & Tedarik",
+   "cv": 28,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1533906",
+   "company": "IQVIA",
+   "title": "Associate Medical Safety Director- Sponsor Dedicated",
+   "location": "11 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Belgrade-Serbia/Associate-Medical-Safety-Director--Sponsor-Dedicated_R1533906",
+   "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "İstanbul",
-     "k": "ok"
+     "t": "İstanbul dışı",
+     "k": "bad"
     },
     {
-     "t": "Başlık: Lead",
+     "t": "Başlık: Director",
      "k": "bad"
     }
    ],
    "years": null,
    "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
+   "role": "Diğer",
+   "cv": 20,
    "eng": false
   },
   {
@@ -3934,6 +3792,33 @@
     },
     {
      "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:citi:261013924",
+   "company": "Citi",
+   "title": "Payments Product Lead, Vice President",
+   "location": "Istanbul  Turkey",
+   "posted": "",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Istanbul--Turkey/Payments-Product-Lead--Vice-President_261013924",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
      "k": "bad"
     }
    ],
@@ -4216,6 +4101,39 @@
    "eng": false
   },
   {
+   "id": "wd:stryker:R579117",
+   "company": "Stryker",
+   "title": "Kitroom Specialist",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-12-10",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Kitroom-Specialist_R579117",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-11T06:11:45+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "%10 seyahat",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Bachelor's degree in Logistics, Supply Chain, Business, Healthcare, or a related field",
+    "Minimum 1 year of relevant experience in logistics, inventory management, warehousing, kitroom operations, or a similar environment",
+    "Experience handling inventory, equipment, or materials in accordance with established procedures",
+    "Good command of English",
+    "Experience working with ERP or inventory management systems"
+   ],
+   "role": "Diğer",
+   "cv": 53,
+   "eng": false
+  },
+  {
    "id": "sf:https://jobs.bostonscientific.com:/job/Istanbul-Business-Support-Specialist-GEM/1457506400/",
    "company": "Boston Scientific",
    "title": "Business Support Specialist - GEM",
@@ -4246,29 +4164,6 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 43,
-   "eng": false
-  },
-  {
-   "id": "wd:stryker:R579117",
-   "company": "Stryker",
-   "title": "Kitroom Specialist",
-   "location": "Istanbul, Türkiye",
-   "posted": "",
-   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Kitroom-Specialist_R579117",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-11T06:11:45+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 37,
    "eng": false
   },
   {
@@ -4426,39 +4321,6 @@
    "eng": false
   },
   {
-   "id": "wd:iqvia:R1585140",
-   "company": "IQVIA",
-   "title": "Global Site Feasibility Specialist",
-   "location": "Madrid, Spain, Belgrade, Serbia, Lisbon, Portugal, Vienna, Austria, Budapest, Hungary, Prague, Czech Republic, Sofia, Bulgaria, Istanbul, Turkey",
-   "posted": "2026-12-20",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Madrid-Spain/Global-Site-Feasibility-Specialist_R1585140",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-10T06:24:26+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Our professionals support studies across all phases of development and a broad range of therapeutic areas, gaining valuable experience in diverse and dynamic research environments",
-    "Backed by IQVIA's global infrastructure, you will gain valuable sponsor-facing exposure, cross-functional collaboration experience, and opportunities for long-term career growth within clinical research",
-    "Experience with platforms like goBalto, or Veeva Feasibility",
-    "Experience improving feasibility processes",
-    "2 years or more of experience collected on Feasibility/Recruitment"
-   ],
-   "role": "Diğer",
-   "cv": 37,
-   "eng": false
-  },
-  {
    "id": "wd:icon:JR166049",
    "company": "ICON",
    "title": "Contract Analyst 1",
@@ -4518,6 +4380,29 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 45,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1585140",
+   "company": "IQVIA",
+   "title": "Global Site Feasibility Specialist",
+   "location": "8 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Madrid-Spain/Global-Site-Feasibility-Specialist_R1585140",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-10T06:24:26+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 27,
    "eng": false
   },
   {
@@ -5145,8 +5030,8 @@
    "id": "wd:ing:REQ-10125793",
    "company": "ING",
    "title": "Expert Lead Transformation",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-07",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
    "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Expert-Lead-Transformation-III_REQ-10125793",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-07T13:34:37+00:00",
@@ -5164,20 +5049,10 @@
     {
      "t": "Rol alanı uymuyor",
      "k": "bad"
-    },
-    {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
     }
    ],
-   "years": 6,
-   "req": [
-    "We are looking for an experienced transformation leader who combines strategic thinking with strong execution and people's leadership",
-    "A bachelor's degree or equivalent and 6-10 years of relevant professional and managerial experience",
-    "Proven experience in leading complex transformation programs, cross-functional initiatives, and expert teams",
-    "Experience or understanding of Technopark system, Facilities Management, Health & Safety and external stakeholder management is an advantage",
-    "Manage Technopark relations, Facilities Management and Health & Safety to support an effective workplace and positive employee experience"
-   ],
+   "years": null,
+   "req": [],
    "role": "Diğer",
    "cv": 13,
    "eng": false
@@ -5206,13 +5081,13 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10125306",
-   "company": "ING",
-   "title": "Test Automation Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-07",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
-   "sector": "Bankacılık & Finans",
+   "id": "wd:iqvia:R1583957",
+   "company": "IQVIA",
+   "title": "Contract Negotiator - FSP - Turkey",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-04",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Contract-Negotiator---FSP---Turkey_R1583957",
+   "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-07T06:09:55+00:00",
    "applied": false,
    "fit": false,
@@ -5222,7 +5097,7 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Automation Engineer",
+     "t": "Rol alanı uymuyor",
      "k": "bad"
     },
     {
@@ -5232,13 +5107,12 @@
    ],
    "years": 3,
    "req": [
-    "Minimum 3 years of experience in software testing",
-    "Experience in Python and Robot Framework",
-    "Experience in test automation field",
-    "We pay attention to even the smallest details to ensure that your experience is rewarding",
-    "English Language Development Support"
+    "Our professionals support studies across all phases of development and a broad range of therapeutic areas, gaining valuable experience in diverse and dynamic research environments",
+    "Bachelor’s degree or equivalent",
+    "3-5 years of experience in clinical research contract management or a similar role",
+    "The actual base pay offered may vary based on a number of factors including job-related qualifications such as knowledge, skills, education, and experience"
    ],
-   "role": "Mühendislik & Proje",
+   "role": "Diğer",
    "cv": 30,
    "eng": false
   },
@@ -5349,6 +5223,60 @@
    "eng": true
   },
   {
+   "id": "wd:ing:REQ-10125306",
+   "company": "ING",
+   "title": "Test Automation Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-183774",
+   "company": "Mondelez",
+   "title": "Senior Analyst Internal Controls (F/M/X)",
+   "location": "8 Locations",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
    "id": "wd:novartis:REQ-10094517",
    "company": "Novartis",
    "title": "Elektrik-Elektronik Bakım Teknisyeni",
@@ -5399,60 +5327,6 @@
    "years": null,
    "req": [],
    "role": "Teknik Servis & Destek",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:mdlz:R-183774",
-   "company": "Mondelez",
-   "title": "Senior Analyst Internal Controls (F/M/X)",
-   "location": "8 Locations",
-   "posted": "",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1583957",
-   "company": "IQVIA",
-   "title": "Contract Negotiator - FSP - Turkey",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Contract-Negotiator---FSP---Turkey_R1583957",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
    "cv": 20,
    "eng": false
   },
@@ -6117,13 +5991,13 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10125357",
-   "company": "ING",
-   "title": "Executive Assistant",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-12-02",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
-   "sector": "Bankacılık & Finans",
+   "id": "wd:bristolmyerssquibb:R1608893",
+   "company": "Bristol Myers Squibb",
+   "title": "Medical Science Liaison",
+   "location": "Istanbul - TR (Türkiye)",
+   "posted": "2026-11-25",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Istanbul---TR/Medical-Science-Liaison_R1608893",
+   "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
    "fit": false,
@@ -6131,6 +6005,10 @@
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Başlık: Medical Science Liaison",
+     "k": "bad"
     },
     {
      "t": "Rol alanı uymuyor",
@@ -6139,146 +6017,15 @@
    ],
    "years": null,
    "req": [
-    "Are you an experienced Executive Assistant who thrives in a dynamic, international environment and enjoys working closely with senior leadership?",
-    "Coordinate domestic and international travel, accommodation, transfers and related executive logistics",
-    "Significant experience supporting a C-level executive, Managing Director or equivalent senior leader",
-    "Proven experience supporting multiple senior leaders within a complex, international organization",
-    "Excellent written and verbal communication skills in English"
+    "Degree Requirements",
+    "Medical Degree, Physician, Pharmacist",
+    "Experience Requirements",
+    "Experience in oncology and/or hematology disease area is a plus",
+    "Excellent English language skills, spoken and written"
    ],
    "role": "Diğer",
-   "cv": 18,
+   "cv": 30,
    "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10124196",
-   "company": "ING",
-   "title": "Functional App Manager",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-11-27",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Functional-App-Manager_REQ-10124196",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "Dutch şartı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Strong hands-on experience with SQL and Linux",
-    "Experience analyzing incidents and resolving complex application issues",
-    "Fluent English, both written and spoken",
-    "Experience with commercial off-the-shelf (COTS) applications",
-    "Experience working with vendors and cross-functional teams"
-   ],
-   "role": "Diğer",
-   "cv": 18,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10117420",
-   "company": "ING",
-   "title": "Dev Chapter Lead",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Chapter-Lead-Solution-Architect_REQ-10117420",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "8+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 8,
-   "req": [
-    "8+ years of experience in software engineering, solution design, or architecture roles",
-    "Proven experience leading technical teams in complex environments",
-    "Experience working as a Solution Architect, Lead Engineer, Technical Lead, or similar role",
-    "Strong stakeholder management experience across business and technology domains",
-    "Experience working in Agile organizations"
-   ],
-   "role": "Diğer",
-   "cv": 19,
-   "eng": true
-  },
-  {
-   "id": "wd:ing:REQ-10124461",
-   "company": "ING",
-   "title": "Backend Chapter Lead (Collection)",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-11-25",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Chapter-Lead--Collection-_REQ-10124461",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "8+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 8,
-   "req": [
-    "8+ years of experience in software engineering or backend development",
-    "Strong experience with  Java and Spring Boot",
-    "Experience as a Senior Java Engineer, Lead Engineer, Technical Lead, Engineering Lead, or similar role",
-    "Proven experience leading, coaching, or mentoring engineers",
-    "Experience with scalable distributed systems and microservices"
-   ],
-   "role": "Diğer",
-   "cv": 19,
-   "eng": true
   },
   {
    "id": "wd:hitachi:R0147324",
@@ -6342,86 +6089,12 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10123616",
+   "id": "wd:ing:REQ-10122952",
    "company": "ING",
-   "title": "Senior E2E Test Engineer",
+   "title": "Senior Data Analyst (GenAI)",
    "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-10-22",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-E2E-Test-Engineer_REQ-10123616-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "A Bachelor's or Master's degree in Computer Science or a related field, or equivalent practical experience",
-    "Around 3–6 years of experience in software testing or quality engineering",
-    "Strong hands-on experience with end-to-end, system integration, API, functional, and regression testing",
-    "Experience designing test cases based on business requirements, functional specifications, user journeys, and technical designs",
-    "Experience building and maintaining automated test suites"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10122776",
-   "company": "ING",
-   "title": "Customer Journey Expert - Channels",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-10-08",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Customer-Journey-Expert---Channels_REQ-10122776",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "You provide expert guidance to colleagues and stakeholders while safeguarding reliable operations, regulatory compliance and a consistent global client experience",
-    "Master’s degree or equivalent level of thinking and working, supported by relevant professional experience",
-    "At least 5 years of relevant experience in product delivery, business analysis, customer journey management, digital banking, payments or financial services",
-    "Demonstrable experience owning multi-stream or cross-team delivery from discovery and roadmap shaping through build, testing, rollout, adoption and performance improvement",
-    "Strong experience in functional and user acceptance testing, issue and root-cause analysis, operational readiness, control evidence and delivery documentation"
-   ],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10122273",
-   "company": "ING",
-   "title": "Senior AI/LLM Data Scientist in Agentic AI",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-09-27",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Job-Posting-Title-Senior-AI-LLM-Data-Scientist-in-Agentic-AI_REQ-10122273",
+   "posted": "2026-10-21",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Data-Analyst--GenAI-_REQ-10122952",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
@@ -6440,29 +6113,29 @@
      "k": "ok"
     },
     {
-     "t": "5+ yıl deneyim",
+     "t": "4+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 5,
+   "years": 4,
    "req": [
-    "This role is designed for experienced individual contributors who want to expand their technical influence without moving into people management",
-    "5+ years of experience in Data Science, Machine Learning, NLP, Generative AI, or related disciplines",
-    "A degree in Computer Science, Artificial Intelligence, Machine Learning, Engineering, Mathematics, or a related field",
-    "Experience building and deploying production-grade AI applications",
-    "Strong Python skills and experience delivering production-ready code"
+    "Turn Conversations into Better Customer Experiences",
+    "Your recommendations may directly influence intent recognition quality, successful self-service rates, conversation effectiveness, and customer experience outcomes",
+    "We're looking for someone who combines strong analytical capabilities with an interest in Conversational AI and GenAI-powered customer experiences",
+    "4-6 years of experience in analytics, reporting, statistics, or data analysis",
+    "A degree in Mathematics, Engineering, Economics, MIS, Statistics, or a related quantitative field"
    ],
    "role": "Diğer",
-   "cv": 23,
+   "cv": 30,
    "eng": true
   },
   {
-   "id": "wd:ing:REQ-10119910",
+   "id": "wd:ing:REQ-10122783",
    "company": "ING",
-   "title": "Engel Tanımayan Kariyer - İşe Alım Operasyonları Uzmanı",
+   "title": "Customer Journey Expert - Payments",
    "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-08-14",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Engel-Tanmayan-Kariyer---e-Alm-Operasyonlar-Uzman_REQ-10119910",
+   "posted": "2026-10-08",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Customer-Journey-Expert---Payments_REQ-10122783",
    "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
@@ -6471,120 +6144,55 @@
     {
      "t": "İstanbul",
      "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Aday deneyimini iyileştirmeye yönelik süreçlerde aktif rol almak",
-    "Üniversite mezunu olmak",
-    "İngilizce dilinde iletişim kurabilmek",
-    "İnsan Kaynakları, işe alım veya operasyon süreçlerinde deneyim sahibi olmak tercih sebebidir"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 28,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1537437",
-   "company": "IQVIA",
-   "title": "Experienced Clinical Research Associate - Sponsor dedicated - Türkiye",
-   "location": "Istanbul, Turkey, Istanbul, Turkey (Türkiye)",
-   "posted": "2026-07-29",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1537437",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
+    },
     {
-     "t": "İstanbul",
+     "t": "3 yıl deneyim",
      "k": "ok"
     }
    ],
-   "years": null,
+   "years": 3,
    "req": [
-    "IQVIA Turkey is looking for talented and motivated team member to join our Sponsor dedicated team as experienced CRA's",
-    "At this position you will have the opportunity to put your passions to work in an environment designed to help you gain experience in a wide variety of therapeutic areas, and build a meaningful, strong career within our ",
-    "University degree in scientific discipline or health care",
-    "Requires at least 6 months of on-site monitoring experience",
-    "Experience in Pharma Industry, and/or Clinical Trials environment"
+    "As part of ING Wholesale Banking's Transaction Services organization, you will be responsible for the end-to-end customer journey, ensuring seamless payment experiences while balancing client needs, operational excellenc",
+    "The ideal candidate combines strong product, business analysis and delivery management experience with a solid understanding of payment ecosystems, transaction banking products and financial market infrastructures",
+    "Bachelor’s or master’s degree, or an equivalent combination of education and relevant professional experience",
+    "At least 3 years of relevant experience in product delivery, business analysis, customer journey management, digital banking, payments or financial services",
+    "Demonstrable experience translating business needs into requirements and working with technology teams through design, build, test and implementation"
    ],
-   "role": "Klinik Araştırma",
-   "cv": 30,
+   "role": "Bankacılık & Finans",
+   "cv": 33,
    "eng": false
   },
   {
-   "id": "wd:hitachi:R0137173",
-   "company": "Hitachi",
-   "title": "High Voltage Transformer Assembler",
-   "location": "Kocaeli, Kocaeli, Turkey (Türkiye)",
-   "posted": "2026-07-16",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
-   "sector": "Teknoloji & IT",
+   "id": "wd:spgi:331843",
+   "company": "S&P Global",
+   "title": "Principal Analyst - Metals and Mining Research",
+   "location": "Istanbul, TR (Türkiye)",
+   "posted": "2026-10-07",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Principal-Analyst---Metals-and-Mining-Research_331843-1",
+   "sector": "Bankacılık & Finans",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
    "fit": false,
    "tags": [
     {
-     "t": "Anadolu yakası",
-     "k": "bad"
+     "t": "İstanbul",
+     "k": "ok"
     },
     {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "5+ yıl deneyim",
+     "t": "Başlık: Principal",
      "k": "bad"
     }
    ],
-   "years": 5,
+   "years": null,
    "req": [
-    "·       Meslek Liselerinin veya Meslek Yüksek Okullarının Elektrik, Elektrik/Elektronik, Mekanik bölümlerinden mezun,",
-    "·       Trafo tamir-onarım, kablaj, pano montaj ve özellikle Trafo sargı operatörlüğü tecrübesi olan",
-    "·       Trafo yalıtım malzemelerinin hazırlanması konusunda tecrübesi olan",
-    "·       Minimum 5 yıl tecrübeli,",
-    "·       Mekanik ve kaynak işlemlerinde tecrübesi olan"
+    "Experience in commodity markets, market research, consulting, industry analysis or related fields",
+    "Fluency in Turkish & English",
+    "Strong quantitative and analytical skills, including experience working with large datasets and forecasting models",
+    "Experience with supply-demand modelling and commodity forecasting",
+    "Experience with Power BI, Tableau, SQL or Python"
    ],
    "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1538810",
-   "company": "IQVIA",
-   "title": "(Senior) Clinical Research Associate - Sponsor dedicated - Türkiye",
-   "location": "Istanbul, Turkey, Istanbul, Turkey (Türkiye)",
-   "posted": "2026-07-01",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/XMLNAME--Senior--Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1538810",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "When you join IQVIA Turkey as a sponsor-dedicated CRA, you’ll enjoy the stability and resources of a leading, global contract research organization while gaining direct experience with one of our customers",
-    "With access to world-class training and mentoring, you’ll have the opportunity to put your passions to work in an environment designed to help you gain experience in a wide variety of therapeutic areas",
-    "University degree in scientific discipline or health care",
-    "At least 2 years of on-site monitoring experience",
-    "Excellent command of Turkish and English language"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 35,
+   "cv": 30,
    "eng": false
   },
   {
@@ -6692,68 +6300,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10115980",
-   "company": "ING",
-   "title": "Data & AI Chapter Lead Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-06-08",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Data---AI-Chapter-Lead-Engineer_REQ-10115980-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Do you want to shape how data and AI drive real business impact at scale? At ING Hubs Türkiye, we’re building world-class Data & AI capabilities that power smarter decisions, better customer experiences, and continuous i",
-    "Proven experience leading engineering teams in Data, Machine Learning, or AI domains",
-    "Hands-on experience with data pipelines, cloud environments, and scalable architectures",
-    "We pay attention to even the smallest details to ensure that your experience is rewarding",
-    "English Language Development Support: Improve your language skills through courses, coaching, or certification support"
-   ],
-   "role": "Mühendislik & Proje",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1538814",
-   "company": "IQVIA",
-   "title": "Clinical Research Associate (CRA) – Oncology Studies (6+ Months) - Sponsor dedicated - Türkiye",
-   "location": "Istanbul, Turkey, Istanbul, Turkey (Türkiye)",
-   "posted": "2026-04-13",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----Oncology-Studies--6--Months----Sponsor-dedicated---Trkiye_R1538814",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "IQVIA Türkiye is looking for an Experienced Clinical Research Associate (CRA) to join our growing clinical operations teams",
-    "The ideal candidate will have a minimum of 6 months of hands-on experience in oncology studies and will play a key role in ensuring the successful execution of clinical trials in compliance with applicable regulations an",
-    "Bachelor’s degree in a scientific discipline or healthcare field preferred",
-    "an equivalent combination of education, training, and experience may be considered",
-    "Minimum 6 months of on-site monitoring experience in oncology clinical studies is required"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "wd:syneoshealth:25107015",
    "company": "Syneos Health",
    "title": "CTM - Future Roles (Turkey)",
@@ -6851,98 +6397,6 @@
    ],
    "role": "Klinik Araştırma",
    "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10109596",
-   "company": "ING",
-   "title": "Business Analyst",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-03-13",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Business-Analyst_REQ-10109596",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "5+ years experiences",
-    "Good communication skills in English (C1 level)",
-    "Experienced with financial institutions and/or   investment   domain, having held roles such as business analyst, project manager, functional analyst, architect, or engineer",
-    "Holder of a bachelor’s or post-graduate degree, with experience in agile methodologies"
-   ],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10107375",
-   "company": "ING",
-   "title": "IT Business Analyst with Payment System Experience",
-   "location": "Istanbul (VADI ISTANBUL PARK) (Türkiye)",
-   "posted": "2026-02-17",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/IT-Business-Analyst-with-Payment-System-Experience_REQ-10107375",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "5+ years experiences",
-    "Good communication skills in English (C1 level)",
-    "Experienced with financial institutions and/or payment systems, having held roles such as business analyst, project manager, functional analyst, architect, or engineer",
-    "Holder of a bachelor’s or post-graduate degree, with experience in agile methodologies"
-   ],
-   "role": "Bankacılık & Finans",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1528236",
-   "company": "IQVIA",
-   "title": "Clinical Research Associate",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-02-10",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate_R1528236",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We are looking for Experienced Clinical Research Associates to join our team and support the successful execution of clinical trials by performing high‑quality monitoring and site management activities",
-    "Bachelor’s degree in a scientific or healthcare discipline, or equivalent experience",
-    "Minimum of 1 year of on-site monitoring experience",
-    "Strong written and verbal communication skills in English"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 30,
    "eng": false
   },
   {
@@ -7052,53 +6506,12 @@
    "eng": true
   },
   {
-   "id": "wd:hitachi:R0040833",
-   "company": "Hitachi",
-   "title": "HUB Supply Quality & Development Manager",
-   "location": "Bac Ninh, Bắc Ninh, Vietnam, Istanbul, Marmara, Turkey",
-   "posted": "2024-02-23",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Bachelor’s degree in mechanical- or electrical engineering, finance, business administration or similar",
-    "Minimum 10 years’ experience in quality, operation or supply chain management from manufacturing industry",
-    "Experience of working with ISO standards, UN 17 goals for sustainable development, Eco Vadis and Conflict Minerals",
-    "Well-developed auditing skills and experience",
-    "Good to have Experience from transformer or automotive industry"
-   ],
-   "role": "Kalite & Regülasyon",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "wd:iqvia:R1389998",
+   "id": "wd:iqvia:R1299420",
    "company": "IQVIA",
-   "title": "Client Services Representative",
+   "title": "Business Analyst",
    "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2023-11-15",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Client-Services-Representative_R1389998-1",
+   "posted": "2022-05-26",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Business-Analyst_R1299420-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
@@ -7115,21 +6528,22 @@
    ],
    "years": null,
    "req": [
-    "Bachelor's Degree for the relevant sciences (Math, Pharmacy, Statistic, Engineer,BA)",
-    "Meeting facilitation, presentation and training experience as prefered",
-    "Ability to travel to clients and IQVIA offices as appropriate"
+    "A minimum of an undergraduate degree in engineering, economics or business,",
+    "Fresh graduate or maximum 1 year experience,",
+    "A willingness and ability to travel,",
+    "Excellent conversational and business English (written and oral),"
    ],
-   "role": "Teknik Servis & Destek",
-   "cv": 35,
+   "role": "Diğer",
+   "cv": 47,
    "eng": true
   },
   {
-   "id": "wd:iqvia:R1260947",
+   "id": "wd:iqvia:R1276982",
    "company": "IQVIA",
-   "title": "Senior Consultant - Strategy",
+   "title": "Veri Giriş Elemanı",
    "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2022-04-28",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Senior-Consultant---Strategy_R1260947-1",
+   "posted": "2022-02-16",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Eleman_R1276982",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
@@ -7140,28 +6554,80 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Senior",
+     "t": "Rol alanı uymuyor",
      "k": "bad"
     },
     {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
+     "t": "1 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 1,
+   "req": [
+    "Ön lisans / lisans mezunu olmak,",
+    "En az 1 yıl Çağrı Merkezi deneyimi sahibi olmak,"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1260180",
+   "company": "IQVIA",
+   "title": "Panel Administrator Specialist",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2022-01-05",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Panel-Administrator-Specialist_R1260180",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
     },
     {
-     "t": "Yüksek lisans şartı",
+     "t": "5+ yıl deneyim",
      "k": "bad"
     }
    ],
-   "years": 6,
+   "years": 5,
    "req": [
-    "·         Experience of working in sizable/multi-disciplined teams and supervising staff",
-    "·         Experience of developing credible relationships with senior level managers and executives in the pharmaceutical/healthcare industry",
-    "·         Strong academic track record including minimum Bachelor’s degree or equivalent (further personal/industry qualifications e",
-    "·         6-8 years professional experience in consulting, pharmaceutical and/or healthcare industry with evidence of career progression",
-    "·           Project management experience desired"
+    "Üniversitelerin 4 yıllık fakültelerinden mezun,",
+    "İlaç/sağlık sektöründe en az 5 yıl deneyimi olan,",
+    "Pazar Araştırma alanında deneyime sahip olan",
+    "Seyahat engeli bulunmayan,",
+    "Sürücü belgesi olan ve araç kullanım deneyimine sahip,"
    ],
    "role": "Diğer",
-   "cv": 25,
+   "cv": 27,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1265875",
+   "company": "IQVIA",
+   "title": "Veri Giriş Uzmanı",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2022-01-05",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Uzman_R1265875",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Üniversite mezunu olan, (Üniversitelerin Biyoloji, Kimya, Hemşirelik, Eczacılık bölümlerini bitirmiş olmak veya daha önce eczanede çalışmış olmak tercih sebebidir",
+    "İyi derece İngilizce bilen, (Yunanca bilmek tercih sebebidir"
+   ],
+   "role": "Diğer",
+   "cv": 37,
    "eng": false
   },
   {
@@ -7202,6 +6668,38 @@
    "eng": false
   },
   {
+   "id": "wd:iqvia:R1259334",
+   "company": "IQVIA",
+   "title": "Applications Devl Spec 2",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2021-12-21",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Applications-Devl-Spec-2_R1259334",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Certified Salesforce Administrator with experience in supporting AppExchange development in Salesforce",
+    "Ability to speak and write English fluently, and can produce high quality technical documentation and analysis",
+    "4+ years of industry experience as a Salesforce",
+    "Experience in Salesforce Lightning platform"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 25,
+   "eng": false
+  },
+  {
    "id": "wd:iqvia:R1242160",
    "company": "IQVIA",
    "title": "Systems Support Analyst",
@@ -7232,39 +6730,6 @@
    ],
    "role": "Teknik Servis & Destek",
    "cv": 42,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1246608",
-   "company": "IQVIA",
-   "title": "Associate Consultant",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2021-11-30",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Consultant_R1246608",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Leverage business experience and acumen in identifying strategic alternatives and project approach to client questions",
-    "Taking responsibility for creating sections of reports, presentations, workshops and other client deliverables, under general guidance from experienced team leaders",
-    "Strong academic track record including minimum Bachelor’s degree or equivalent,",
-    "2-3 years professional experience in consulting, pharmaceutical and/or healthcare industry with evidence of career progression",
-    "Prior experience or avid interest in the healthcare and life science industries,"
-   ],
-   "role": "Diğer",
-   "cv": 35,
    "eng": false
   },
   {
@@ -7457,47 +6922,6 @@
    ],
    "role": "Diğer",
    "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "koc:9e99ce68-ece2-46fb-9b81-e5ee336ac5bd",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "SAP Lead (Otokoç Otomotiv)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/otokoC-otomotiv-a-S-sap-lead/9e99ce68-ece2-46fb-9b81-e5ee336ac5bd",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "As an organization that embraces agile working principles and places a strong emphasis on equal opportunity and inclusiveness throughout the candidate and employee experience, we define development, innovation, collabora",
-    "Bachelor's degree in Computer Engineering, Industrial Engineering, Business Administration, or a related field, or equivalent professional experience",
-    "Minimum 10 years of SAP experience, including at least 5 years in team management or technology leadership roles",
-    "Proven experience leading SAP S/4HANA implementation, migration, or transformation projects",
-    "Experience in leading cross-functional teams and managing external consultants and strategic technology partners"
-   ],
-   "role": "Diğer",
-   "cv": 26,
    "eng": true
   },
   {
@@ -7852,12 +7276,621 @@
    "eng": false
   },
   {
-   "id": "wd:bristolmyerssquibb:R1608893",
-   "company": "Bristol Myers Squibb",
-   "title": "Medical Science Liaison",
-   "location": "Istanbul - TR",
+   "id": "wd:ing:REQ-10125357",
+   "company": "ING",
+   "title": "Executive Assistant",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
    "posted": "",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Istanbul---TR/Medical-Science-Liaison_R1608893",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Executive-Assistant_REQ-10125357",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10121914",
+   "company": "ING",
+   "title": "Technical Business Analyst",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Business-Analyst_REQ-10121914-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10117420",
+   "company": "ING",
+   "title": "Dev Chapter Lead",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Chapter-Lead-Solution-Architect_REQ-10117420",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10124461",
+   "company": "ING",
+   "title": "Backend Chapter Lead (Collection)",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Chapter-Lead--Collection-_REQ-10124461",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10124458",
+   "company": "ING",
+   "title": " Blockchain Backend Chapter Lead",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/XMLNAME--Blockchain-Backend-Chapter-Lead_REQ-10124458-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10124462",
+   "company": "ING",
+   "title": "Backend Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer_REQ-10124462",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Backend",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10120013",
+   "company": "ING",
+   "title": "Blockchain Compliance Specialist",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Digital-Assets-Compliance-Engineer_REQ-10120013",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Kalite & Regülasyon",
+   "cv": 33,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10122273",
+   "company": "ING",
+   "title": "Senior AI/LLM Data Scientist in Agentic AI",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Job-Posting-Title-Senior-AI-LLM-Data-Scientist-in-Agentic-AI_REQ-10122273",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10121530",
+   "company": "ING",
+   "title": "Blockchain Security Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer-with-Security-knowhow_REQ-10121530",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10121532",
+   "company": "ING",
+   "title": "Blockchain Ops Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Blockchain-Ops-Engineer_REQ-10121532",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10112768",
+   "company": "ING",
+   "title": "Chapter Lead AI/LLM Data Scientist in Agentic AI",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Data-Science-Chapter-Lead--Wholesale-Banking-_REQ-10112768-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10121379",
+   "company": "ING",
+   "title": "Senior Agentic AI Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Agentic-AI-Engineer_REQ-10121379",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10119910",
+   "company": "ING",
+   "title": "Engel Tanımayan Kariyer - İşe Alım Operasyonları Uzmanı",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Engel-Tanmayan-Kariyer---e-Alm-Operasyonlar-Uzman_REQ-10119910",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Operasyon & Tedarik",
+   "cv": 28,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10112451",
+   "company": "ING",
+   "title": "Agentic AI Data Scientist – KYC & Wholesale Banking",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Agentic-AI-Data-Scientist--Wholesale-Banking-_REQ-10112451",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Data Scientist",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10104971",
+   "company": "ING",
+   "title": "Senior NLP/LLM/LLMOps Data Scientist",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-NLP-Data-Scientist_REQ-10104971-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10117175",
+   "company": "ING",
+   "title": "SRE Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/SRE-Engineer_REQ-10117175",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: SRE",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10109596",
+   "company": "ING",
+   "title": "Business Analyst",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Business-Analyst_REQ-10109596",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10107375",
+   "company": "ING",
+   "title": "IT Business Analyst with Payment System Experience",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/IT-Business-Analyst-with-Payment-System-Experience_REQ-10107375",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10104461",
+   "company": "ING",
+   "title": "Senior Test Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Test-Engineer_REQ-10104461-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1537437",
+   "company": "IQVIA",
+   "title": "Experienced Clinical Research Associate - Sponsor dedicated - Türkiye",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1537437",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1538814",
+   "company": "IQVIA",
+   "title": "Clinical Research Associate (CRA) – Oncology Studies (6+ Months) - Sponsor dedicated - Türkiye",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----Oncology-Studies--6--Months----Sponsor-dedicated---Trkiye_R1538814",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1538810",
+   "company": "IQVIA",
+   "title": "(Senior) Clinical Research Associate - Sponsor dedicated - Türkiye",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/XMLNAME--Senior--Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1538810",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1246608",
+   "company": "IQVIA",
+   "title": "Associate Consultant",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Consultant_R1246608",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1260947",
+   "company": "IQVIA",
+   "title": "Senior Consultant - Strategy",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Senior-Consultant---Strategy_R1260947-1",
    "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
@@ -7868,7 +7901,80 @@
      "k": "ok"
     },
     {
-     "t": "Başlık: Medical Science Liaison",
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1389998",
+   "company": "IQVIA",
+   "title": "Client Services Representative",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Client-Services-Representative_R1389998-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1528236",
+   "company": "IQVIA",
+   "title": "Clinical Research Associate",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate_R1528236",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1574655",
+   "company": "IQVIA",
+   "title": "Experienced Local Trial Manager - Sponsor Dedicated",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Local-Trial-Manager---Sponsor-Dedicated_R1574655",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
      "k": "bad"
     },
     {
@@ -7880,6 +7986,118 @@
    "req": [],
    "role": "Diğer",
    "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1571512",
+   "company": "IQVIA",
+   "title": "Associate Director, Sales, Consumer Health & MedTech",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1580010",
+   "company": "IQVIA",
+   "title": "HR Manager",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0137173",
+   "company": "Hitachi",
+   "title": "High Voltage Transformer Assembler",
+   "location": "Kocaeli, Kocaeli, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0040833",
+   "company": "Hitachi",
+   "title": "HUB Supply Quality & Development Manager",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Kalite & Regülasyon",
+   "cv": 36,
    "eng": false
   },
   {
@@ -7999,430 +8217,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10121914",
-   "company": "ING",
-   "title": "Technical Business Analyst",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Business-Analyst_REQ-10121914-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10121535",
-   "company": "ING",
-   "title": "Blockchain Customer Journey Expert",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Blockchain-Customer-Journey-Expert_REQ-10121535-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10124458",
-   "company": "ING",
-   "title": " Blockchain Backend Chapter Lead",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/XMLNAME--Blockchain-Backend-Chapter-Lead_REQ-10124458-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10124462",
-   "company": "ING",
-   "title": "Backend Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer_REQ-10124462",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Backend",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10120013",
-   "company": "ING",
-   "title": "Blockchain Compliance Specialist",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Digital-Assets-Compliance-Engineer_REQ-10120013",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Kalite & Regülasyon",
-   "cv": 33,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10121531",
-   "company": "ING",
-   "title": "Blockchain DevOps Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/DevOps-Engineer_REQ-10121531",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: DevOps",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10122952",
-   "company": "ING",
-   "title": "Senior Data Analyst (GenAI)",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Data-Analyst--GenAI-_REQ-10122952",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10122783",
-   "company": "ING",
-   "title": "Customer Journey Expert - Payments",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Customer-Journey-Expert---Payments_REQ-10122783",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10121530",
-   "company": "ING",
-   "title": "Blockchain Security Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Backend-Engineer-with-Security-knowhow_REQ-10121530",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10121532",
-   "company": "ING",
-   "title": "Blockchain Ops Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Blockchain-Ops-Engineer_REQ-10121532",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10112768",
-   "company": "ING",
-   "title": "Chapter Lead AI/LLM Data Scientist in Agentic AI",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Data-Science-Chapter-Lead--Wholesale-Banking-_REQ-10112768-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10121379",
-   "company": "ING",
-   "title": "Senior Agentic AI Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Agentic-AI-Engineer_REQ-10121379",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10112451",
-   "company": "ING",
-   "title": "Agentic AI Data Scientist – KYC & Wholesale Banking",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Agentic-AI-Data-Scientist--Wholesale-Banking-_REQ-10112451",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Data Scientist",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10104971",
-   "company": "ING",
-   "title": "Senior NLP/LLM/LLMOps Data Scientist",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-NLP-Data-Scientist_REQ-10104971-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10117175",
-   "company": "ING",
-   "title": "SRE Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/SRE-Engineer_REQ-10117175",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: SRE",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:ing:REQ-10104461",
-   "company": "ING",
-   "title": "Senior Test Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Senior-Test-Engineer_REQ-10104461-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
    "id": "wd:icon:JR158356",
    "company": "ICON",
    "title": "Clinical Research Associate",
@@ -8474,241 +8268,6 @@
    "req": [],
    "role": "Diğer",
    "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1260180",
-   "company": "IQVIA",
-   "title": "Panel Administrator Specialist",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Panel-Administrator-Specialist_R1260180",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 27,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1259334",
-   "company": "IQVIA",
-   "title": "Applications Devl Spec 2",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Applications-Devl-Spec-2_R1259334",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1265875",
-   "company": "IQVIA",
-   "title": "Veri Giriş Uzmanı",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Uzman_R1265875",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 27,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1276982",
-   "company": "IQVIA",
-   "title": "Veri Giriş Elemanı",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Veri-Giri-Eleman_R1276982",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1299420",
-   "company": "IQVIA",
-   "title": "Business Analyst",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Business-Analyst_R1299420-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 27,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1574655",
-   "company": "IQVIA",
-   "title": "Experienced Local Trial Manager - Sponsor Dedicated",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Local-Trial-Manager---Sponsor-Dedicated_R1574655",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1571512",
-   "company": "IQVIA",
-   "title": "Associate Director, Sales, Consumer Health & MedTech",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1580010",
-   "company": "IQVIA",
-   "title": "HR Manager",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:spgi:331843",
-   "company": "S&P Global",
-   "title": "Principal Analyst - Metals and Mining Research",
-   "location": "Istanbul, TR",
-   "posted": "",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Istanbul-TR/Principal-Analyst---Metals-and-Mining-Research_331843-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Principal",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
    "eng": false
   },
   {
@@ -9638,13 +9197,13 @@
    "eng": true
   },
   {
-   "id": "wd:gevernova:R5047716",
-   "company": "GE Vernova",
-   "title": "Automation & Digitalization Maintenance Engineer",
+   "id": "wd:mdlz:R-182154",
+   "company": "Mondelez",
+   "title": "Senior Project Specialist / Product Change Management (PCM Specialist), Russian & English Speaking",
    "location": "2 Locations",
    "posted": "",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
-   "sector": "Enerji & Endüstri",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Almaty-Kazakhstan/PCM-Senior-Specialist--Russian---English-Speaking-_R-182154-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
    "first_seen": "2026-12-03T14:19:18+00:00",
    "applied": false,
    "fit": false,
@@ -9652,12 +9211,47 @@
     {
      "t": "İstanbul dışı",
      "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
     }
    ],
    "years": null,
    "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 23,
+   "role": "Mühendislik & Proje",
+   "cv": 28,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-177615",
+   "company": "Mondelez",
+   "title": "Commercial Category Lead (F/M/X)",
+   "location": "4 Locations",
+   "posted": "",
+   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Warsaw-Poland/Commercial-Category-Lead--F-M-X-_R-177615",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Lead",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 13,
    "eng": false
   },
   {
@@ -9966,64 +9560,6 @@
    "eng": false
   },
   {
-   "id": "wd:mdlz:R-182154",
-   "company": "Mondelez",
-   "title": "Senior Project Specialist / Product Change Management (PCM Specialist), Russian & English Speaking",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Almaty-Kazakhstan/PCM-Senior-Specialist--Russian---English-Speaking-_R-182154-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 28,
-   "eng": false
-  },
-  {
-   "id": "wd:mdlz:R-177615",
-   "company": "Mondelez",
-   "title": "Commercial Category Lead (F/M/X)",
-   "location": "4 Locations",
-   "posted": "",
-   "url": "https://mdlz.wd3.myworkdayjobs.com/External/job/Warsaw-Poland/Commercial-Category-Lead--F-M-X-_R-177615",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:hpe:1218267",
    "company": "HPE",
    "title": "GreenLake/A&PS/MS Sales Specialist",
@@ -10045,6 +9581,70 @@
    "role": "Satış & Presales",
    "cv": 31,
    "eng": false
+  },
+  {
+   "id": "wd:gevernova:R5047716",
+   "company": "GE Vernova",
+   "title": "Automation & Digitalization Maintenance Engineer",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Gebze/Automation---Digitalization-Maintenance-Engineer_R5047716-2",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 23,
+   "eng": false
+  },
+  {
+   "id": "wd:stryker:R577930",
+   "company": "Stryker",
+   "title": "Associate Mako Product Specialist",
+   "location": "Istanbul, Türkiye",
+   "posted": "2026-11-26",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Associate-Mako-Product-Specialist_R577930",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T14:02:29+00:00",
+   "applied": true,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    },
+    {
+     "t": "%70 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Bachelor's degree in Biomedical Engineering or a related field",
+    "Minimum 2 years of relevant professional experience",
+    "Fluent in English, with strong verbal and written communication skills",
+    "Willingness to travel up to 70% of the time",
+    "Travel Percentage: 70%"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:novartis:REQ-10092827",
@@ -10084,7 +9684,7 @@
    "company": "Stryker",
    "title": "Senior Tenders & Contracts Specialist",
    "location": "Istanbul, Türkiye",
-   "posted": "",
+   "posted": "2026-10-14",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Senior-Tenders---Contracts-Specialist_R574272",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T14:02:29+00:00",
@@ -10098,35 +9698,26 @@
     {
      "t": "Başlık: Senior",
      "k": "bad"
+    },
+    {
+     "t": "6+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "%20 seyahat",
+     "k": "warn"
     }
    ],
-   "years": null,
-   "req": [],
+   "years": 6,
+   "req": [
+    "6+ years of relevant experience in pricing, tender management, bids, contracts, or commercial operations , with strong exposure to pricing activities",
+    "Demonstrated experience in tender pricing, price analysis, discount management, pricing strategy, or commercial negotiations",
+    "Bachelor’s degree or equivalent experience, preferably in Business, Economics, Finance, Law, or a related field",
+    "Experience working with ERP, pricing, or contract/tender management systems",
+    "Fluent English, written and spoken"
+   ],
    "role": "İhale & Teklif",
    "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:stryker:R577930",
-   "company": "Stryker",
-   "title": "Associate Mako Product Specialist",
-   "location": "Istanbul, Türkiye",
-   "posted": "",
-   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Istanbul-Trkiye/Associate-Mako-Product-Specialist_R577930",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T14:02:29+00:00",
-   "applied": true,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 70,
    "eng": false
   },
   {
@@ -10485,45 +10076,6 @@
    "eng": false
   },
   {
-   "id": "wd:alcon:R-2026-47238",
-   "company": "Alcon",
-   "title": "Sr.Associate, Surgical Field Sales",
-   "location": "Istanbul, Turkey (Türkiye)",
-   "posted": "2026-11-12",
-   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T13:01:26+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Sr.",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Saha işi",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "·        Minimum 3 years of experience in Medical Devices Sales",
-    "·        Ophthalmology experience would be an advantage",
-    "·        Fluent English and Turkish (Written and spoken)"
-   ],
-   "role": "Teknik Servis & Destek",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:thermofisher:R-01340398",
    "company": "Thermo Fisher",
    "title": "Clinical Research Associate (CRA) - Multiple Levels",
@@ -10631,6 +10183,37 @@
    "eng": true
   },
   {
+   "id": "wd:alcon:R-2026-47238",
+   "company": "Alcon",
+   "title": "Sr.Associate, Surgical Field Sales",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Istanbul-Turkey/SrAssociate--Surgical-Field-Sales_R-2026-47238",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T13:01:26+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Sr.",
+     "k": "bad"
+    },
+    {
+     "t": "Saha işi",
+     "k": "warn"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": false
+  },
+  {
    "id": "wd:citi:26999998",
    "company": "Citi",
    "title": "Long Term Internship – Investment Banking, Turkey – Istanbul, 2027",
@@ -10660,6 +10243,47 @@
    "role": "Bankacılık & Finans",
    "cv": 13,
    "eng": false
+  },
+  {
+   "id": "wd:danaher:R1321584",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-12-01",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "Arabic şartı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "You hold a bachelor’s degree in Biotechnology, Bioengineering, Life Sciences, Chemistry, Molecular Biology, or a related discipline",
+    "A degree in Business Administration combined with relevant technical product or applications experience is also suitable",
+    "You bring several years of customer-facing experience in life sciences or biotechnology, ideally as an Application Specialist, Product Specialist, Technical Sales Specialist , or in a distributor or key account role with",
+    "You have experience supporting customers or channel partners, following commercial opportunities, and working across sales, applications, and operations teams in a matrix organization",
+    "You are fluent in English, Arabic, and the relevant local language"
+   ],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:baxter:JR-214021",
@@ -10693,6 +10317,88 @@
    "years": 4,
    "req": [
     "Take ownership of customer portfolio with regular travel required across the assigned territory, including Elazığ, Mardin, Van, Şanlıurfa, Muş , working with customers and healthcare professionals to improve commercial g",
+    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
+    "Minimum 4 years of sales experience in related field",
+    "Communicative level of English is preferred",
+    "Candidates should have a driving license with two years of driving experience"
+   ],
+   "role": "Satış & Presales",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213740",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (Ankara)",
+   "location": "İstanbul (Türkiye)",
+   "posted": "2026-11-26",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Take ownership of customer portfolio and territory in Ankara with regular travel required across the assigned territory, including Kırıkkale, Kırşehir, Çankırı, Bolu, Düzce, Zonguldak, Kastamonu , working with customers ",
+    "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
+    "Minimum 4 years of sales experience in related field",
+    "Communicative level of English is preferred",
+    "Candidates should have a driving license with two years of driving experience"
+   ],
+   "role": "Satış & Presales",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "wd:baxter:JR-213258",
+   "company": "Baxter",
+   "title": "Account Manager - Advanced Surgery (İzmir)",
+   "location": "İstanbul (Türkiye)",
+   "posted": "2026-11-21",
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    },
+    {
+     "t": "4+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 4,
+   "req": [
+    "Take ownership of customer portfolio or territory in İzmir with regular travel required across the assigned territory, including Manisa, Aydın, Muğla, Denizli, Uşak , working with customers and healthcare professionals t",
     "Bachelor’s Degree in a scientific field or Clinical Support certificate required",
     "Minimum 4 years of sales experience in related field",
     "Communicative level of English is preferred",
@@ -10748,96 +10454,89 @@
    "eng": true
   },
   {
-   "id": "wd:baxter:JR-213740",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (Ankara)",
-   "location": "İstanbul",
-   "posted": "",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--Ankara-_JR-213740-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:baxter:JR-213258",
-   "company": "Baxter",
-   "title": "Account Manager - Advanced Surgery (İzmir)",
-   "location": "İstanbul",
-   "posted": "",
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/stanbul/Account-Manager---Advanced-Surgery--zmir-_JR-213258-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 30,
-   "eng": false
-  },
-  {
    "id": "wd:danaher:R1320869",
    "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "title": "Regulatory Affairs Specialist",
-   "location": "Istanbul, Turkey",
-   "posted": "",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-29",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regulatory-Affairs-Specialist_R1320869",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
    "applied": false,
-   "fit": true,
+   "fit": false,
    "tags": [
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "5+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 5,
+   "req": [
+    "Minimum of 5 years of work experience in Medical Devices regulatory and quality",
+    "Bachelor’s degree is required, preferably in Engineering, Life Sciences, Healthcare or equivalent",
+    "Experienced in Turkey, central Asia regulatory requirements",
+    "Excellent English, verbal and written communication skills",
+    "It would be a plus if you also possess previous experience in:"
+   ],
+   "role": "Kalite & Regülasyon",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:danaher:R1321914",
+   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
+   "title": "Technical Service Manager - (Medical Devices)",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-29",
+   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2026-12-03T12:35:37+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "%40 seyahat",
+     "k": "warn"
     }
    ],
    "years": null,
-   "req": [],
-   "role": "Kalite & Regülasyon",
-   "cv": 50,
-   "eng": false
+   "req": [
+    "We’re building a culture that celebrates different backgrounds, experiences and perspectives",
+    "A degree or recognised technical qualification in engineering, electronics, biomedical engineering or a related discipline",
+    "Multiple years of experience in Technical Service, field service or service operations within healthcare, medical devices, diagnostics or another regulated technical environment",
+    "Demonstrated experience leading, coaching and developing a Technical Service or field service team",
+    "Experience using service data and performance measures to improve productivity, service quality and customer outcomes"
+   ],
+   "role": "Teknik Servis & Destek",
+   "cv": 40,
+   "eng": true
   },
   {
    "id": "wd:danaher:R1320471",
    "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
    "title": "Clinical Sales Representative",
-   "location": "Istanbul, Turkey",
-   "posted": "",
+   "location": "Istanbul, Turkey (Türkiye)",
+   "posted": "2026-10-09",
    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Clinical-Sales-Representative_R1320471",
    "sector": "Medikal Cihaz",
    "first_seen": "2026-12-03T12:35:37+00:00",
@@ -10854,62 +10553,14 @@
     }
    ],
    "years": null,
-   "req": [],
+   "req": [
+    "·       Two or more years of Medical Device sales experience",
+    "·       Experience in a key account sales management role within an organization",
+    "Travel, Motor Vehicle Record & Physical/Environment Requirements:",
+    "Ability to travel as needed",
+    "It would be a plus if you also possess previous experience in:"
+   ],
    "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:danaher:R1321584",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Regional-Discovery-Distribution-Manager-Export--Biotechnology-Product---Application-Background-_R1321584",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 30,
-   "eng": false
-  },
-  {
-   "id": "wd:danaher:R1321914",
-   "company": "Danaher (Radiometer, Beckman, Leica, Masimo...)",
-   "title": "Technical Service Manager - (Medical Devices)",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Istanbul-Turkey/Technical-Service-Manager----Medical-Devices-_R1321914",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-03T12:35:37+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
    "cv": 40,
    "eng": false
   },
