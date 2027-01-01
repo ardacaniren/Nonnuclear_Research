@@ -1,6 +1,241 @@
 {
- "updated": "2026-12-31T23:39:01+00:00",
+ "updated": "2027-01-01T06:59:10+00:00",
  "jobs": [
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Utah-Cochlear-Implant-Consumer-Specialist/1463216033/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Cochlear Implant Consumer Specialist",
+   "location": "Utah, United States",
+   "posted": "Jan 1, 2027",
+   "url": "https://jobs.sonova.com/job/Utah-Cochlear-Implant-Consumer-Specialist/1463216033/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Spanish şartı",
+     "k": "bad"
+    },
+    {
+     "t": "%75 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Bachelor's degree required",
+    "Minimum of one year of experience working with adult and pediatric cochlear implant patients",
+    "Previous medical device sales experience strongly preferred",
+    "Experience implementing sales strategies, generating leads, and managing customer relationships is preferred"
+   ],
+   "role": "Diğer",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Janesville-%28WI%29-Patient-Care-Coordinator-Janesville%2C-WI/1463206033/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Patient Care Coordinator-Janesville, WI",
+   "location": "Janesville (WI), United States",
+   "posted": "Jan 1, 2027",
+   "url": "https://jobs.sonova.com/job/Janesville-%28WI%29-Patient-Care-Coordinator-Janesville%2C-WI/1463206033/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Associates degree, preferred",
+    "Prior experience/knowledge with hearing aids is a plus",
+    "Experience with Microsoft Office and Outlook",
+    "EMR/EHR experience a plus"
+   ],
+   "role": "Operasyon & Tedarik",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Warszawa-Information-Security-Risk%2C-Training-&-Awareness-Manager/1463031933/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Information Security Risk, Training & Awareness Manager",
+   "location": "Warszawa, Poland",
+   "posted": "Jan 1, 2027",
+   "url": "https://jobs.sonova.com/job/Warszawa-Information-Security-Risk%2C-Training-&-Awareness-Manager/1463031933/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "8+ yıl deneyim",
+     "k": "bad"
+    }
+   ],
+   "years": 8,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "8+ years of information security experience, with strong practical depth in risk management and governance",
+    "Demonstrated experience assessing security risks, coordinating treatment and communicating business impact to stakeholders",
+    "Experience leading or delivering security training and awareness initiatives in a complex international environment",
+    "Fluent English and the ability to translate complex security topics into clear business language and learning content"
+   ],
+   "role": "Bankacılık & Finans",
+   "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Shediac-Audiologist-OR-HIP-Shediac%2C-NB-NB/1463156233/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Audiologist OR HIP - Shediac, NB",
+   "location": "Shediac, Canada",
+   "posted": "Jan 1, 2027",
+   "url": "https://jobs.sonova.com/job/Shediac-Audiologist-OR-HIP-Shediac%2C-NB-NB/1463156233/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Providing an exceptional client experience focused on client counselling, product education, and recommendation",
+    ", depending on qualifications, experience, and internal equity"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Florida-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1463210433/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Hearing Care Professional Trainee (Sales & Career Growth)",
+   "location": "Florida, United States",
+   "posted": "Jan 1, 2027",
+   "url": "https://jobs.sonova.com/job/Florida-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1463210433/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Trainee",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
+    "Do you know how to build trust, understand customer needs, and create positive experiences?",
+    "Through our paid Hearing Care Professional Trainee (HCPT) program, you'll receive comprehensive training, hands-on experience, and the support needed to pursue licensure as a Hearing Care Professional",
+    "In this role, you’ll work closely with experienced clinicians to gain real-world experience in patient care and hearing technology",
+    "Build trust with patients, listen to their needs, and deliver an exceptional customer experience"
+   ],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "sf:https://jobs.sonova.com:/job/Dieppe-Contract-Audiologist-OR-HIP-Dieppe%2C-NB-NB/1463156933/",
+   "company": "Sonova (Phonak, Advanced Bionics)",
+   "title": "Contract Audiologist OR HIP - Dieppe, NB",
+   "location": "Dieppe, Canada",
+   "posted": "Jan 1, 2027",
+   "url": "https://jobs.sonova.com/job/Dieppe-Contract-Audiologist-OR-HIP-Dieppe%2C-NB-NB/1463156933/",
+   "sector": "Medikal Cihaz",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Providing an exceptional client experience focused on client counselling, product education, and recommendation",
+    ", depending on qualifications, experience, and internal equity"
+   ],
+   "role": "Diğer",
+   "cv": 35,
+   "eng": false
+  },
+  {
+   "id": "wd:maersk:R208283",
+   "company": "Maersk",
+   "title": "Customer Experience Intern",
+   "location": "Turkey, Istanbul, 34768",
+   "posted": "",
+   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Turkey-Istanbul-34768/Customer-Experience-Intern_R208283",
+   "sector": "Lojistik",
+   "first_seen": "2027-01-01T06:59:10+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 13,
+   "eng": false
+  },
   {
    "id": "wd:pfizer:4969981",
    "company": "Pfizer",
@@ -720,259 +955,6 @@
    "eng": false
   },
   {
-   "id": "sf:https://jobs.sonova.com:/job/Groot-Bijgaarden-Audicien-Audioloog-Lapperre-Zonhoven/1462696633/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audicien - Audioloog | Lapperre Zonhoven",
-   "location": "Groot-Bijgaarden, België",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Groot-Bijgaarden-Audicien-Audioloog-Lapperre-Zonhoven/1462696633/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Granger-%28IN%29-Patient-Care-Coordinator-Granger%2C-IN/1462712933/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Patient Care Coordinator-Granger, IN",
-   "location": "Granger (IN), United States",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Granger-%28IN%29-Patient-Care-Coordinator-Granger%2C-IN/1462712933/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Associates degree, preferred",
-    "Prior experience/knowledge with hearing aids is a plus",
-    "Experience with Microsoft Office and Outlook",
-    "EMR/EHR experience a plus"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Marble-Falls-%28TX%29-Patient-Care-Coordinator-Marble-Falls%2C-TX/1462753233/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Patient Care Coordinator-Marble Falls, TX",
-   "location": "Marble Falls (TX), United States",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Marble-Falls-%28TX%29-Patient-Care-Coordinator-Marble-Falls%2C-TX/1462753233/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Associates degree, preferred",
-    "Prior experience/knowledge with hearing aids is a plus",
-    "Experience with Microsoft Office and Outlook",
-    "EMR/EHR experience a plus"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Iowa-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1462764333/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Hearing Care Professional Trainee (Sales & Career Growth)",
-   "location": "Iowa, United States",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Iowa-Hearing-Care-Professional-Trainee-%28Sales-&-Career-Growth%29/1462764333/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Trainee",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Do you know how to build trust, understand customer needs, and create positive experiences?",
-    "Through our paid Hearing Care Professional Trainee (HCPT) program, you'll receive comprehensive training, hands-on experience, and the support needed to pursue licensure as a Hearing Care Professional",
-    "In this role, you’ll work closely with experienced clinicians to gain real-world experience in patient care and hearing technology",
-    "Build trust with patients, listen to their needs, and deliver an exceptional customer experience"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Glendale-%28CA%29-Patient-Care-Coordinator-Glendale%2C-CA/1462583833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Patient Care Coordinator-Glendale, CA",
-   "location": "Glendale (CA), United States",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Glendale-%28CA%29-Patient-Care-Coordinator-Glendale%2C-CA/1462583833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Associates degree, preferred",
-    "Prior experience/knowledge with hearing aids is a plus",
-    "Experience with Microsoft Office and Outlook",
-    "EMR/EHR experience a plus"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Miramichi-Audiologist-OR-HIP-Miramichi%2C-NB-NB/1462743033/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Audiologist OR HIP - Miramichi, NB",
-   "location": "Miramichi, Canada",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Miramichi-Audiologist-OR-HIP-Miramichi%2C-NB-NB/1462743033/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Providing an exceptional client experience focused on client counselling, product education, and recommendation",
-    ", depending on qualifications, experience, and internal equity"
-   ],
-   "role": "Diğer",
-   "cv": 35,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Portland-%28ME%29-Patient-Care-Coordinator-Portland%2C-ME/1462593833/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Patient Care Coordinator-Portland, ME",
-   "location": "Portland (ME), United States",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Portland-%28ME%29-Patient-Care-Coordinator-Portland%2C-ME/1462593833/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "We're dedicated to providing outstanding customer experiences through our global audiological care services, ensuring that everyone has the opportunity to engage fully with the world around them",
-    "Associates degree, preferred",
-    "Prior experience/knowledge with hearing aids is a plus",
-    "Experience with Microsoft Office and Outlook",
-    "EMR/EHR experience a plus"
-   ],
-   "role": "Operasyon & Tedarik",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "sf:https://jobs.sonova.com:/job/Oakville-Customer-Care-Representative-Oakville%2C-Ontario-ON/1462575633/",
-   "company": "Sonova (Phonak, Advanced Bionics)",
-   "title": "Customer Care Representative-Oakville, Ontario",
-   "location": "Oakville, Canada",
-   "posted": "Dec 31, 2026",
-   "url": "https://jobs.sonova.com/job/Oakville-Customer-Care-Representative-Oakville%2C-Ontario-ON/1462575633/",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-31T06:28:49+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "00, based on experience",
-    "You have experience or would enjoy working on and reconciling accounts receivable",
-    "You are available to travel to other clinics as well"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": false
-  },
-  {
    "id": "wd:mdlz:R-168885",
    "company": "Mondelez",
    "title": "o9 Change Readiness Lead",
@@ -1305,8 +1287,8 @@
    "id": "wd:airliquidehr:R10107991",
    "company": "Air Liquide",
    "title": "Sales Support Specialist (M/F)",
-   "location": "Turkey, Istanbul",
-   "posted": "",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-27",
    "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Turkey-Istanbul/Sales-Support-Specialist--M-F-_R10107991",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-29T23:41:43+00:00",
@@ -1316,12 +1298,21 @@
     {
      "t": "İstanbul",
      "k": "ok"
+    },
+    {
+     "t": "3 yıl deneyim",
+     "k": "ok"
     }
    ],
-   "years": null,
-   "req": [],
+   "years": 3,
+   "req": [
+    "Bachelor's degree in Economics, Business Administration, Management Information Systems (MIS), Foreign Languages, or a related field",
+    "3+ years of experience in customer service, sales support, or commercial administration",
+    "Proficiency in Microsoft Excel and practical experience creating or maintaining sales reports and Power BI dashboards",
+    "Fluent English paired with a customer-oriented approach and confidence in proactively contacting existing and prospective customers"
+   ],
    "role": "Teknik Servis & Destek",
-   "cv": 31,
+   "cv": 41,
    "eng": false
   },
   {
@@ -2176,8 +2167,8 @@
    "id": "wd:jci:WD30288411",
    "company": "Johnson Controls",
    "title": "Senior HVAC Sales Engineer- Marmara Region",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-12-22",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Senior-HVAC-Sales-Engineer--Marmara-Region_WD30288411",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-24T18:47:48+00:00",
@@ -2191,34 +2182,20 @@
     {
      "t": "Başlık: Senior",
      "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
     }
    ],
-   "years": 3,
-   "req": [
-    "Collaborate with internal engineering, operations, and service teams to deliver exceptional customer experiences",
-    "Bachelor's Degree in Mechanical Engineering or a related discipline",
-    "Minimum 3 years of successful sales experience within the HVAC industry",
-    "Proven experience in developing new business and acquiring new customers",
-    "Fluent English skills, both written and spoken"
-   ],
+   "years": null,
+   "req": [],
    "role": "Satış & Presales",
    "cv": 40,
-   "eng": true
+   "eng": false
   },
   {
    "id": "wd:jci:WD30283189",
    "company": "Johnson Controls",
    "title": "HVAC Sales Executive - Marmara Region",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-12-22",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/HVAC-Sales-Executive---Marmara-Region_WD30283189",
    "sector": "Enerji & Endüstri",
    "first_seen": "2026-12-24T18:47:48+00:00",
@@ -2230,25 +2207,15 @@
      "k": "ok"
     },
     {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "7+ yıl deneyim",
+     "t": "Rol alanı uymuyor",
      "k": "bad"
     }
    ],
-   "years": 7,
-   "req": [
-    "Collaborate with internal engineering, operations, and service teams to deliver exceptional customer experiences",
-    "Bachelor's Degree in Mechanical Engineering or a related discipline",
-    "Minimum 7 years of successful sales experience within the HVAC industry",
-    "Proven experience in developing new business and acquiring new customers",
-    "Fluent English skills, both written and spoken"
-   ],
+   "years": null,
+   "req": [],
    "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
+   "cv": 31,
+   "eng": false
   },
   {
    "id": "sr:BoschGroup:744000168861279",
@@ -2846,6 +2813,47 @@
    "eng": true
   },
   {
+   "id": "wd:icon:JR167103",
+   "company": "ICON",
+   "title": "Senior Clinical Research Associate",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-21",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR167103",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-21T13:10:48+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "Yazılım/PLC geçiyor",
+     "k": "warn"
+    },
+    {
+     "t": "%60 seyahat",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [
+    "Required qualifications and experience",
+    "Relevant life sciences, healthcare or clinical research qualification, or equivalent relevant clinical research experience",
+    "Extensive experience as a Clinical Research Associate, with a strong understanding of clinical trial processes and regulatory requirements",
+    "Practical experience with site monitoring or site management appropriate to the level of role",
+    "Experience performing site qualification, initiation, monitoring and closeout activities as assigned"
+   ],
+   "role": "Klinik Araştırma",
+   "cv": 26,
+   "eng": false
+  },
+  {
    "id": "wd:jj:R-117409",
    "company": "Johnson & Johnson",
    "title": "Sr. Planner - In Market Supply Chain - TURGAN",
@@ -2918,47 +2926,6 @@
    ],
    "role": "Diğer",
    "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR167103",
-   "company": "ICON",
-   "title": "Senior Clinical Research Associate",
-   "location": "Turkey, Istanbul (Türkiye)",
-   "posted": "2026-12-21",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Istanbul/Senior-Clinical-Research-Associate_JR167103",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-21T13:10:48+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    },
-    {
-     "t": "%60 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [
-    "Required qualifications and experience",
-    "Relevant life sciences, healthcare or clinical research qualification, or equivalent relevant clinical research experience",
-    "Extensive experience as a Clinical Research Associate, with a strong understanding of clinical trial processes and regulatory requirements",
-    "Practical experience with site monitoring or site management appropriate to the level of role",
-    "Experience performing site qualification, initiation, monitoring and closeout activities as assigned"
-   ],
-   "role": "Klinik Araştırma",
-   "cv": 26,
    "eng": false
   },
   {
@@ -3476,51 +3443,6 @@
    "eng": false
   },
   {
-   "id": "wd:medtronic:R82954",
-   "company": "Medtronic",
-   "title": "Sales Lead  – Structural Heart & Aortic and Cardiac Surgery- Central Asia",
-   "location": "Istanbul, Istanbul, Türkiye",
-   "posted": "2026-12-17",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Sales-Lead----Structural-Heart---Aortic-and-Cardiac-Surgery--Central-Asia_R82954-1",
-   "sector": "Medikal Cihaz",
-   "first_seen": "2026-12-18T14:29:42+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "5+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "%60 seyahat",
-     "k": "bad"
-    }
-   ],
-   "years": 5,
-   "req": [
-    "The role is based in Istanbul, Türkiye, with a Remote working arrangement and 40–60% travel across assigned markets: Georgia, Armenia, Azerbaijan, Uzbekistan, Turkmenistan, Kyrgyzstan, and Tajikistan",
-    "Bachelor's degree in Business, Life Sciences, Biomedical Engineering, Healthcare Management, or a related discipline, with 5+ years of commercial experience in medical devices",
-    "Commercial experience in Structural Heart & Aortic or Cardiac Surgery medical devices",
-    "Experience working in a cardiac catheterization laboratory (Cath Lab) environment",
-    "Experience managing distributor-led markets, sales forecasting, territory planning, and inventory management"
-   ],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": true
-  },
-  {
    "id": "wd:iqvia:R1577691",
    "company": "IQVIA",
    "title": "Local Trial Manager - Sponsor Dedicated",
@@ -4035,33 +3957,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10126314",
-   "company": "ING",
-   "title": "AI Risk & Model Risk Governance Expert",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/AI-Risk---Model-Risk-Governance-Expert_REQ-10126314-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-18T11:23:05+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Bankacılık & Finans",
-   "cv": 13,
-   "eng": false
-  },
-  {
    "id": "wd:icon:JR166836",
    "company": "ICON",
    "title": "Clinical Research Associate II",
@@ -4113,6 +4008,33 @@
    "req": [],
    "role": "Diğer",
    "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10126314",
+   "company": "ING",
+   "title": "AI Risk & Model Risk Governance Expert",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/AI-Risk---Model-Risk-Governance-Expert_REQ-10126314-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-18T11:23:05+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Bankacılık & Finans",
+   "cv": 13,
    "eng": false
   },
   {
@@ -4298,29 +4220,6 @@
    "eng": false
   },
   {
-   "id": "wd:ing:REQ-10126160",
-   "company": "ING",
-   "title": "Test Coordinator",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Coordinator_REQ-10126160",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-14T14:16:17+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Operasyon & Tedarik",
-   "cv": 28,
-   "eng": false
-  },
-  {
    "id": "wd:iqvia:R1533906",
    "company": "IQVIA",
    "title": "Associate Medical Safety Director- Sponsor Dedicated",
@@ -4375,35 +4274,26 @@
    "eng": false
   },
   {
-   "id": "wd:jci:WD30287856",
-   "company": "Johnson Controls",
-   "title": "İklimlendirme ve Soğutma Sistemleri Üretim Personeli | İzmir (İstanbul'dan Başvurulara Açık)",
-   "location": "Istanbul-Istanbul-Turkey (Türkiye)",
-   "posted": "2026-12-23",
-   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
+   "id": "wd:ing:REQ-10126160",
+   "company": "ING",
+   "title": "Test Coordinator",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Coordinator_REQ-10126160",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-14T14:16:17+00:00",
    "applied": false,
-   "fit": false,
+   "fit": true,
    "tags": [
     {
-     "t": "Başlıkta başka şehir",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
+     "t": "İstanbul",
+     "k": "ok"
     }
    ],
    "years": null,
-   "req": [
-    "İzmir Gaziemir'de bulunan üretim tesisimizde görevlendirilmek üzere, İstanbul'da yaşayan ve İzmir'e taşınmaya açık, iklimlendirme ve soğutma sistemleri alanında deneyimli veya bu alanda kendini geliştirmek isteyen ekip a",
-    "Tercihen meslek liselerinin veya üniversitelerin ön lisans programlarının İklimlendirme ve Soğutma Teknolojisi, Tesisat Teknolojisi, Metal Teknolojisi, Makine veya ilgili bölümlerinden mezun,",
-    "Klima, chiller, ısı pompası, soğutma sistemleri veya HVAC sektörlerinde üretim, montaj, bakım ya da teknik servis deneyimi bulunan,",
-    "Bakır boru işleme, sert lehimleme veya kaynak işlemlerinde deneyimli ya da bu alanlarda kendini geliştirmeye istekli,"
-   ],
-   "role": "Diğer",
-   "cv": 16,
+   "req": [],
+   "role": "Operasyon & Tedarik",
+   "cv": 28,
    "eng": false
   },
   {
@@ -4433,6 +4323,41 @@
    ],
    "role": "Operasyon & Tedarik",
    "cv": 40,
+   "eng": true
+  },
+  {
+   "id": "wd:airliquidehr:R10106050",
+   "company": "Air Liquide",
+   "title": "Sales Representative",
+   "location": "Turkey, Istanbul (Türkiye)",
+   "posted": "2026-12-11",
+   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Turkey-Istanbul/Sales-Representative_R10106050-1",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Mühendislik mezunu kabul",
+     "k": "ok"
+    },
+    {
+     "t": "2 yıl deneyim",
+     "k": "ok"
+    }
+   ],
+   "years": 2,
+   "req": [
+    "Education: Bachelor's degree in Engineering, Business Administration, Marketing, or an equivalent field",
+    "Experience: 2+ years of commercial / sales experience",
+    "Location & Mobility: Residing in Istanbul (preferably on the European side) and holding a valid driver's license (with active driving experience)"
+   ],
+   "role": "Satış & Presales",
+   "cv": 46,
    "eng": true
   },
   {
@@ -4475,6 +4400,33 @@
    "role": "Teknik Servis & Destek",
    "cv": 40,
    "eng": true
+  },
+  {
+   "id": "wd:jci:WD30287856",
+   "company": "Johnson Controls",
+   "title": "İklimlendirme ve Soğutma Sistemleri Üretim Personeli | İzmir (İstanbul'dan Başvurulara Açık)",
+   "location": "Istanbul-Istanbul-Turkey",
+   "posted": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Istanbul-Istanbul-Turkey/Sert-Lehimleme-Operatr---zmir--stanbul-dan-Bavurulara-Ak-_WD30287856",
+   "sector": "Enerji & Endüstri",
+   "first_seen": "2026-12-14T05:52:59+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Başlıkta başka şehir",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
   },
   {
    "id": "wd:novartis:REQ-10095066",
@@ -4525,74 +4477,6 @@
    "role": "Operasyon & Tedarik",
    "cv": 35,
    "eng": false
-  },
-  {
-   "id": "wd:airliquidehr:R10106050",
-   "company": "Air Liquide",
-   "title": "Sales Representative",
-   "location": "Turkey, Istanbul",
-   "posted": "",
-   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Turkey-Istanbul/Sales-Representative_R10106050-1",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-14T05:52:59+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 31,
-   "eng": false
-  },
-  {
-   "id": "koc:8a14806e-2674-4472-b040-88649e6fbb80",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Budget and Reporting Executive (Koç Üniversitesi)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-budget-and-reporting-executive/8a14806e-2674-4472-b040-88649e6fbb80",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-11T07:43:25+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "10+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 10,
-   "req": [
-    "Bachelor's degree in Business Administration, Economics, Public Finance, Finance, Industrial Engineering or a related field",
-    "master's degree preferred",
-    "At least 10 years of experience in budgeting, financial planning and analysis (FP&A) or management reporting",
-    "People management experience",
-    "Experience with SAP finance modules (FI/CO)"
-   ],
-   "role": "Diğer",
-   "cv": 22,
-   "eng": true
   },
   {
    "id": "wd:stryker:R579117",
@@ -4659,41 +4543,6 @@
    "role": "Teknik Servis & Destek",
    "cv": 43,
    "eng": false
-  },
-  {
-   "id": "koc:4c8cb973-e063-4b82-b7c8-5a5b5fa76efd",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Compensation & Benefits Team Leader (Koç Üniversitesi)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-compensation-benefits-team-leader/4c8cb973-e063-4b82-b7c8-5a5b5fa76efd",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-10T09:59:33+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "6+ yıl deneyim",
-     "k": "bad"
-    }
-   ],
-   "years": 6,
-   "req": [
-    "Bachelor’s degree in Business Administration, Economics, Industrial Engineering, Human Resources or a related field",
-    "Minimum 6 years of relevant experience in Compensation & Benefits, preferably including team leadership experience",
-    "Experience with HRIS systems"
-   ],
-   "role": "Diğer",
-   "cv": 21,
-   "eng": true
   },
   {
    "id": "koc:e9c793d1-3269-401b-acdf-b68073bf82b1",
@@ -5433,47 +5282,6 @@
    "eng": false
   },
   {
-   "id": "wd:mdlz:R-183774",
-   "company": "Mondelez",
-   "title": "Senior Analyst Internal Controls (F/M/X)",
-   "location": "Bucharest, Romania, Athens, Greece, Budapest, Hungary, Sofia, Bulgaria, Belgrade, Serbia, Istanbul, Turkey, Warsaw, Poland, Bratislava, Slovak Republic",
-   "posted": "2026-12-04",
-   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
-   "sector": "Tüketim Ürünleri (FMCG)",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    },
-    {
-     "t": "7+ yıl deneyim",
-     "k": "bad"
-    },
-    {
-     "t": "Yüksek lisans artı",
-     "k": "warn"
-    }
-   ],
-   "years": 7,
-   "req": [
-    "You will bring experience and knowledge in:",
-    "BUSINESS ACUMEN and a general understanding of business practices along with relevant external/internal audit experience in a Big Four accounting firm and/or in a large global corporation",
-    "The final offer will depend on the skills and previous experience of the candidate",
-    "Education : Bachelor’s degree in accounting, Finance, Business Administration, or a related field",
-    "Master's degree preferred"
-   ],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
    "id": "wd:syneoshealth:25114679",
    "company": "Syneos Health",
    "title": "Site Activation Specialist II - FSP - Based in Istanbul - Hybrid",
@@ -5535,6 +5343,47 @@
    ],
    "role": "Diğer",
    "cv": 30,
+   "eng": false
+  },
+  {
+   "id": "wd:mdlz:R-183774",
+   "company": "Mondelez",
+   "title": "Senior Analyst Internal Controls (F/M/X)",
+   "location": "Bucharest, Romania, Athens, Greece, Budapest, Hungary, Sofia, Bulgaria, Belgrade, Serbia, Istanbul, Turkey, Warsaw, Poland, Bratislava, Slovak Republic",
+   "posted": "2026-12-04",
+   "url": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Bucharest-Romania/Senior-Analyst-Internal-Controls--F-M-X-_R-183774-1",
+   "sector": "Tüketim Ürünleri (FMCG)",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    },
+    {
+     "t": "7+ yıl deneyim",
+     "k": "bad"
+    },
+    {
+     "t": "Yüksek lisans artı",
+     "k": "warn"
+    }
+   ],
+   "years": 7,
+   "req": [
+    "You will bring experience and knowledge in:",
+    "BUSINESS ACUMEN and a general understanding of business practices along with relevant external/internal audit experience in a Big Four accounting firm and/or in a large global corporation",
+    "The final offer will depend on the skills and previous experience of the candidate",
+    "Education : Bachelor’s degree in accounting, Finance, Business Administration, or a related field",
+    "Master's degree preferred"
+   ],
+   "role": "Diğer",
+   "cv": 16,
    "eng": false
   },
   {
@@ -5616,33 +5465,6 @@
    "eng": true
   },
   {
-   "id": "wd:ing:REQ-10125306",
-   "company": "ING",
-   "title": "Test Automation Engineer",
-   "location": "Istanbul (VADI ISTANBUL PARK)",
-   "posted": "",
-   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-07T06:09:55+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Automation Engineer",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Mühendislik & Proje",
-   "cv": 20,
-   "eng": false
-  },
-  {
    "id": "wd:novartis:REQ-10094517",
    "company": "Novartis",
    "title": "Elektrik-Elektronik Bakım Teknisyeni",
@@ -5693,6 +5515,33 @@
    "years": null,
    "req": [],
    "role": "Teknik Servis & Destek",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:ing:REQ-10125306",
+   "company": "ING",
+   "title": "Test Automation Engineer",
+   "location": "Istanbul (VADI ISTANBUL PARK)",
+   "posted": "",
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Istanbul-VADI-ISTANBUL-PARK/Test-Engineer_REQ-10125306-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-07T06:09:55+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Automation Engineer",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Mühendislik & Proje",
    "cv": 20,
    "eng": false
   },
@@ -7205,236 +7054,6 @@
    "eng": true
   },
   {
-   "id": "koc:73f75e22-404f-428a-b15b-796c96da82e6",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Business & Data Analytics Specialist / Process Lead (KoçZer)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/zer-a-S-business-data-analytics-specialist-process-lead/73f75e22-404f-428a-b15b-796c96da82e6",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Bachelor’s or Master’s degree in Engineering, Statistics, Mathematics, or a related field",
-    "Minimum 2 years of experience in data analytics",
-    "Proven experience delivering end-to-end enterprise-scale data analytics projects and deploying them to production",
-    "Experience developing LLM-based solutions, RAG architectures, Generative AI, and Agentic AI applications",
-    "Strong experience in SQL, databases, data integration, ETL, and data modeling"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "koc:37bfdc4b-c957-4a70-a1cc-53d788695520",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Cyber Security Specialist (Aygaz)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/aygaz-a-S-cyber-security-specialist/37bfdc4b-c957-4a70-a1cc-53d788695520",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Cyber",
-     "k": "bad"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    },
-    {
-     "t": "Yazılım/PLC geçiyor",
-     "k": "warn"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Bachelor’s degree in",
-    "3+ years of experience",
-    "Hands-on experience with",
-    "written and spoken English",
-    "Experience with"
-   ],
-   "role": "Diğer",
-   "cv": 39,
-   "eng": false
-  },
-  {
-   "id": "koc:e78cac80-d4e7-4c32-8289-d6a87525b60b",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "İç Kontrol Uzmanı (Setur)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/setur-a-S-iC-kontrol-uzmani/e78cac80-d4e7-4c32-8289-d6a87525b60b",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Onlara sınırların ötesinde deneyimler yaşatırız",
-    "Lisans mezunuysan,",
-    "Duty Free (Gümrüksüz Satış Mağazacılığı) alanında, tercihen mağazacılık operasyon fonksiyonunda veya iç kontrol/denetim süreçlerinde  en az 2 yıl deneyimliysen,",
-    "İyi derecede İngilizce biliyorsan,",
-    "Seyahat engelin bulunmuyorsa (Türkiye’nin dört bir yanında yer alan mağazaların fiziken ziyaret edilmesi gereklidir"
-   ],
-   "role": "Diğer",
-   "cv": 28,
-   "eng": false
-  },
-  {
-   "id": "koc:d3fc6009-4cf4-47c7-b41c-69c919a34b9e",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Raw Material Trade Category Specialist & Lead (KoçZer)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/zer-a-S-raw-material-trade-category-specialist-lead/d3fc6009-4cf4-47c7-b41c-69c919a34b9e",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Minimum 3 years of purchasing experience, preferably in industrial sectors (such as automotive, white goods, chemicals, etc",
-    "Preferably proficient in written and spoken English"
-   ],
-   "role": "Diğer",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "koc:d4ea633b-7a48-4f3e-ab89-f4ecd7b1ab3a",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "System and Infrastructure Specialist / Process Lead (KoçZer)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/zer-a-S-system-and-infrastructure-specialist-process-lead/d4ea633b-7a48-4f3e-ab89-f4ecd7b1ab3a",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Lead",
-     "k": "bad"
-    },
-    {
-     "t": "Mühendislik mezunu kabul",
-     "k": "ok"
-    },
-    {
-     "t": "3 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 3,
-   "req": [
-    "Bachelor’s degree in Computer Engineering, Electrical/Electronics Engineering, or a related field,",
-    "At least 3 years of experience in system and infrastructure management,",
-    "Intermediate or higher level of English proficiency,",
-    "Experience in installation, management, maintenance, troubleshooting, and performance optimization of physical and virtual servers (MS Hyper-V, Azure),",
-    "Hands-on experience with AD, DHCP, DNS, RADIUS, GPO, and ADFS services,"
-   ],
-   "role": "IT & Altyapı",
-   "cv": 40,
-   "eng": true
-  },
-  {
-   "id": "koc:50751ff6-4c0a-433c-99b2-1da0172a5ae2",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Su Satış Yöneticisi - Marmara Bölge (Aygaz)",
-   "location": "İstanbul, Türkiye",
-   "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/aygaz-a-S-su-satiS-yOneticisi-marmara-bOlge/50751ff6-4c0a-433c-99b2-1da0172a5ae2",
-   "sector": "Enerji & Endüstri",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    },
-    {
-     "t": "2 yıl deneyim",
-     "k": "ok"
-    }
-   ],
-   "years": 2,
-   "req": [
-    "Üniversitelerin Lisans bölümlerinden mezun",
-    "Su sektöründe, Distribütör yönetimi alanında Saha Yöneticiliği/Satış Yöneticiliği pozisyonlarında en az 2 yıl deneyimli",
-    "Horeca satış tecrübesi olan",
-    "Şehir içi ve şehir dışı seyahat engeli bulunmayan"
-   ],
-   "role": "Satış & Presales",
-   "cv": 36,
-   "eng": false
-  },
-  {
    "id": "koc:356c2f7c-4759-4731-bc69-18641c828c51",
    "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
    "title": "Hemşire (Amerikan Hastanesi)",
@@ -7468,13 +7087,163 @@
    "eng": false
   },
   {
-   "id": "koc:e7a8922a-fc93-460f-8c4b-435fb8bc1a06",
-   "company": "Koç Grubu (Yapı Kredi, Arçelik/Beko, Ford Otosan, Tüpraş, Otokoç...)",
-   "title": "Ofis Görevlisi (Koç Üniversitesi Hastanesi)",
-   "location": "İstanbul, Türkiye",
+   "id": "wd:icon:JR158356",
+   "company": "ICON",
+   "title": "Clinical Research Associate",
+   "location": "2 Locations",
    "posted": "",
-   "url": "https://www.kockariyerim.com/jobAd/koC-Universitesi-hastanesi-ofis-gOrevlisi/e7a8922a-fc93-460f-8c4b-435fb8bc1a06",
-   "sector": "Enerji & Endüstri",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:icon:JR134568",
+   "company": "ICON",
+   "title": "Clinical Python Developer",
+   "location": "29 Locations",
+   "posted": "",
+   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Developer",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1537437",
+   "company": "IQVIA",
+   "title": "Experienced Clinical Research Associate - Sponsor dedicated - Türkiye",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1537437",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1538814",
+   "company": "IQVIA",
+   "title": "Clinical Research Associate (CRA) – Oncology Studies (6+ Months) - Sponsor dedicated - Türkiye",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----Oncology-Studies--6--Months----Sponsor-dedicated---Trkiye_R1538814",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1538810",
+   "company": "IQVIA",
+   "title": "(Senior) Clinical Research Associate - Sponsor dedicated - Türkiye",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/XMLNAME--Senior--Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1538810",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1246608",
+   "company": "IQVIA",
+   "title": "Associate Consultant",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Consultant_R1246608",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1260947",
+   "company": "IQVIA",
+   "title": "Senior Consultant - Strategy",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Senior-Consultant---Strategy_R1260947-1",
+   "sector": "İlaç & Klinik Araştırma",
    "first_seen": "2026-12-04T07:51:14+00:00",
    "applied": false,
    "fit": false,
@@ -7484,16 +7253,307 @@
      "k": "ok"
     },
     {
+     "t": "Başlık: Senior",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1389998",
+   "company": "IQVIA",
+   "title": "Client Services Representative",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Client-Services-Representative_R1389998-1",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Teknik Servis & Destek",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1528236",
+   "company": "IQVIA",
+   "title": "Clinical Research Associate",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate_R1528236",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Klinik Araştırma",
+   "cv": 25,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1574655",
+   "company": "IQVIA",
+   "title": "Experienced Local Trial Manager - Sponsor Dedicated",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Local-Trial-Manager---Sponsor-Dedicated_R1574655",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
      "t": "Rol alanı uymuyor",
      "k": "bad"
     }
    ],
    "years": null,
-   "req": [
-    "Lise, Ön Lisans ve Lisans mezunu olan,"
-   ],
+   "req": [],
    "role": "Diğer",
-   "cv": 21,
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1571512",
+   "company": "IQVIA",
+   "title": "Associate Director, Sales, Consumer Health & MedTech",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Director",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 40,
+   "eng": false
+  },
+  {
+   "id": "wd:iqvia:R1580010",
+   "company": "IQVIA",
+   "title": "HR Manager",
+   "location": "Istanbul, Turkey",
+   "posted": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
+   "sector": "İlaç & Klinik Araştırma",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 20,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0089483",
+   "company": "Hitachi",
+   "title": "ERP SAP Solution Architect - Issue to Resolution",
+   "location": "4 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0147324",
+   "company": "Hitachi",
+   "title": "Final Assembler",
+   "location": "Kocaeli, Kocaeli, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0137173",
+   "company": "Hitachi",
+   "title": "High Voltage Transformer Assembler",
+   "location": "Kocaeli, Kocaeli, Turkey",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "Anadolu yakası",
+     "k": "bad"
+    },
+    {
+     "t": "Rol alanı uymuyor",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Diğer",
+   "cv": 16,
+   "eng": false
+  },
+  {
+   "id": "wd:hitachi:R0040833",
+   "company": "Hitachi",
+   "title": "HUB Supply Quality & Development Manager",
+   "location": "2 Locations",
+   "posted": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Manager",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Kalite & Regülasyon",
+   "cv": 36,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:582682WD",
+   "company": "PwC",
+   "title": "Internal Firm Services/Experienced Positions/General Applications",
+   "location": "5 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    },
+    {
+     "t": "Başlık: Intern",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
+   "eng": false
+  },
+  {
+   "id": "wd:pwc:581998WD",
+   "company": "PwC",
+   "title": "PwC Turkey Advisory Services General Application",
+   "location": "3 Locations",
+   "posted": "",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
+   "sector": "Bankacılık & Finans",
+   "first_seen": "2026-12-04T07:51:14+00:00",
+   "applied": false,
+   "fit": false,
+   "tags": [
+    {
+     "t": "İstanbul dışı",
+     "k": "bad"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Uygulama & Ürün Uzmanı",
+   "cv": 13,
    "eng": false
   },
   {
@@ -8034,476 +8094,6 @@
    "req": [],
    "role": "Diğer",
    "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR158356",
-   "company": "ICON",
-   "title": "Clinical Research Associate",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Turkey-Ankara/Clinical-Research-Associate_JR158356",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:icon:JR134568",
-   "company": "ICON",
-   "title": "Clinical Python Developer",
-   "location": "29 Locations",
-   "posted": "",
-   "url": "https://icon.wd3.myworkdayjobs.com/broadbean_external/job/Ireland-Dublin/Visualisation-Developer--Client-dedicated-_JR134568",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Developer",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1537437",
-   "company": "IQVIA",
-   "title": "Experienced Clinical Research Associate - Sponsor dedicated - Türkiye",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1537437",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1538814",
-   "company": "IQVIA",
-   "title": "Clinical Research Associate (CRA) – Oncology Studies (6+ Months) - Sponsor dedicated - Türkiye",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate--CRA----Oncology-Studies--6--Months----Sponsor-dedicated---Trkiye_R1538814",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1538810",
-   "company": "IQVIA",
-   "title": "(Senior) Clinical Research Associate - Sponsor dedicated - Türkiye",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/XMLNAME--Senior--Clinical-Research-Associate---Sponsor-dedicated---Trkiye_R1538810",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1246608",
-   "company": "IQVIA",
-   "title": "Associate Consultant",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Consultant_R1246608",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1260947",
-   "company": "IQVIA",
-   "title": "Senior Consultant - Strategy",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Senior-Consultant---Strategy_R1260947-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Senior",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1389998",
-   "company": "IQVIA",
-   "title": "Client Services Representative",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Client-Services-Representative_R1389998-1",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Teknik Servis & Destek",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1528236",
-   "company": "IQVIA",
-   "title": "Clinical Research Associate",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Clinical-Research-Associate_R1528236",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Klinik Araştırma",
-   "cv": 25,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1574655",
-   "company": "IQVIA",
-   "title": "Experienced Local Trial Manager - Sponsor Dedicated",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Experienced-Local-Trial-Manager---Sponsor-Dedicated_R1574655",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1571512",
-   "company": "IQVIA",
-   "title": "Associate Director, Sales, Consumer Health & MedTech",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/Associate-Director--Sales--Consumer-Health---MedTech_R1571512",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Director",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:iqvia:R1580010",
-   "company": "IQVIA",
-   "title": "HR Manager",
-   "location": "Istanbul, Turkey",
-   "posted": "",
-   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Istanbul-Turkey/HR-Manager_R1580010",
-   "sector": "İlaç & Klinik Araştırma",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 20,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0089483",
-   "company": "Hitachi",
-   "title": "ERP SAP Solution Architect - Issue to Resolution",
-   "location": "4 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/ERP-SAP-Solution-Architect---Issue-to-Resolution_R0089483-1",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0147324",
-   "company": "Hitachi",
-   "title": "Final Assembler",
-   "location": "Kocaeli, Kocaeli, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/Final-Assembler_R0147324",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0137173",
-   "company": "Hitachi",
-   "title": "High Voltage Transformer Assembler",
-   "location": "Kocaeli, Kocaeli, Turkey",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Kocaeli-Kocaeli-Turkey/High-Voltage-Transformer-Assembler_R0137173",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "Anadolu yakası",
-     "k": "bad"
-    },
-    {
-     "t": "Rol alanı uymuyor",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Diğer",
-   "cv": 16,
-   "eng": false
-  },
-  {
-   "id": "wd:hitachi:R0040833",
-   "company": "Hitachi",
-   "title": "HUB Supply Quality & Development Manager",
-   "location": "2 Locations",
-   "posted": "",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bac-Ninh-Bc-Ninh-Vietnam/HUB-Supply-Quality---Development-Manager_R0040833",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Manager",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Kalite & Regülasyon",
-   "cv": 36,
-   "eng": false
-  },
-  {
-   "id": "wd:pwc:582682WD",
-   "company": "PwC",
-   "title": "Internal Firm Services/Experienced Positions/General Applications",
-   "location": "5 Locations",
-   "posted": "",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/Internal-Firm-Services-Experienced-Positions-General-Applications_582682WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    },
-    {
-     "t": "Başlık: Intern",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 13,
-   "eng": false
-  },
-  {
-   "id": "wd:pwc:581998WD",
-   "company": "PwC",
-   "title": "PwC Turkey Advisory Services General Application",
-   "location": "3 Locations",
-   "posted": "",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Istanbul/PwC-Turkey-Advisory-Services-General-Application_581998WD-1",
-   "sector": "Bankacılık & Finans",
-   "first_seen": "2026-12-04T07:51:14+00:00",
-   "applied": false,
-   "fit": false,
-   "tags": [
-    {
-     "t": "İstanbul dışı",
-     "k": "bad"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Uygulama & Ürün Uzmanı",
-   "cv": 13,
    "eng": false
   },
   {
@@ -9320,6 +8910,29 @@
    "eng": false
   },
   {
+   "id": "wd:hpe:1218267",
+   "company": "HPE",
+   "title": "GreenLake/A&PS/MS Sales Specialist",
+   "location": "Istanbul, İstanbul, Turkey",
+   "posted": "",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/GreenLake-A-PS-MS-Sales-Specialist_1218267-2",
+   "sector": "Teknoloji & IT",
+   "first_seen": "2026-12-03T14:19:18+00:00",
+   "applied": false,
+   "fit": true,
+   "tags": [
+    {
+     "t": "İstanbul",
+     "k": "ok"
+    }
+   ],
+   "years": null,
+   "req": [],
+   "role": "Satış & Presales",
+   "cv": 31,
+   "eng": false
+  },
+  {
    "id": "wd:analogdevices:R265546",
    "company": "Analog Devices",
    "title": "Senior Account Manager, Field Sales",
@@ -9622,29 +9235,6 @@
    "req": [],
    "role": "Uygulama & Ürün Uzmanı",
    "cv": 40,
-   "eng": false
-  },
-  {
-   "id": "wd:hpe:1218267",
-   "company": "HPE",
-   "title": "GreenLake/A&PS/MS Sales Specialist",
-   "location": "Istanbul, İstanbul, Turkey",
-   "posted": "",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Istanbul-stanbul-Turkey/GreenLake-A-PS-MS-Sales-Specialist_1218267-2",
-   "sector": "Teknoloji & IT",
-   "first_seen": "2026-12-03T14:19:18+00:00",
-   "applied": false,
-   "fit": true,
-   "tags": [
-    {
-     "t": "İstanbul",
-     "k": "ok"
-    }
-   ],
-   "years": null,
-   "req": [],
-   "role": "Satış & Presales",
-   "cv": 31,
    "eng": false
   },
   {
